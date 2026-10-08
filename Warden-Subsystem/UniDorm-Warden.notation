@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<notation:Diagram xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:notation="http://www.eclipse.org/gmf/runtime/1.0.3/notation" xmlns:style="http://www.eclipse.org/papyrus/infra/gmfdiag/style" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="_0A-rAMNKEfGQW86pWU_VnQ" type="UseCase" name="Use Case Diagram" measurementUnit="Pixel">
+  <children xmi:type="notation:Shape" xmi:id="_yGtr0MNMEfGQW86pWU_VnQ" type="Classifier_SubjectShape">
+    <children xmi:type="notation:DecorationNode" xmi:id="_yGtr0sNMEfGQW86pWU_VnQ" type="Classifier_NameLabel"/>
+    <children xmi:type="notation:DecorationNode" xmi:id="_yGtr08NMEfGQW86pWU_VnQ" type="Classifier_FloatingNameLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_yGtr1MNMEfGQW86pWU_VnQ" y="15"/>
+    </children>
+    <children xmi:type="notation:BasicCompartment" xmi:id="_yGtr1cNMEfGQW86pWU_VnQ" type="Classifier_UseCaseCompartment">
+      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_yGtr1sNMEfGQW86pWU_VnQ"/>
+    </children>
+    <element xmi:type="uml:Component" href="UniDorm-Warden.uml#_yGsdsMNMEfGQW86pWU_VnQ"/>
+    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_yGtr0cNMEfGQW86pWU_VnQ" x="400" y="160" width="301" height="281"/>
+  </children>
+  <styles xmi:type="notation:StringValueStyle" xmi:id="_0A-rAcNKEfGQW86pWU_VnQ" name="diagram_compatibility_version" stringValue="1.4.0"/>
+  <styles xmi:type="notation:DiagramStyle" xmi:id="_0A-rAsNKEfGQW86pWU_VnQ"/>
+  <styles xmi:type="style:PapyrusDiagramStyle" xmi:id="_0A-rA8NKEfGQW86pWU_VnQ" diagramKindId="org.eclipse.papyrus.uml.diagram.useCase">
+    <owner xmi:type="uml:Model" href="UniDorm-Warden.uml#_z2xmIMNKEfGQW86pWU_VnQ"/>
+  </styles>
+  <element xmi:type="uml:Model" href="UniDorm-Warden.uml#_z2xmIMNKEfGQW86pWU_VnQ"/>
+</notation:Diagram>
