@@ -8,11 +8,54 @@
     <ownedUseCase xmi:type="uml:UseCase" xmi:id="_Yuiv8NnEEfG77YM5Qdec7g" name="CopyOf_UseCase1_1"/>
     <ownedUseCase xmi:type="uml:UseCase" xmi:id="_d9nc4NnEEfG77YM5Qdec7g" name="Record Shift Handover" subject="_yGsdsMNMEfGQW86pWU_VnQ"/>
     <ownedUseCase xmi:type="uml:UseCase" xmi:id="_mUavwNnEEfG77YM5Qdec7g" name="Update Duty Status" subject="_yGsdsMNMEfGQW86pWU_VnQ"/>
-    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_lNiKwNnFEfG77YM5Qdec7g" name="Triage and Dispatch" subject="_yGsdsMNMEfGQW86pWU_VnQ"/>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_lNiKwNnFEfG77YM5Qdec7g" name="Triage and Dispatch" classifierBehavior="_CAyLQN0JEfGpwNKRYFr2kQ" subject="_yGsdsMNMEfGQW86pWU_VnQ">
+      <ownedBehavior xmi:type="uml:Activity" xmi:id="_CAyLQN0JEfGpwNKRYFr2kQ" name="Maintenance Triage and Dispatch" node="_v5_oMN0MEfGpwNKRYFr2kQ _l_siQN0MEfGpwNKRYFr2kQ _TP_h4N0MEfGpwNKRYFr2kQ _CY_IgN0MEfGpwNKRYFr2kQ _5fmtAN0LEfGpwNKRYFr2kQ _PxvHwN0LEfGpwNKRYFr2kQ _MA_2gN0KEfGpwNKRYFr2kQ _CHjFIN0KEfGpwNKRYFr2kQ _-s90oN0JEfGpwNKRYFr2kQ _2_iO4N0JEfGpwNKRYFr2kQ _l0pogN0PEfGpwNKRYFr2kQ _tdb-0N0PEfGpwNKRYFr2kQ" group="_vf794N0WEfGpwNKRYFr2kQ _UmVBsN0XEfGpwNKRYFr2kQ">
+        <edge xmi:type="uml:ControlFlow" xmi:id="_lGdfEN0KEfGpwNKRYFr2kQ" target="_-s90oN0JEfGpwNKRYFr2kQ" source="_2_iO4N0JEfGpwNKRYFr2kQ"/>
+        <edge xmi:type="uml:ControlFlow" xmi:id="_rm-lwN0KEfGpwNKRYFr2kQ" target="_CHjFIN0KEfGpwNKRYFr2kQ" source="_-s90oN0JEfGpwNKRYFr2kQ"/>
+        <edge xmi:type="uml:ControlFlow" xmi:id="_soRqsN0KEfGpwNKRYFr2kQ" target="_MA_2gN0KEfGpwNKRYFr2kQ" source="_CHjFIN0KEfGpwNKRYFr2kQ"/>
+        <edge xmi:type="uml:ControlFlow" xmi:id="_WNaKsN0LEfGpwNKRYFr2kQ" target="_PxvHwN0LEfGpwNKRYFr2kQ" source="_MA_2gN0KEfGpwNKRYFr2kQ"/>
+        <edge xmi:type="uml:ControlFlow" xmi:id="_Mb7NEN0MEfGpwNKRYFr2kQ" target="_CY_IgN0MEfGpwNKRYFr2kQ" source="_PxvHwN0LEfGpwNKRYFr2kQ">
+          <guard xmi:type="uml:OpaqueExpression" xmi:id="_6PP54N0OEfGpwNKRYFr2kQ" name="OpaqueExpression1">
+            <language>Natural Language</language>
+            <body>Warden cannot resolve ticket locally</body>
+          </guard>
+        </edge>
+        <edge xmi:type="uml:ControlFlow" xmi:id="_OrCwAN0MEfGpwNKRYFr2kQ" target="_5fmtAN0LEfGpwNKRYFr2kQ" source="_PxvHwN0LEfGpwNKRYFr2kQ">
+          <guard xmi:type="uml:OpaqueExpression" xmi:id="_Y49qoN0OEfGpwNKRYFr2kQ" name="OpaqueExpression1">
+            <language>Natural Language</language>
+            <body>Warden can resolve ticket locally</body>
+          </guard>
+        </edge>
+        <edge xmi:type="uml:ControlFlow" xmi:id="_e6nV8N0MEfGpwNKRYFr2kQ" target="_TP_h4N0MEfGpwNKRYFr2kQ" source="_5fmtAN0LEfGpwNKRYFr2kQ"/>
+        <edge xmi:type="uml:ControlFlow" xmi:id="_rUuGMN0MEfGpwNKRYFr2kQ" target="_l_siQN0MEfGpwNKRYFr2kQ" source="_TP_h4N0MEfGpwNKRYFr2kQ"/>
+        <edge xmi:type="uml:ControlFlow" xmi:id="_yjAR0N0MEfGpwNKRYFr2kQ" target="_v5_oMN0MEfGpwNKRYFr2kQ" source="_CY_IgN0MEfGpwNKRYFr2kQ"/>
+        <edge xmi:type="uml:ControlFlow" xmi:id="_wTfl8N0PEfGpwNKRYFr2kQ" target="_tdb-0N0PEfGpwNKRYFr2kQ" source="_v5_oMN0MEfGpwNKRYFr2kQ"/>
+        <edge xmi:type="uml:ControlFlow" xmi:id="_yMLl4N0PEfGpwNKRYFr2kQ" target="_l0pogN0PEfGpwNKRYFr2kQ" source="_l_siQN0MEfGpwNKRYFr2kQ"/>
+        <group xmi:type="uml:ActivityPartition" xmi:id="_vf794N0WEfGpwNKRYFr2kQ" name="Warden Subsystem"/>
+        <group xmi:type="uml:ActivityPartition" xmi:id="_UmVBsN0XEfGpwNKRYFr2kQ" name="Warden"/>
+        <node xmi:type="uml:InitialNode" xmi:id="_2_iO4N0JEfGpwNKRYFr2kQ" name="InitialNode1" outgoing="_lGdfEN0KEfGpwNKRYFr2kQ"/>
+        <node xmi:type="uml:OpaqueAction" xmi:id="_-s90oN0JEfGpwNKRYFr2kQ" name="System Receives Maintenance Ticket" incoming="_lGdfEN0KEfGpwNKRYFr2kQ" outgoing="_rm-lwN0KEfGpwNKRYFr2kQ"/>
+        <node xmi:type="uml:OpaqueAction" xmi:id="_CHjFIN0KEfGpwNKRYFr2kQ" name="System Auto-prioritises Ticket" incoming="_rm-lwN0KEfGpwNKRYFr2kQ" outgoing="_soRqsN0KEfGpwNKRYFr2kQ"/>
+        <node xmi:type="uml:OpaqueAction" xmi:id="_MA_2gN0KEfGpwNKRYFr2kQ" name="Warden Reveiws and Claims Ticket" incoming="_soRqsN0KEfGpwNKRYFr2kQ" outgoing="_WNaKsN0LEfGpwNKRYFr2kQ"/>
+        <node xmi:type="uml:DecisionNode" xmi:id="_PxvHwN0LEfGpwNKRYFr2kQ" name="DecisionNode8" incoming="_WNaKsN0LEfGpwNKRYFr2kQ" outgoing="_Mb7NEN0MEfGpwNKRYFr2kQ _OrCwAN0MEfGpwNKRYFr2kQ"/>
+        <node xmi:type="uml:OpaqueAction" xmi:id="_5fmtAN0LEfGpwNKRYFr2kQ" name="Resolve Ticket Locally" incoming="_OrCwAN0MEfGpwNKRYFr2kQ" outgoing="_e6nV8N0MEfGpwNKRYFr2kQ"/>
+        <node xmi:type="uml:OpaqueAction" xmi:id="_CY_IgN0MEfGpwNKRYFr2kQ" name="Escalate Ticket to Contractors" incoming="_Mb7NEN0MEfGpwNKRYFr2kQ" outgoing="_yjAR0N0MEfGpwNKRYFr2kQ"/>
+        <node xmi:type="uml:OpaqueAction" xmi:id="_TP_h4N0MEfGpwNKRYFr2kQ" name="Capture Repair Photo &amp; Notes" incoming="_e6nV8N0MEfGpwNKRYFr2kQ" outgoing="_rUuGMN0MEfGpwNKRYFr2kQ"/>
+        <node xmi:type="uml:OpaqueAction" xmi:id="_l_siQN0MEfGpwNKRYFr2kQ" name="Close Maintenance Ticket" incoming="_rUuGMN0MEfGpwNKRYFr2kQ" outgoing="_yMLl4N0PEfGpwNKRYFr2kQ"/>
+        <node xmi:type="uml:OpaqueAction" xmi:id="_v5_oMN0MEfGpwNKRYFr2kQ" name="System Record Escalation Status" incoming="_yjAR0N0MEfGpwNKRYFr2kQ" outgoing="_wTfl8N0PEfGpwNKRYFr2kQ"/>
+        <node xmi:type="uml:ActivityFinalNode" xmi:id="_l0pogN0PEfGpwNKRYFr2kQ" name="ActivityFinalNode20" incoming="_yMLl4N0PEfGpwNKRYFr2kQ"/>
+        <node xmi:type="uml:ActivityFinalNode" xmi:id="_tdb-0N0PEfGpwNKRYFr2kQ" name="ActivityFinalNode21" incoming="_wTfl8N0PEfGpwNKRYFr2kQ"/>
+      </ownedBehavior>
+      <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="_w7fJIN0GEfGpwNKRYFr2kQ" name="ExtensionPoint1"/>
+    </ownedUseCase>
     <ownedUseCase xmi:type="uml:UseCase" xmi:id="_n_Z1cNnFEfG77YM5Qdec7g" name="Manage Spare Parts" subject="_yGsdsMNMEfGQW86pWU_VnQ"/>
     <ownedUseCase xmi:type="uml:UseCase" xmi:id="_xIvYgNnFEfG77YM5Qdec7g" name="Capture Proof of Repair" subject="_yGsdsMNMEfGQW86pWU_VnQ"/>
-    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_0OVQcNnFEfG77YM5Qdec7g" name="Call Emergency Contractor" subject="_yGsdsMNMEfGQW86pWU_VnQ"/>
-    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_ch-ogNnIEfG77YM5Qdec7g" name="Scan Parcels" subject="_yGsdsMNMEfGQW86pWU_VnQ"/>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_0OVQcNnFEfG77YM5Qdec7g" name="Call Emergency Contractor" subject="_yGsdsMNMEfGQW86pWU_VnQ">
+      <extend xmi:type="uml:Extend" xmi:id="_w7d7AN0GEfGpwNKRYFr2kQ" extendedCase="_lNiKwNnFEfG77YM5Qdec7g" extensionLocation="_w7fJIN0GEfGpwNKRYFr2kQ"/>
+    </ownedUseCase>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_ch-ogNnIEfG77YM5Qdec7g" name="Scan Parcels" subject="_yGsdsMNMEfGQW86pWU_VnQ">
+      <include xmi:type="uml:Include" xmi:id="_MsigIN0FEfGpwNKRYFr2kQ" addition="_grKrcNnIEfG77YM5Qdec7g"/>
+    </ownedUseCase>
     <ownedUseCase xmi:type="uml:UseCase" xmi:id="_grKrcNnIEfG77YM5Qdec7g" name="Notify Student" subject="_yGsdsMNMEfGQW86pWU_VnQ"/>
     <ownedUseCase xmi:type="uml:UseCase" xmi:id="_iSDwwNnIEfG77YM5Qdec7g" name="Verify Collection" subject="_yGsdsMNMEfGQW86pWU_VnQ"/>
     <ownedUseCase xmi:type="uml:UseCase" xmi:id="_kKCmENnIEfG77YM5Qdec7g" name="Overdue Parcels" subject="_yGsdsMNMEfGQW86pWU_VnQ"/>
@@ -20,9 +63,16 @@
     <ownedUseCase xmi:type="uml:UseCase" xmi:id="_BPaZwNnJEfG77YM5Qdec7g" name="Tempoary Keys" subject="_yGsdsMNMEfGQW86pWU_VnQ"/>
     <ownedUseCase xmi:type="uml:UseCase" xmi:id="_DhP5gNnJEfG77YM5Qdec7g" name="Loan Equipment" subject="_yGsdsMNMEfGQW86pWU_VnQ"/>
     <ownedUseCase xmi:type="uml:UseCase" xmi:id="_FEt3YNnJEfG77YM5Qdec7g" name="Overdue Loans" subject="_yGsdsMNMEfGQW86pWU_VnQ"/>
-    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_XLf2kNnJEfG77YM5Qdec7g" name="Conduct Facility Inspections" subject="_yGsdsMNMEfGQW86pWU_VnQ"/>
-    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_ZXMSENnJEfG77YM5Qdec7g" name="Access Facility Damage" subject="_yGsdsMNMEfGQW86pWU_VnQ"/>
-    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_cyCBQNnJEfG77YM5Qdec7g" name="Record Inspections Offline" subject="_yGsdsMNMEfGQW86pWU_VnQ"/>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_XLf2kNnJEfG77YM5Qdec7g" name="Conduct Facility Inspections" subject="_yGsdsMNMEfGQW86pWU_VnQ">
+      <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="_WajBEN0GEfGpwNKRYFr2kQ" name="ExtensionPoint1"/>
+      <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="_b04i0N0GEfGpwNKRYFr2kQ" name="ExtensionPoint2"/>
+    </ownedUseCase>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_ZXMSENnJEfG77YM5Qdec7g" name="Access Facility Damage" subject="_yGsdsMNMEfGQW86pWU_VnQ">
+      <extend xmi:type="uml:Extend" xmi:id="_b037wN0GEfGpwNKRYFr2kQ" extendedCase="_XLf2kNnJEfG77YM5Qdec7g" extensionLocation="_b04i0N0GEfGpwNKRYFr2kQ"/>
+    </ownedUseCase>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_cyCBQNnJEfG77YM5Qdec7g" name="Record Inspections Offline" subject="_yGsdsMNMEfGQW86pWU_VnQ">
+      <extend xmi:type="uml:Extend" xmi:id="_WabsUN0GEfGpwNKRYFr2kQ" extendedCase="_XLf2kNnJEfG77YM5Qdec7g" extensionLocation="_WajBEN0GEfGpwNKRYFr2kQ"/>
+    </ownedUseCase>
     <ownedUseCase xmi:type="uml:UseCase" xmi:id="_feMskNnJEfG77YM5Qdec7g" name="Respond to IoT Alerts" subject="_yGsdsMNMEfGQW86pWU_VnQ"/>
     <ownedUseCase xmi:type="uml:UseCase" xmi:id="_qZsw0NnJEfG77YM5Qdec7g" name="Log Security Incidents" subject="_yGsdsMNMEfGQW86pWU_VnQ"/>
     <ownedUseCase xmi:type="uml:UseCase" xmi:id="_tCAP0NnJEfG77YM5Qdec7g" name="Send Emergency Broadcast" subject="_yGsdsMNMEfGQW86pWU_VnQ"/>
