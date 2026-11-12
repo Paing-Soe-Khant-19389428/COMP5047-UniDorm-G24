@@ -80,6 +80,49 @@
     <ownedUseCase xmi:type="uml:UseCase" xmi:id="_1wKSwNnJEfG77YM5Qdec7g" name="Conduct Welfare Checks" subject="_yGsdsMNMEfGQW86pWU_VnQ"/>
     <ownedUseCase xmi:type="uml:UseCase" xmi:id="_5Ebf4NnJEfG77YM5Qdec7g" name="Publish Hall Notices" subject="_yGsdsMNMEfGQW86pWU_VnQ"/>
     <ownedUseCase xmi:type="uml:UseCase" xmi:id="_6de9gNnJEfG77YM5Qdec7g" name="Message Residents" subject="_yGsdsMNMEfGQW86pWU_VnQ"/>
+    <packagedElement xmi:type="uml:Component" xmi:id="_rc4O0N7cEfGKkrK-O5GPvw" name="Warden Mobile Application">
+      <packagedElement xmi:type="uml:Usage" xmi:id="_Zkv9YN7hEfGKkrK-O5GPvw" client="_rc4O0N7cEfGKkrK-O5GPvw" supplier="_5380cN7gEfGKkrK-O5GPvw"/>
+      <packagedElement xmi:type="uml:Usage" xmi:id="_UxaUwN7iEfGKkrK-O5GPvw" client="_rc4O0N7cEfGKkrK-O5GPvw" supplier="_F314cN7iEfGKkrK-O5GPvw"/>
+      <packagedElement xmi:type="uml:Usage" xmi:id="_hjBmEN7iEfGKkrK-O5GPvw" client="_rc4O0N7cEfGKkrK-O5GPvw" supplier="_ceQEoN7iEfGKkrK-O5GPvw"/>
+      <packagedElement xmi:type="uml:Usage" xmi:id="_qUEIcN7jEfGKkrK-O5GPvw" client="_rc4O0N7cEfGKkrK-O5GPvw" supplier="_mXdI8N7jEfGKkrK-O5GPvw"/>
+      <packagedElement xmi:type="uml:Usage" xmi:id="_xAVzMN7jEfGKkrK-O5GPvw" client="_rc4O0N7cEfGKkrK-O5GPvw" supplier="_tQgrcN7jEfGKkrK-O5GPvw"/>
+      <packagedElement xmi:type="uml:Usage" xmi:id="_5jdq0N7jEfGKkrK-O5GPvw" client="_rc4O0N7cEfGKkrK-O5GPvw" supplier="_14OIIN7jEfGKkrK-O5GPvw"/>
+      <packagedElement xmi:type="uml:Usage" xmi:id="_5wGRQN7mEfGKkrK-O5GPvw" client="_rc4O0N7cEfGKkrK-O5GPvw" supplier="_uQtZoN7iEfGKkrK-O5GPvw"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_i3gfAN7dEfGKkrK-O5GPvw" name="Warden Access and shift Service">
+      <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_TiS2QN7iEfGKkrK-O5GPvw" client="_i3gfAN7dEfGKkrK-O5GPvw" supplier="_F314cN7iEfGKkrK-O5GPvw" contract="_F314cN7iEfGKkrK-O5GPvw"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_nKn6AN7dEfGKkrK-O5GPvw" name="Maintenance Manegment Service">
+      <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_YPuEIN7hEfGKkrK-O5GPvw" client="_nKn6AN7dEfGKkrK-O5GPvw" supplier="_5380cN7gEfGKkrK-O5GPvw" contract="_5380cN7gEfGKkrK-O5GPvw"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_pybCsN7dEfGKkrK-O5GPvw" name="Parcel Manegment Service">
+      <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_f3XVgN7iEfGKkrK-O5GPvw" client="_pybCsN7dEfGKkrK-O5GPvw" supplier="_ceQEoN7iEfGKkrK-O5GPvw" contract="_ceQEoN7iEfGKkrK-O5GPvw"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_iFVlwN7eEfGKkrK-O5GPvw" name="Visitor and Asset Manegment Service">
+      <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_-aOa4N7iEfGKkrK-O5GPvw" client="_iFVlwN7eEfGKkrK-O5GPvw" supplier="_uQtZoN7iEfGKkrK-O5GPvw" contract="_uQtZoN7iEfGKkrK-O5GPvw"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_loKzUN7eEfGKkrK-O5GPvw" name="Inspection and Minitoring Service">
+      <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_oi-lUN7jEfGKkrK-O5GPvw" client="_loKzUN7eEfGKkrK-O5GPvw" supplier="_mXdI8N7jEfGKkrK-O5GPvw" contract="_mXdI8N7jEfGKkrK-O5GPvw"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_pEEScN7eEfGKkrK-O5GPvw" name="Incident and emergency Service">
+      <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_wG7e8N7jEfGKkrK-O5GPvw" client="_pEEScN7eEfGKkrK-O5GPvw" supplier="_tQgrcN7jEfGKkrK-O5GPvw" contract="_tQgrcN7jEfGKkrK-O5GPvw"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_veTK8N7eEfGKkrK-O5GPvw" name="Resident Communication Service">
+      <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_4ltCEN7jEfGKkrK-O5GPvw" client="_veTK8N7eEfGKkrK-O5GPvw" supplier="_14OIIN7jEfGKkrK-O5GPvw" contract="_14OIIN7jEfGKkrK-O5GPvw"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Interface" xmi:id="_5380cN7gEfGKkrK-O5GPvw" name="IMaintenanceService">
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_QmERgN7pEfGKkrK-O5GPvw" name="getMaintenanceTickets">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_jK5eoN7pEfGKkrK-O5GPvw" name="buildingId">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+      </ownedOperation>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Interface" xmi:id="_F314cN7iEfGKkrK-O5GPvw" name="IWardenShiftService"/>
+    <packagedElement xmi:type="uml:Interface" xmi:id="_ceQEoN7iEfGKkrK-O5GPvw" name="IParcelService"/>
+    <packagedElement xmi:type="uml:Interface" xmi:id="_uQtZoN7iEfGKkrK-O5GPvw" name="IVisitorAssestService"/>
+    <packagedElement xmi:type="uml:Interface" xmi:id="_mXdI8N7jEfGKkrK-O5GPvw" name="IInspectionService"/>
+    <packagedElement xmi:type="uml:Interface" xmi:id="_tQgrcN7jEfGKkrK-O5GPvw" name="IIncidentEmergencyService"/>
+    <packagedElement xmi:type="uml:Interface" xmi:id="_14OIIN7jEfGKkrK-O5GPvw" name="IResidentCommunicationService"/>
   </packagedElement>
   <packagedElement xmi:type="uml:Actor" xmi:id="_PgTewNnEEfG77YM5Qdec7g" name="Warden"/>
   <packagedElement xmi:type="uml:Association" xmi:id="_4FTXcNnEEfG77YM5Qdec7g" memberEnd="_4FXB0NnEEfG77YM5Qdec7g _4FY3ANnEEfG77YM5Qdec7g">
