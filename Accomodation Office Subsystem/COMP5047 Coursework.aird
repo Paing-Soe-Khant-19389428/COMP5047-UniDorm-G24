@@ -7,6 +7,9 @@
   <semanticResources>pathmap://UML_PROFILES/Standard.profile.uml</semanticResources>
   <semanticResources>pathmap://UML_METAMODELS/UML.metamodel.uml</semanticResources>
   <semanticResources>pathmap://UML_METAMODELS/Ecore.metamodel.uml</semanticResources>
+  <semanticResources>platform:/resource/Draft/Draft.uml</semanticResources>
+  <semanticResources>platform:/resource/Draft/Draft.notation</semanticResources>
+  <semanticResources>platform:/resource/Draft/Draft.di</semanticResources>
   <ownedViews xmi:type="viewpoint:DView" uid="_DoEbkMikEfG1y7JLx3DjbQ">
     <viewpoint xmi:type="description:Viewpoint" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.component/description/papyrus_component.odesign#//@ownedViewpoints[name='ComponentDiagram']"/>
   </ownedViews>
