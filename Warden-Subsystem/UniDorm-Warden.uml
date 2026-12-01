@@ -5,7 +5,6 @@
   </packageImport>
   <packagedElement xmi:type="uml:Component" xmi:id="_yGsdsMNMEfGQW86pWU_VnQ" name="UniDorm Warden Subsystem" useCase="_U0pGMNnEEfG77YM5Qdec7g _d9nc4NnEEfG77YM5Qdec7g _mUavwNnEEfG77YM5Qdec7g _lNiKwNnFEfG77YM5Qdec7g _n_Z1cNnFEfG77YM5Qdec7g _xIvYgNnFEfG77YM5Qdec7g _0OVQcNnFEfG77YM5Qdec7g _ch-ogNnIEfG77YM5Qdec7g _grKrcNnIEfG77YM5Qdec7g _iSDwwNnIEfG77YM5Qdec7g _kKCmENnIEfG77YM5Qdec7g _-MI2ANnIEfG77YM5Qdec7g _BPaZwNnJEfG77YM5Qdec7g _DhP5gNnJEfG77YM5Qdec7g _FEt3YNnJEfG77YM5Qdec7g _XLf2kNnJEfG77YM5Qdec7g _ZXMSENnJEfG77YM5Qdec7g _cyCBQNnJEfG77YM5Qdec7g _feMskNnJEfG77YM5Qdec7g _qZsw0NnJEfG77YM5Qdec7g _tCAP0NnJEfG77YM5Qdec7g _xgOHkNnJEfG77YM5Qdec7g _1wKSwNnJEfG77YM5Qdec7g _5Ebf4NnJEfG77YM5Qdec7g _6de9gNnJEfG77YM5Qdec7g">
     <ownedUseCase xmi:type="uml:UseCase" xmi:id="_U0pGMNnEEfG77YM5Qdec7g" name="Authenticate Warden" subject="_yGsdsMNMEfGQW86pWU_VnQ"/>
-    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_Yuiv8NnEEfG77YM5Qdec7g" name="CopyOf_UseCase1_1"/>
     <ownedUseCase xmi:type="uml:UseCase" xmi:id="_d9nc4NnEEfG77YM5Qdec7g" name="Record Shift Handover" subject="_yGsdsMNMEfGQW86pWU_VnQ"/>
     <ownedUseCase xmi:type="uml:UseCase" xmi:id="_mUavwNnEEfG77YM5Qdec7g" name="Update Duty Status" subject="_yGsdsMNMEfGQW86pWU_VnQ"/>
     <ownedUseCase xmi:type="uml:UseCase" xmi:id="_lNiKwNnFEfG77YM5Qdec7g" name="Triage and Dispatch" classifierBehavior="_CAyLQN0JEfGpwNKRYFr2kQ" subject="_yGsdsMNMEfGQW86pWU_VnQ">
@@ -52,7 +51,7 @@
             <upperBound xmi:type="uml:LiteralInteger" xmi:id="_LSlYAOzGEfGa-vB3rBF9Lw" value="1"/>
           </inputValue>
         </node>
-        <node xmi:type="uml:OpaqueAction" xmi:id="_MA_2gN0KEfGpwNKRYFr2kQ" name="Warden Reveiws and Claims Ticket" incoming="_soRqsN0KEfGpwNKRYFr2kQ" outgoing="_WNaKsN0LEfGpwNKRYFr2kQ" inPartition="_UmVBsN0XEfGpwNKRYFr2kQ"/>
+        <node xmi:type="uml:OpaqueAction" xmi:id="_MA_2gN0KEfGpwNKRYFr2kQ" name="Warden Reviews and Claims Ticket" incoming="_soRqsN0KEfGpwNKRYFr2kQ" outgoing="_WNaKsN0LEfGpwNKRYFr2kQ" inPartition="_UmVBsN0XEfGpwNKRYFr2kQ"/>
         <node xmi:type="uml:DecisionNode" xmi:id="_PxvHwN0LEfGpwNKRYFr2kQ" name="DecisionNode8" incoming="_WNaKsN0LEfGpwNKRYFr2kQ" outgoing="_Mb7NEN0MEfGpwNKRYFr2kQ _OrCwAN0MEfGpwNKRYFr2kQ" inPartition="_UmVBsN0XEfGpwNKRYFr2kQ"/>
         <node xmi:type="uml:OpaqueAction" xmi:id="_5fmtAN0LEfGpwNKRYFr2kQ" name="Resolve Ticket Locally" incoming="_OrCwAN0MEfGpwNKRYFr2kQ" outgoing="_e6nV8N0MEfGpwNKRYFr2kQ" inPartition="_UmVBsN0XEfGpwNKRYFr2kQ"/>
         <node xmi:type="uml:OpaqueAction" xmi:id="_CY_IgN0MEfGpwNKRYFr2kQ" name="Escalate Ticket to Contractors" incoming="_Mb7NEN0MEfGpwNKRYFr2kQ" outgoing="_yjAR0N0MEfGpwNKRYFr2kQ" inPartition="_UmVBsN0XEfGpwNKRYFr2kQ"/>
@@ -66,7 +65,7 @@
             <upperBound xmi:type="uml:LiteralInteger" xmi:id="_HBNd4OzQEfGa-vB3rBF9Lw" value="1"/>
           </inputValue>
         </node>
-        <node xmi:type="uml:OpaqueAction" xmi:id="_v5_oMN0MEfGpwNKRYFr2kQ" name="System Record Escalation Status" incoming="_yjAR0N0MEfGpwNKRYFr2kQ" outgoing="_wTfl8N0PEfGpwNKRYFr2kQ" inPartition="_vf794N0WEfGpwNKRYFr2kQ"/>
+        <node xmi:type="uml:OpaqueAction" xmi:id="_v5_oMN0MEfGpwNKRYFr2kQ" name="System Records Escalation Status" incoming="_yjAR0N0MEfGpwNKRYFr2kQ" outgoing="_wTfl8N0PEfGpwNKRYFr2kQ" inPartition="_vf794N0WEfGpwNKRYFr2kQ"/>
         <node xmi:type="uml:ActivityFinalNode" xmi:id="_l0pogN0PEfGpwNKRYFr2kQ" name="ActivityFinalNode20" incoming="_yMLl4N0PEfGpwNKRYFr2kQ" inPartition="_vf794N0WEfGpwNKRYFr2kQ"/>
         <node xmi:type="uml:ActivityFinalNode" xmi:id="_tdb-0N0PEfGpwNKRYFr2kQ" name="ActivityFinalNode21" incoming="_wTfl8N0PEfGpwNKRYFr2kQ" inPartition="_vf794N0WEfGpwNKRYFr2kQ"/>
       </ownedBehavior>
@@ -82,16 +81,16 @@
     </ownedUseCase>
     <ownedUseCase xmi:type="uml:UseCase" xmi:id="_grKrcNnIEfG77YM5Qdec7g" name="Notify Student" subject="_yGsdsMNMEfGQW86pWU_VnQ"/>
     <ownedUseCase xmi:type="uml:UseCase" xmi:id="_iSDwwNnIEfG77YM5Qdec7g" name="Verify Collection" subject="_yGsdsMNMEfGQW86pWU_VnQ"/>
-    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_kKCmENnIEfG77YM5Qdec7g" name="Overdue Parcels" subject="_yGsdsMNMEfGQW86pWU_VnQ"/>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_kKCmENnIEfG77YM5Qdec7g" name="Audit Overdue Parcels" subject="_yGsdsMNMEfGQW86pWU_VnQ"/>
     <ownedUseCase xmi:type="uml:UseCase" xmi:id="_-MI2ANnIEfG77YM5Qdec7g" name="Visitor Check-In" subject="_yGsdsMNMEfGQW86pWU_VnQ"/>
-    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_BPaZwNnJEfG77YM5Qdec7g" name="Tempoary Keys" subject="_yGsdsMNMEfGQW86pWU_VnQ"/>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_BPaZwNnJEfG77YM5Qdec7g" name="Issue Temporary Keys" subject="_yGsdsMNMEfGQW86pWU_VnQ"/>
     <ownedUseCase xmi:type="uml:UseCase" xmi:id="_DhP5gNnJEfG77YM5Qdec7g" name="Loan Equipment" subject="_yGsdsMNMEfGQW86pWU_VnQ"/>
-    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_FEt3YNnJEfG77YM5Qdec7g" name="Overdue Loans" subject="_yGsdsMNMEfGQW86pWU_VnQ"/>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_FEt3YNnJEfG77YM5Qdec7g" name="Track Overdue Asset Loans" subject="_yGsdsMNMEfGQW86pWU_VnQ"/>
     <ownedUseCase xmi:type="uml:UseCase" xmi:id="_XLf2kNnJEfG77YM5Qdec7g" name="Conduct Facility Inspections" subject="_yGsdsMNMEfGQW86pWU_VnQ">
       <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="_WajBEN0GEfGpwNKRYFr2kQ" name="ExtensionPoint1"/>
       <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="_b04i0N0GEfGpwNKRYFr2kQ" name="ExtensionPoint2"/>
     </ownedUseCase>
-    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_ZXMSENnJEfG77YM5Qdec7g" name="Access Facility Damage" subject="_yGsdsMNMEfGQW86pWU_VnQ">
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_ZXMSENnJEfG77YM5Qdec7g" name="Assess Facility Damage" subject="_yGsdsMNMEfGQW86pWU_VnQ">
       <extend xmi:type="uml:Extend" xmi:id="_b037wN0GEfGpwNKRYFr2kQ" extendedCase="_XLf2kNnJEfG77YM5Qdec7g" extensionLocation="_b04i0N0GEfGpwNKRYFr2kQ"/>
     </ownedUseCase>
     <ownedUseCase xmi:type="uml:UseCase" xmi:id="_cyCBQNnJEfG77YM5Qdec7g" name="Record Inspections Offline" subject="_yGsdsMNMEfGQW86pWU_VnQ">
@@ -104,8 +103,10 @@
     <ownedUseCase xmi:type="uml:UseCase" xmi:id="_1wKSwNnJEfG77YM5Qdec7g" name="Conduct Welfare Checks" subject="_yGsdsMNMEfGQW86pWU_VnQ"/>
     <ownedUseCase xmi:type="uml:UseCase" xmi:id="_5Ebf4NnJEfG77YM5Qdec7g" name="Publish Hall Notices" subject="_yGsdsMNMEfGQW86pWU_VnQ"/>
     <ownedUseCase xmi:type="uml:UseCase" xmi:id="_6de9gNnJEfG77YM5Qdec7g" name="Message Residents" subject="_yGsdsMNMEfGQW86pWU_VnQ"/>
-    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_TiS2QN7iEfGKkrK-O5GPvw" client="_yGsdsMNMEfGQW86pWU_VnQ" supplier="_F314cN7iEfGKkrK-O5GPvw" contract="_F314cN7iEfGKkrK-O5GPvw"/>
-    <packagedElement xmi:type="uml:Component" xmi:id="_rc4O0N7cEfGKkrK-O5GPvw" name="Warden Mobile Application">
+    <packagedElement xmi:type="uml:Component" xmi:id="_rc4O0N7cEfGKkrK-O5GPvw" name="Warden Mobile and Desk Application">
+      <ownedComment xmi:type="uml:Comment" xmi:id="_wd_comment_a67aaa0edaed">
+        <body>Warden client (mobile/tablet and desk dashboard). Uses seven Warden subsystem APIs; contains no server-side business logic. FR-WD-1–7.</body>
+      </ownedComment>
       <packagedElement xmi:type="uml:Usage" xmi:id="_Zkv9YN7hEfGKkrK-O5GPvw" client="_rc4O0N7cEfGKkrK-O5GPvw" supplier="_5380cN7gEfGKkrK-O5GPvw"/>
       <packagedElement xmi:type="uml:Usage" xmi:id="_UxaUwN7iEfGKkrK-O5GPvw" client="_rc4O0N7cEfGKkrK-O5GPvw" supplier="_F314cN7iEfGKkrK-O5GPvw"/>
       <packagedElement xmi:type="uml:Usage" xmi:id="_hjBmEN7iEfGKkrK-O5GPvw" client="_rc4O0N7cEfGKkrK-O5GPvw" supplier="_ceQEoN7iEfGKkrK-O5GPvw"/>
@@ -114,40 +115,84 @@
       <packagedElement xmi:type="uml:Usage" xmi:id="_5jdq0N7jEfGKkrK-O5GPvw" client="_rc4O0N7cEfGKkrK-O5GPvw" supplier="_14OIIN7jEfGKkrK-O5GPvw"/>
       <packagedElement xmi:type="uml:Usage" xmi:id="_5wGRQN7mEfGKkrK-O5GPvw" client="_rc4O0N7cEfGKkrK-O5GPvw" supplier="_uQtZoN7iEfGKkrK-O5GPvw"/>
     </packagedElement>
-    <packagedElement xmi:type="uml:Component" xmi:id="_i3gfAN7dEfGKkrK-O5GPvw" name="Warden Access and shift Service"/>
-    <packagedElement xmi:type="uml:Component" xmi:id="_nKn6AN7dEfGKkrK-O5GPvw" name="Maintenance Manegment Service">
+    <packagedElement xmi:type="uml:Component" xmi:id="_i3gfAN7dEfGKkrK-O5GPvw" name="Warden Access and Shift Service">
+      <ownedComment xmi:type="uml:Comment" xmi:id="_wd_comment_719f5a6f528c">
+        <body>Cloud microservice for university SSO-based warden authentication, shift handover notes and duty availability. FR-WD-1.1–1.3. Provides IWardenShiftService.</body>
+      </ownedComment>
+      <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_TiS2QN7iEfGKkrK-O5GPvw" client="_i3gfAN7dEfGKkrK-O5GPvw" supplier="_F314cN7iEfGKkrK-O5GPvw" contract="_F314cN7iEfGKkrK-O5GPvw"/>
+      <ownedDependency xmi:type="uml:Usage" xmi:id="_wd_use_011b5e26de56" client="_i3gfAN7dEfGKkrK-O5GPvw" supplier="_wd_intf_e408ebccd6ab"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_nKn6AN7dEfGKkrK-O5GPvw" name="Maintenance Management Service">
+      <ownedComment xmi:type="uml:Comment" xmi:id="_wd_comment_a8b0ee9520a5">
+        <body>Cloud microservice for AI-prioritised maintenance ticket triage/claim, repair evidence, inventory consumption and reorder, escalation and emergency call-out. FR-WD-2.1–2.4. Provides IMaintenanceService; requires student ticket, AI prioritisation and work-order services.</body>
+      </ownedComment>
       <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_YPuEIN7hEfGKkrK-O5GPvw" client="_nKn6AN7dEfGKkrK-O5GPvw" supplier="_5380cN7gEfGKkrK-O5GPvw" contract="_5380cN7gEfGKkrK-O5GPvw"/>
       <packagedElement xmi:type="uml:Usage" xmi:id="_0omIIOQZEfGI49-xH37OIg" client="_nKn6AN7dEfGKkrK-O5GPvw" supplier="_UdOewOQXEfGI49-xH37OIg"/>
       <packagedElement xmi:type="uml:Usage" xmi:id="_Vv_KUOQbEfGI49-xH37OIg" client="_nKn6AN7dEfGKkrK-O5GPvw" supplier="_YbaLkOQXEfGI49-xH37OIg"/>
       <packagedElement xmi:type="uml:Usage" xmi:id="_h2WfMOQbEfGI49-xH37OIg" client="_nKn6AN7dEfGKkrK-O5GPvw" supplier="_BkdMgOQYEfGI49-xH37OIg"/>
     </packagedElement>
-    <packagedElement xmi:type="uml:Component" xmi:id="_pybCsN7dEfGKkrK-O5GPvw" name="Parcel Manegment Service">
+    <packagedElement xmi:type="uml:Component" xmi:id="_pybCsN7dEfGKkrK-O5GPvw" name="Parcel Management Service">
+      <ownedComment xmi:type="uml:Comment" xmi:id="_wd_comment_95231eb92dfc">
+        <body>Cloud microservice for OCR-based parcel intake, recipient matching, notifications, secure collection and overdue-parcel auditing. FR-WD-3.1–3.4. Provides IParcelService.</body>
+      </ownedComment>
       <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_f3XVgN7iEfGKkrK-O5GPvw" client="_pybCsN7dEfGKkrK-O5GPvw" supplier="_ceQEoN7iEfGKkrK-O5GPvw" contract="_ceQEoN7iEfGKkrK-O5GPvw"/>
+      <ownedDependency xmi:type="uml:Usage" xmi:id="_wd_use_fdaee24428c4" client="_pybCsN7dEfGKkrK-O5GPvw" supplier="_wd_intf_6268012b612e"/>
     </packagedElement>
-    <packagedElement xmi:type="uml:Component" xmi:id="_iFVlwN7eEfGKkrK-O5GPvw" name="Visitor and Asset Manegment Service">
+    <packagedElement xmi:type="uml:Component" xmi:id="_iFVlwN7eEfGKkrK-O5GPvw" name="Visitor and Asset Management Service">
+      <ownedComment xmi:type="uml:Comment" xmi:id="_wd_comment_3a11a2ef8d2f">
+        <body>Cloud microservice for visitor entry verification, temporary keys, loan assets and overdue return monitoring. FR-WD-4.1–4.4. Provides IVisitorAssetService.</body>
+      </ownedComment>
       <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_-aOa4N7iEfGKkrK-O5GPvw" client="_iFVlwN7eEfGKkrK-O5GPvw" supplier="_uQtZoN7iEfGKkrK-O5GPvw" contract="_uQtZoN7iEfGKkrK-O5GPvw"/>
     </packagedElement>
-    <packagedElement xmi:type="uml:Component" xmi:id="_loKzUN7eEfGKkrK-O5GPvw" name="Inspection and Minitoring Service">
+    <packagedElement xmi:type="uml:Component" xmi:id="_loKzUN7eEfGKkrK-O5GPvw" name="Inspection and Monitoring Service">
+      <ownedComment xmi:type="uml:Comment" xmi:id="_wd_comment_27aab73fc563">
+        <body>Cloud microservice for inspections, AI-assisted damage assessment, offline collection/synchronisation and IoT alerts. FR-WD-5.1–5.4. Provides IInspectionService.</body>
+      </ownedComment>
       <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_oi-lUN7jEfGKkrK-O5GPvw" client="_loKzUN7eEfGKkrK-O5GPvw" supplier="_mXdI8N7jEfGKkrK-O5GPvw" contract="_mXdI8N7jEfGKkrK-O5GPvw"/>
+      <ownedDependency xmi:type="uml:Usage" xmi:id="_wd_use_8109cd0800e8" client="_loKzUN7eEfGKkrK-O5GPvw" supplier="_wd_intf_c23f4ae785c6"/>
     </packagedElement>
-    <packagedElement xmi:type="uml:Component" xmi:id="_pEEScN7eEfGKkrK-O5GPvw" name="Incident and emergency Service">
+    <packagedElement xmi:type="uml:Component" xmi:id="_pEEScN7eEfGKkrK-O5GPvw" name="Incident and Emergency Service">
+      <ownedComment xmi:type="uml:Comment" xmi:id="_wd_comment_7664bad4fd37">
+        <body>Cloud microservice for incident logging, emergency broadcasts, headcounts and welfare checks. FR-WD-6.1–6.4. Provides IIncidentEmergencyService.</body>
+      </ownedComment>
       <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_wG7e8N7jEfGKkrK-O5GPvw" client="_pEEScN7eEfGKkrK-O5GPvw" supplier="_tQgrcN7jEfGKkrK-O5GPvw" contract="_tQgrcN7jEfGKkrK-O5GPvw"/>
+      <ownedDependency xmi:type="uml:Usage" xmi:id="_wd_use_16b64cb305bf" client="_pEEScN7eEfGKkrK-O5GPvw" supplier="_wd_intf_c23f4ae785c6"/>
+      <ownedDependency xmi:type="uml:Usage" xmi:id="_wd_use_d7d084825b63" client="_pEEScN7eEfGKkrK-O5GPvw" supplier="_wd_intf_6268012b612e"/>
     </packagedElement>
     <packagedElement xmi:type="uml:Component" xmi:id="_veTK8N7eEfGKkrK-O5GPvw" name="Resident Communication Service">
+      <ownedComment xmi:type="uml:Comment" xmi:id="_wd_comment_3f15544c33e1">
+        <body>Cloud microservice for hall notices and auditable resident-warden messaging, including notification history. FR-WD-7.1–7.2. Provides IResidentCommunicationService.</body>
+      </ownedComment>
       <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_4ltCEN7jEfGKkrK-O5GPvw" client="_veTK8N7eEfGKkrK-O5GPvw" supplier="_14OIIN7jEfGKkrK-O5GPvw" contract="_14OIIN7jEfGKkrK-O5GPvw"/>
+      <ownedDependency xmi:type="uml:Usage" xmi:id="_wd_use_f2d0d0d4f746" client="_veTK8N7eEfGKkrK-O5GPvw" supplier="_wd_intf_6268012b612e"/>
     </packagedElement>
     <packagedElement xmi:type="uml:Interface" xmi:id="_5380cN7gEfGKkrK-O5GPvw" name="IMaintenanceService">
       <ownedOperation xmi:type="uml:Operation" xmi:id="_QmERgN7pEfGKkrK-O5GPvw" name="getMaintenanceTickets">
+        <ownedComment xmi:type="uml:Comment" xmi:id="_wd_comment_73bdcb1ed832">
+          <body>Return the student-submitted, AI-prioritised tickets relevant to the given buildingId, for an authorised on-duty warden (FR-WD-2.1).</body>
+        </ownedComment>
         <ownedParameter xmi:type="uml:Parameter" xmi:id="_jK5eoN7pEfGKkrK-O5GPvw" name="buildingId">
           <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
         </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_wd_return_abc61b9ad9a5" type="_NLIQgOQfEfGI49-xH37OIg" direction="return">
+          <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_wd_mult_bb2a04836367" value="*"/>
+        </ownedParameter>
       </ownedOperation>
       <ownedOperation xmi:type="uml:Operation" xmi:id="_stW7cOQPEfGI49-xH37OIg" name="claimTicket">
+        <ownedComment xmi:type="uml:Comment" xmi:id="_wd_comment_78f8def5bf34">
+          <body>Assign the specified ticketId to the authenticated warden so two people do not inadvertently claim the same maintenance work (FR-WD-2.1).</body>
+        </ownedComment>
         <ownedParameter xmi:type="uml:Parameter" xmi:id="_0wN-oOQPEfGI49-xH37OIg" name="ticketId">
           <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
         </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_wd_return_702a3d35d711" direction="return">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+        </ownedParameter>
       </ownedOperation>
       <ownedOperation xmi:type="uml:Operation" xmi:id="_rcArgOQTEfGI49-xH37OIg" name="closeTicket">
+        <ownedComment xmi:type="uml:Comment" xmi:id="_wd_comment_df8d56095f4e">
+          <body>Close ticketId only after receiving and validating non-empty repairNotes and a post-repair photoId with timestamped evidence (FR-WD-2.3).</body>
+        </ownedComment>
         <ownedParameter xmi:type="uml:Parameter" xmi:id="_7sLuYOQTEfGI49-xH37OIg" name="ticketId">
           <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
         </ownedParameter>
@@ -157,16 +202,28 @@
         <ownedParameter xmi:type="uml:Parameter" xmi:id="_PPxCwOQUEfGI49-xH37OIg" name="photoId">
           <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
         </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_wd_return_7b5034885719" direction="return">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+        </ownedParameter>
       </ownedOperation>
       <ownedOperation xmi:type="uml:Operation" xmi:id="_5hAa0OQUEfGI49-xH37OIg" name="escalateTicket">
+        <ownedComment xmi:type="uml:Comment" xmi:id="_wd_comment_4e536147e287">
+          <body>Forward the specified ticketId with a reason to the central accommodation/contractor work-order service (FR-WD-2.1).</body>
+        </ownedComment>
         <ownedParameter xmi:type="uml:Parameter" xmi:id="_79XvkOQUEfGI49-xH37OIg" name="ticketId">
           <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
         </ownedParameter>
         <ownedParameter xmi:type="uml:Parameter" xmi:id="_-1H_0OQUEfGI49-xH37OIg" name="reason">
           <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
         </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_wd_return_b1e4e2392c8f" direction="return">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+        </ownedParameter>
       </ownedOperation>
       <ownedOperation xmi:type="uml:Operation" xmi:id="_Dw-OwOQVEfGI49-xH37OIg" name="updateSpareParts">
+        <ownedComment xmi:type="uml:Comment" xmi:id="_wd_comment_bdec5d11732a">
+          <body>Record the number quantityUsed of a stock itemId consumed while resolving ticketId and decrement stock accordingly (FR-WD-2.2).</body>
+        </ownedComment>
         <ownedParameter xmi:type="uml:Parameter" xmi:id="_GaaWMOQVEfGI49-xH37OIg" name="itemId">
           <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
         </ownedParameter>
@@ -176,31 +233,52 @@
         <ownedParameter xmi:type="uml:Parameter" xmi:id="_M8T88OQVEfGI49-xH37OIg" name="ticketId">
           <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
         </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_wd_return_4a2150b3e833" direction="return">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+        </ownedParameter>
       </ownedOperation>
       <ownedOperation xmi:type="uml:Operation" xmi:id="_Sfq30OQVEfGI49-xH37OIg" name="reorderSpareParts">
+        <ownedComment xmi:type="uml:Comment" xmi:id="_wd_comment_d9b332e9af4c">
+          <body>Request replenishment of itemId with the specified positive quantity, for stock control (FR-WD-2.2).</body>
+        </ownedComment>
         <ownedParameter xmi:type="uml:Parameter" xmi:id="_VQFxAOQVEfGI49-xH37OIg" name="itemId">
           <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
         </ownedParameter>
         <ownedParameter xmi:type="uml:Parameter" xmi:id="_YVVDoOQVEfGI49-xH37OIg" name="quantity">
           <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
         </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_wd_return_6e97988191dc" direction="return">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+        </ownedParameter>
       </ownedOperation>
       <ownedOperation xmi:type="uml:Operation" xmi:id="_jRfPMOQVEfGI49-xH37OIg" name="requestEmergencyContractor">
+        <ownedComment xmi:type="uml:Comment" xmi:id="_wd_comment_810c0b0b9101">
+          <body>Initiate a pre-approved emergency contractor call-out for ticketId and the provided emergencyType, including outside office hours (FR-WD-2.4).</body>
+        </ownedComment>
         <ownedParameter xmi:type="uml:Parameter" xmi:id="_msmEIOQVEfGI49-xH37OIg" name="ticketId">
           <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
         </ownedParameter>
         <ownedParameter xmi:type="uml:Parameter" xmi:id="_rw5rgOQVEfGI49-xH37OIg" name="emergencyType">
           <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
         </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_wd_return_46c4d7e70de3" direction="return">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+        </ownedParameter>
       </ownedOperation>
     </packagedElement>
     <packagedElement xmi:type="uml:Interface" xmi:id="_F314cN7iEfGKkrK-O5GPvw" name="IWardenShiftService">
       <ownedOperation xmi:type="uml:Operation" xmi:id="_CfJyUOysEfGN7e_3LpWu7A" name="authenticateWarden">
+        <ownedComment xmi:type="uml:Comment" xmi:id="_wd_comment_f7df4621acbc">
+          <body>Validate the university SSO token and check that the authenticated warden has access to their assigned hall/buildings (FR-WD-1.1). Input ssoToken: the identity-provider access token.</body>
+        </ownedComment>
         <ownedParameter xmi:type="uml:Parameter" xmi:id="_FCkxUOysEfGN7e_3LpWu7A" name="ssoToken">
           <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
         </ownedParameter>
       </ownedOperation>
-      <ownedOperation xmi:type="uml:Operation" xmi:id="_NXbuAOytEfGN7e_3LpWu7A" name="recordshiftHandover">
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_NXbuAOytEfGN7e_3LpWu7A" name="recordShiftHandover">
+        <ownedComment xmi:type="uml:Comment" xmi:id="_wd_comment_f0b6c0d8427c">
+          <body>Persist a digital handover for the specified shift, including outstanding issues and notes for incoming wardens (FR-WD-1.2).</body>
+        </ownedComment>
         <ownedParameter xmi:type="uml:Parameter" xmi:id="_ViVS4OytEfGN7e_3LpWu7A" name="shiftId">
           <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
         </ownedParameter>
@@ -209,6 +287,9 @@
         </ownedParameter>
       </ownedOperation>
       <ownedOperation xmi:type="uml:Operation" xmi:id="_c3uMEOytEfGN7e_3LpWu7A" name="updateDutyStatus">
+        <ownedComment xmi:type="uml:Comment" xmi:id="_wd_comment_b5e9fbe3fa3e">
+          <body>Change the specified warden’s availability (On-Duty, On-Patrol, Off-Duty) to drive inquiry and emergency routing (FR-WD-1.3).</body>
+        </ownedComment>
         <ownedParameter xmi:type="uml:Parameter" xmi:id="_fSWbcOytEfGN7e_3LpWu7A" name="wardenId">
           <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
         </ownedParameter>
@@ -219,6 +300,9 @@
     </packagedElement>
     <packagedElement xmi:type="uml:Interface" xmi:id="_ceQEoN7iEfGKkrK-O5GPvw" name="IParcelService">
       <ownedOperation xmi:type="uml:Operation" xmi:id="_zw144OytEfGN7e_3LpWu7A" name="scanParcel">
+        <ownedComment xmi:type="uml:Comment" xmi:id="_wd_comment_1e3e2e31a32d">
+          <body>Scan a parcel label to link parcelId with a resident studentId, using OCR/resident directory information where available (FR-WD-3.1).</body>
+        </ownedComment>
         <ownedParameter xmi:type="uml:Parameter" xmi:id="_1cuL4OytEfGN7e_3LpWu7A" name="parcelId">
           <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
         </ownedParameter>
@@ -226,7 +310,10 @@
           <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
         </ownedParameter>
       </ownedOperation>
-      <ownedOperation xmi:type="uml:Operation" xmi:id="_5hlIcOytEfGN7e_3LpWu7A" name="confirmParcelLocation">
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_5hlIcOytEfGN7e_3LpWu7A" name="confirmParcelRecipient">
+        <ownedComment xmi:type="uml:Comment" xmi:id="_wd_comment_b30c9f62e64c">
+          <body>Confirm that parcelId is matched to the intended resident studentId before automated notifications (FR-WD-3.1–3.2).</body>
+        </ownedComment>
         <ownedParameter xmi:type="uml:Parameter" xmi:id="_7kQx4OytEfGN7e_3LpWu7A" name="parcelId">
           <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
         </ownedParameter>
@@ -235,11 +322,47 @@
         </ownedParameter>
       </ownedOperation>
       <ownedOperation xmi:type="uml:Operation" xmi:id="_AL_K8OyuEfGN7e_3LpWu7A" name="getOverdueParcels">
-        <ownedParameter xmi:type="uml:Parameter" xmi:id="_DM1FwOyuEfGN7e_3LpWu7A" name="buildingId"/>
+        <ownedComment xmi:type="uml:Comment" xmi:id="_wd_comment_c5b4f7f9a6ef">
+          <body>List uncollected parcels associated with buildingId exceeding their configured storage threshold (FR-WD-3.4).</body>
+        </ownedComment>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_DM1FwOyuEfGN7e_3LpWu7A" name="buildingId">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_wd_api_5186f1920dd7" name="verifyParcelCollection" visibility="public">
+        <ownedComment xmi:type="uml:Comment" xmi:id="_wd_comment_bf96575c8fd5">
+          <body>Verify collection QR and record timestamp/warden identity. FR-WD-3.3.</body>
+        </ownedComment>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_wd_param_06a7ad4cfa71" name="parcelId">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_wd_param_a55f8f37c55d" name="studentQRCode">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_wd_param_4d3915bbbdf1" name="wardenId">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_wd_return_2f464a6511a9" direction="return">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+        </ownedParameter>
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_wd_api_1b8221885c8d" name="sendOverdueParcelReminder" visibility="public">
+        <ownedComment xmi:type="uml:Comment" xmi:id="_wd_comment_2c89ee56f8dc">
+          <body>Remind recipient of parcel exceeding storage threshold. FR-WD-3.4.</body>
+        </ownedComment>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_wd_param_3beefed904d1" name="parcelId">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_wd_return_259485cf4dba" direction="return">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+        </ownedParameter>
       </ownedOperation>
     </packagedElement>
-    <packagedElement xmi:type="uml:Interface" xmi:id="_uQtZoN7iEfGKkrK-O5GPvw" name="IVisitorAssestService">
+    <packagedElement xmi:type="uml:Interface" xmi:id="_uQtZoN7iEfGKkrK-O5GPvw" name="IVisitorAssetService">
       <ownedOperation xmi:type="uml:Operation" xmi:id="_0oh5YOyuEfGN7e_3LpWu7A" name="checkInVisitor">
+        <ownedComment xmi:type="uml:Comment" xmi:id="_wd_comment_fedd412e84d6">
+          <body>Verify visitorId, associate the visit with host resident studentId, and record check-in details (FR-WD-4.1).</body>
+        </ownedComment>
         <ownedParameter xmi:type="uml:Parameter" xmi:id="_27IOIOyuEfGN7e_3LpWu7A" name="visitorId">
           <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
         </ownedParameter>
@@ -248,6 +371,9 @@
         </ownedParameter>
       </ownedOperation>
       <ownedOperation xmi:type="uml:Operation" xmi:id="_7UD9QOyuEfGN7e_3LpWu7A" name="issueTemporaryKey">
+        <ownedComment xmi:type="uml:Comment" xmi:id="_wd_comment_a584de90c28a">
+          <body>Issue and audit a temporary keyId for resident studentId after identity and authorisation checks (FR-WD-4.2).</body>
+        </ownedComment>
         <ownedParameter xmi:type="uml:Parameter" xmi:id="_CrxKoOyvEfGN7e_3LpWu7A" name="studentId">
           <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
         </ownedParameter>
@@ -256,6 +382,9 @@
         </ownedParameter>
       </ownedOperation>
       <ownedOperation xmi:type="uml:Operation" xmi:id="_IISdsOyvEfGN7e_3LpWu7A" name="recordAssetLoan">
+        <ownedComment xmi:type="uml:Comment" xmi:id="_wd_comment_c7f97ca51fbd">
+          <body>Track an assetId loaned to studentId; barcode/RFID identify the specific property (FR-WD-4.3).</body>
+        </ownedComment>
         <ownedParameter xmi:type="uml:Parameter" xmi:id="_KbrcoOyvEfGN7e_3LpWu7A" name="studentId">
           <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
         </ownedParameter>
@@ -263,14 +392,34 @@
           <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
         </ownedParameter>
       </ownedOperation>
-      <ownedOperation xmi:type="uml:Operation" xmi:id="_QOB1wOyvEfGN7e_3LpWu7A" name="buildingId">
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_QOB1wOyvEfGN7e_3LpWu7A" name="getOverdueLoans">
+        <ownedComment xmi:type="uml:Comment" xmi:id="_wd_comment_ea400909f3e4">
+          <body>Return overdue loanable equipment for the specified buildingId so wardens can initiate recovery (FR-WD-4.4).</body>
+        </ownedComment>
         <ownedParameter xmi:type="uml:Parameter" xmi:id="_RcWqEOyvEfGN7e_3LpWu7A" name="buildingId">
           <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_wd_api_1faed3f003fa" name="recordAssetReturn" visibility="public">
+        <ownedComment xmi:type="uml:Comment" xmi:id="_wd_comment_2c1515e8d529">
+          <body>Register return of loaned hall property. FR-WD-4.3.</body>
+        </ownedComment>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_wd_param_f62f81bcbcd6" name="assetId">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_wd_param_757de44d2d5f" name="studentId">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_wd_return_bb118ab65120" direction="return">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
         </ownedParameter>
       </ownedOperation>
     </packagedElement>
     <packagedElement xmi:type="uml:Interface" xmi:id="_mXdI8N7jEfGKkrK-O5GPvw" name="IInspectionService">
       <ownedOperation xmi:type="uml:Operation" xmi:id="_hRLNsOyvEfGN7e_3LpWu7A" name="conductInspection">
+        <ownedComment xmi:type="uml:Comment" xmi:id="_wd_comment_98fa15afe3e0">
+          <body>Start a standard checklist inspection for buildingId by wardenId, covering kitchens, bathrooms, fire doors and communal facilities (FR-WD-5.1).</body>
+        </ownedComment>
         <ownedParameter xmi:type="uml:Parameter" xmi:id="_jmKvIOyvEfGN7e_3LpWu7A" name="buildingId">
           <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
         </ownedParameter>
@@ -279,6 +428,9 @@
         </ownedParameter>
       </ownedOperation>
       <ownedOperation xmi:type="uml:Operation" xmi:id="_nYLBIOyvEfGN7e_3LpWu7A" name="recordInspectionOffline">
+        <ownedComment xmi:type="uml:Comment" xmi:id="_wd_comment_04bd8cb6d97b">
+          <body>Store inspection notes locally keyed by inspectionId; synchronise when connectivity returns (FR-WD-5.3).</body>
+        </ownedComment>
         <ownedParameter xmi:type="uml:Parameter" xmi:id="_p-aDkOyvEfGN7e_3LpWu7A" name="inspectionId">
           <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
         </ownedParameter>
@@ -287,6 +439,9 @@
         </ownedParameter>
       </ownedOperation>
       <ownedOperation xmi:type="uml:Operation" xmi:id="_uEyqIOyvEfGN7e_3LpWu7A" name="assessFacilityDamage">
+        <ownedComment xmi:type="uml:Comment" xmi:id="_wd_comment_e2b748d68992">
+          <body>Submit evidence/notes for inspectionId to the AI-assisted damage cost/liability review workflow (FR-WD-5.2).</body>
+        </ownedComment>
         <ownedParameter xmi:type="uml:Parameter" xmi:id="_wuAIEOyvEfGN7e_3LpWu7A" name="inspectionId">
           <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
         </ownedParameter>
@@ -294,9 +449,26 @@
           <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
         </ownedParameter>
       </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_wd_api_b0ca83b3b2df" name="receiveIoTFacilityAlert" visibility="public">
+        <ownedComment xmi:type="uml:Comment" xmi:id="_wd_comment_9dd9d0877dbe">
+          <body>Receive facility safety/condition alert from sensors. FR-WD-5.4.</body>
+        </ownedComment>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_wd_param_5597e1ddc386" name="sensorId">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_wd_param_c41927c2aeb6" name="alertType">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_wd_return_78acb5cac74e" direction="return">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+        </ownedParameter>
+      </ownedOperation>
     </packagedElement>
     <packagedElement xmi:type="uml:Interface" xmi:id="_tQgrcN7jEfGKkrK-O5GPvw" name="IIncidentEmergencyService">
       <ownedOperation xmi:type="uml:Operation" xmi:id="_DVl40OyxEfGN7e_3LpWu7A" name="reportIncident">
+        <ownedComment xmi:type="uml:Comment" xmi:id="_wd_comment_f3c4faf92128">
+          <body>Create an auditable security incident with responsible wardenId, incidentType and supporting description/evidence (FR-WD-6.1).</body>
+        </ownedComment>
         <ownedParameter xmi:type="uml:Parameter" xmi:id="_F1qo4OyxEfGN7e_3LpWu7A" name="wardenId">
           <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
         </ownedParameter>
@@ -308,6 +480,9 @@
         </ownedParameter>
       </ownedOperation>
       <ownedOperation xmi:type="uml:Operation" xmi:id="_L80NUOyxEfGN7e_3LpWu7A" name="triggerEmergencyAlert">
+        <ownedComment xmi:type="uml:Comment" xmi:id="_wd_comment_ff3be5ea1e4f">
+          <body>Broadcast a targeted urgent alert for buildingId and emergencyType (FR-WD-6.2).</body>
+        </ownedComment>
         <ownedParameter xmi:type="uml:Parameter" xmi:id="_N4U3wOyxEfGN7e_3LpWu7A" name="buildingId">
           <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
         </ownedParameter>
@@ -316,7 +491,10 @@
         </ownedParameter>
       </ownedOperation>
       <ownedOperation xmi:type="uml:Operation" xmi:id="_SiuKUOyxEfGN7e_3LpWu7A" name="acknowledgeAlarm">
-        <ownedParameter xmi:type="uml:Parameter" xmi:id="_VNix0OyxEfGN7e_3LpWu7A" name="aralrmId">
+        <ownedComment xmi:type="uml:Comment" xmi:id="_wd_comment_61777aa0893f">
+          <body>Record that wardenId has acknowledged the specified alarmId (FR-WD-6.1–6.2).</body>
+        </ownedComment>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_VNix0OyxEfGN7e_3LpWu7A" name="alarmId">
           <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
         </ownedParameter>
         <ownedParameter xmi:type="uml:Parameter" xmi:id="_WtDcwOyxEfGN7e_3LpWu7A" name="wardenId">
@@ -324,13 +502,44 @@
         </ownedParameter>
       </ownedOperation>
       <ownedOperation xmi:type="uml:Operation" xmi:id="_Yfu7UOyxEfGN7e_3LpWu7A" name="getIncidentStatus">
+        <ownedComment xmi:type="uml:Comment" xmi:id="_wd_comment_f17c45695391">
+          <body>Retrieve the latest state of an incident by incidentId (FR-WD-6.1).</body>
+        </ownedComment>
         <ownedParameter xmi:type="uml:Parameter" xmi:id="_ad0_sOyxEfGN7e_3LpWu7A" name="incidentId">
           <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_wd_api_2c3716ac29a7" name="getEvacuationHeadcount" visibility="public">
+        <ownedComment xmi:type="uml:Comment" xmi:id="_wd_comment_207b905432a3">
+          <body>Retrieve verified safe residents vs expected roll call. FR-WD-6.3.</body>
+        </ownedComment>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_wd_param_50baff35e64d" name="buildingId">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_wd_return_c46268e0a53a" direction="return">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+        </ownedParameter>
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_wd_api_0abb94772fa6" name="recordWelfareCheck" visibility="public">
+        <ownedComment xmi:type="uml:Comment" xmi:id="_wd_comment_42871b9e263f">
+          <body>Record outcomes of requested welfare checks. FR-WD-6.4.</body>
+        </ownedComment>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_wd_param_e9d294b4320c" name="studentId">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_wd_param_e1766896320a" name="notes">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_wd_return_9c0baa62dcad" direction="return">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
         </ownedParameter>
       </ownedOperation>
     </packagedElement>
     <packagedElement xmi:type="uml:Interface" xmi:id="_14OIIN7jEfGKkrK-O5GPvw" name="IResidentCommunicationService">
       <ownedOperation xmi:type="uml:Operation" xmi:id="_C6KroOyyEfGN7e_3LpWu7A" name="sendResidentNotification">
+        <ownedComment xmi:type="uml:Comment" xmi:id="_wd_comment_6e2f57c90690">
+          <body>Send a maintenance/parcel/operations notice to resident studentId using the message text (FR-WD-3.2/7.2).</body>
+        </ownedComment>
         <ownedParameter xmi:type="uml:Parameter" xmi:id="_EropQOyyEfGN7e_3LpWu7A" name="studentId">
           <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
         </ownedParameter>
@@ -339,6 +548,9 @@
         </ownedParameter>
       </ownedOperation>
       <ownedOperation xmi:type="uml:Operation" xmi:id="_JW6soOyyEfGN7e_3LpWu7A" name="broadcastBuildingNotice">
+        <ownedComment xmi:type="uml:Comment" xmi:id="_wd_comment_bd69f5aff241">
+          <body>Distribute a hall-wide bulletin to the specified buildingId, including events and cleaning dates (FR-WD-7.1).</body>
+        </ownedComment>
         <ownedParameter xmi:type="uml:Parameter" xmi:id="_MKm8QOyyEfGN7e_3LpWu7A" name="buildingId">
           <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
         </ownedParameter>
@@ -347,23 +559,116 @@
         </ownedParameter>
       </ownedOperation>
       <ownedOperation xmi:type="uml:Operation" xmi:id="_Q3EEUOyyEfGN7e_3LpWu7A" name="getNotificationHistory">
+        <ownedComment xmi:type="uml:Comment" xmi:id="_wd_comment_5b8b92c87f96">
+          <body>Retrieve an auditable history of notifications issued by the wardenId (FR-WD-7.2).</body>
+        </ownedComment>
         <ownedParameter xmi:type="uml:Parameter" xmi:id="_SwHQoOyyEfGN7e_3LpWu7A" name="wardenId">
           <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
         </ownedParameter>
       </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_wd_api_6ffe40efcdeb" name="sendWardenMessage" visibility="public">
+        <ownedComment xmi:type="uml:Comment" xmi:id="_wd_comment_1e0c765d0a67">
+          <body>Send audited warden-student chat message. FR-WD-7.2.</body>
+        </ownedComment>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_wd_param_2a7946eed32c" name="studentId">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_wd_param_1c0194387f45" name="message">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_wd_return_787960dfcaa9" direction="return">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+        </ownedParameter>
+      </ownedOperation>
     </packagedElement>
     <packagedElement xmi:type="uml:Component" xmi:id="__BR6kOQWEfGI49-xH37OIg" name="Student Maintenance Service">
+      <ownedComment xmi:type="uml:Comment" xmi:id="_wd_comment_87cf90b9d9b7">
+        <body>External student-subsystem integration stub: source of student maintenance tickets. The actual shared API must be aligned with the student team.</body>
+      </ownedComment>
       <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_qY9g0OQYEfGI49-xH37OIg" client="__BR6kOQWEfGI49-xH37OIg" supplier="_UdOewOQXEfGI49-xH37OIg" contract="_UdOewOQXEfGI49-xH37OIg"/>
     </packagedElement>
     <packagedElement xmi:type="uml:Component" xmi:id="_CCtrQOQXEfGI49-xH37OIg" name="Contractor Work Order Service">
+      <ownedComment xmi:type="uml:Comment" xmi:id="_wd_comment_5b2e6556dc13">
+        <body>Accommodation-office integration stub: processes escalated contractor work orders. Real API/signatures must be aligned with the accommodation-office team.</body>
+      </ownedComment>
       <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_sT3HQOQYEfGI49-xH37OIg" client="_CCtrQOQXEfGI49-xH37OIg" supplier="_BkdMgOQYEfGI49-xH37OIg" contract="_BkdMgOQYEfGI49-xH37OIg"/>
     </packagedElement>
-    <packagedElement xmi:type="uml:Component" xmi:id="_FCRzsOQXEfGI49-xH37OIg" name="Shared AI Prioritasation Service">
+    <packagedElement xmi:type="uml:Component" xmi:id="_FCRzsOQXEfGI49-xH37OIg" name="Shared AI Prioritisation Service">
+      <ownedComment xmi:type="uml:Comment" xmi:id="_wd_comment_ba8ff79ba0ac">
+        <body>Shared integration stub: automated maintenance ticket priority. Ownership and API names must be confirmed in group architecture.</body>
+      </ownedComment>
       <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_rl7DMOQYEfGI49-xH37OIg" client="_FCRzsOQXEfGI49-xH37OIg" supplier="_YbaLkOQXEfGI49-xH37OIg" contract="_YbaLkOQXEfGI49-xH37OIg"/>
     </packagedElement>
-    <packagedElement xmi:type="uml:Interface" xmi:id="_UdOewOQXEfGI49-xH37OIg" name="IStudentTicketService"/>
-    <packagedElement xmi:type="uml:Interface" xmi:id="_YbaLkOQXEfGI49-xH37OIg" name="IAIPrioritisationService"/>
-    <packagedElement xmi:type="uml:Interface" xmi:id="_BkdMgOQYEfGI49-xH37OIg" name="IContractorWorkOrderService"/>
+    <packagedElement xmi:type="uml:Interface" xmi:id="_UdOewOQXEfGI49-xH37OIg" name="IStudentTicketService">
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_wd_api_26ebe685a037" name="fetchSubmittedTicket" visibility="public">
+        <ownedComment xmi:type="uml:Comment" xmi:id="_wd_comment_359be3910578">
+          <body>PROVISIONAL integration API. Fetch student maintenance ticket. Confirm with Student team.</body>
+        </ownedComment>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_wd_param_0fbcee8f08c2" name="ticketId">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_wd_return_b06f61439a06" direction="return">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_wd_api_f67ffa826e87" name="updateStudentTicketStatus" visibility="public">
+        <ownedComment xmi:type="uml:Comment" xmi:id="_wd_comment_f135e5138098">
+          <body>PROVISIONAL integration API. Relay resolution/escalation status to Student subsystem.</body>
+        </ownedComment>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_wd_param_c0307369d908" name="ticketId">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_wd_param_8312cd7c55d4" name="status">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_wd_return_a1fb241e5a23" direction="return">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+        </ownedParameter>
+      </ownedOperation>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Interface" xmi:id="_YbaLkOQXEfGI49-xH37OIg" name="IAIPrioritisationService">
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_wd_api_992515e939ba" name="getMaintenancePriority" visibility="public">
+        <ownedComment xmi:type="uml:Comment" xmi:id="_wd_comment_32e1b05fc535">
+          <body>PROVISIONAL integration API. Obtain AI priority classification. Verify with platform/Student team.</body>
+        </ownedComment>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_wd_param_b89e35e00de6" name="ticketId">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_wd_return_9587b55b4fec" direction="return">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+      </ownedOperation>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Interface" xmi:id="_BkdMgOQYEfGI49-xH37OIg" name="IContractorWorkOrderService">
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_wd_api_9439574b01fa" name="dispatchContractor" visibility="public">
+        <ownedComment xmi:type="uml:Comment" xmi:id="_wd_comment_628710684c5a">
+          <body>PROVISIONAL integration API. Submit work order to Accommodation Office/contractor integration.</body>
+        </ownedComment>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_wd_param_e81998200fcb" name="ticketId">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_wd_param_b1e24b2d0315" name="reason">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_wd_param_02d5d4dfc760" name="emergency">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_wd_return_17298a46d65b" direction="return">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_wd_api_adc57bf795bd" name="getContractorJobStatus" visibility="public">
+        <ownedComment xmi:type="uml:Comment" xmi:id="_wd_comment_da9a51ac7743">
+          <body>PROVISIONAL integration API. Read progress of escalated contractor jobs.</body>
+        </ownedComment>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_wd_param_521bdb5f0198" name="workOrderId">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_wd_return_e8879f842eb3" direction="return">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+      </ownedOperation>
+    </packagedElement>
   </packagedElement>
   <packagedElement xmi:type="uml:Actor" xmi:id="_PgTewNnEEfG77YM5Qdec7g" name="Warden"/>
   <packagedElement xmi:type="uml:Association" xmi:id="_4FTXcNnEEfG77YM5Qdec7g" memberEnd="_4FXB0NnEEfG77YM5Qdec7g _4FY3ANnEEfG77YM5Qdec7g">
@@ -430,7 +735,7 @@
     <ownedEnd xmi:type="uml:Property" xmi:id="_PpAt0tnPEfG77YM5Qdec7g" name="triage and dispatch" type="_lNiKwNnFEfG77YM5Qdec7g" association="_Po_fsNnPEfG77YM5Qdec7g"/>
     <ownedEnd xmi:type="uml:Property" xmi:id="_PpAt09nPEfG77YM5Qdec7g" name="student subsystem" type="_3Dg-wNnOEfG77YM5Qdec7g" association="_Po_fsNnPEfG77YM5Qdec7g"/>
   </packagedElement>
-  <packagedElement xmi:type="uml:Actor" xmi:id="_YQ1fQNnPEfG77YM5Qdec7g" name="Accommodation Offic Subsystem"/>
+  <packagedElement xmi:type="uml:Actor" xmi:id="_YQ1fQNnPEfG77YM5Qdec7g" name="Accommodation Office Subsystem"/>
   <packagedElement xmi:type="uml:Association" xmi:id="_iK8X8NnPEfG77YM5Qdec7g" memberEnd="_iK-NINnPEfG77YM5Qdec7g _iK-NIdnPEfG77YM5Qdec7g">
     <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_iK9mENnPEfG77YM5Qdec7g" source="org.eclipse.papyrus">
       <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_iK9mEdnPEfG77YM5Qdec7g" key="nature" value="UML_Nature"/>
@@ -564,14 +869,21 @@
       <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_7EiLoOQrEfGI49-xH37OIg" name="LiteralInteger1"/>
       <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_7EiysOQrEfGI49-xH37OIg" name="LiteralUnlimitedNatural1" value="*"/>
     </ownedAttribute>
+    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_wd_real_81df4bbe829c" client="_HE8VYOQfEfGI49-xH37OIg" supplier="_5380cN7gEfGKkrK-O5GPvw" contract="_5380cN7gEfGKkrK-O5GPvw"/>
     <ownedOperation xmi:type="uml:Operation" xmi:id="_YQ74kOQlEfGI49-xH37OIg" name="getMaintenanceTickets">
       <ownedParameter xmi:type="uml:Parameter" xmi:id="_PgHGsOQmEfGI49-xH37OIg" name="buildingId">
         <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedParameter>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_wd_return_aa93c701d3a9" type="_NLIQgOQfEfGI49-xH37OIg" direction="return">
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_wd_mult_b614296799e8" value="*"/>
       </ownedParameter>
     </ownedOperation>
     <ownedOperation xmi:type="uml:Operation" xmi:id="_ivosEOQlEfGI49-xH37OIg" name="claimTicket">
       <ownedParameter xmi:type="uml:Parameter" xmi:id="_YgT74OQmEfGI49-xH37OIg" name="ticketId">
         <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedParameter>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_wd_return_77348d5a84d3" direction="return">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
       </ownedParameter>
     </ownedOperation>
     <ownedOperation xmi:type="uml:Operation" xmi:id="__OfSUOQlEfGI49-xH37OIg" name="closeTicket">
@@ -584,6 +896,9 @@
       <ownedParameter xmi:type="uml:Parameter" xmi:id="_jt-uMOQmEfGI49-xH37OIg" name="photoId">
         <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
       </ownedParameter>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_wd_return_9470d95453f2" direction="return">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+      </ownedParameter>
     </ownedOperation>
     <ownedOperation xmi:type="uml:Operation" xmi:id="_kEoJEOQlEfGI49-xH37OIg" name="escalateTicket">
       <ownedParameter xmi:type="uml:Parameter" xmi:id="_4CJK8OQmEfGI49-xH37OIg" name="ticketId">
@@ -592,16 +907,22 @@
       <ownedParameter xmi:type="uml:Parameter" xmi:id="_6-HM0OQmEfGI49-xH37OIg" name="reason">
         <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
       </ownedParameter>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_wd_return_f680c7eaea1c" direction="return">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+      </ownedParameter>
     </ownedOperation>
     <ownedOperation xmi:type="uml:Operation" xmi:id="_mp1QwOQlEfGI49-xH37OIg" name="updateSpareParts">
       <ownedParameter xmi:type="uml:Parameter" xmi:id="_ACN_4OQnEfGI49-xH37OIg" name="itemId">
         <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
       </ownedParameter>
-      <ownedParameter xmi:type="uml:Parameter" xmi:id="_CE-h0OQnEfGI49-xH37OIg" name="quantityused">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_CE-h0OQnEfGI49-xH37OIg" name="quantityUsed">
         <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
       </ownedParameter>
       <ownedParameter xmi:type="uml:Parameter" xmi:id="_HCwDYOQnEfGI49-xH37OIg" name="ticketId">
         <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedParameter>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_wd_return_778b2bb43fe9" direction="return">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
       </ownedParameter>
     </ownedOperation>
     <ownedOperation xmi:type="uml:Operation" xmi:id="_oMjAsOQlEfGI49-xH37OIg" name="reorderSpareParts">
@@ -611,6 +932,9 @@
       <ownedParameter xmi:type="uml:Parameter" xmi:id="_NfwjEOQnEfGI49-xH37OIg" name="quantity">
         <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
       </ownedParameter>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_wd_return_47252ea9cf49" direction="return">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+      </ownedParameter>
     </ownedOperation>
     <ownedOperation xmi:type="uml:Operation" xmi:id="_qnmt4OQlEfGI49-xH37OIg" name="requestEmergencyContractor">
       <ownedParameter xmi:type="uml:Parameter" xmi:id="_iBVwwOQnEfGI49-xH37OIg" name="ticketId">
@@ -619,7 +943,13 @@
       <ownedParameter xmi:type="uml:Parameter" xmi:id="_kqSI8OQnEfGI49-xH37OIg" name="emergencyType">
         <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
       </ownedParameter>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_wd_return_30edcae3e50a" direction="return">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+      </ownedParameter>
     </ownedOperation>
+    <ownedDependency xmi:type="uml:Usage" xmi:id="_wd_use_7e5ce5be5520" client="_HE8VYOQfEfGI49-xH37OIg" supplier="_UdOewOQXEfGI49-xH37OIg"/>
+    <ownedDependency xmi:type="uml:Usage" xmi:id="_wd_use_044a0b6a31dd" client="_HE8VYOQfEfGI49-xH37OIg" supplier="_YbaLkOQXEfGI49-xH37OIg"/>
+    <ownedDependency xmi:type="uml:Usage" xmi:id="_wd_use_576ef7214aa0" client="_HE8VYOQfEfGI49-xH37OIg" supplier="_BkdMgOQYEfGI49-xH37OIg"/>
   </packagedElement>
   <packagedElement xmi:type="uml:Class" xmi:id="_NLIQgOQfEfGI49-xH37OIg" name="MaintenanceTicket">
     <ownedAttribute xmi:type="uml:Property" xmi:id="_7LLxwOQhEfGI49-xH37OIg" name="ticketId" visibility="private">
@@ -642,21 +972,24 @@
       <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_ssMjMOQiEfGI49-xH37OIg" name="LiteralInteger1"/>
       <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_ssWUMOQiEfGI49-xH37OIg" name="LiteralUnlimitedNatural1" value="1"/>
     </ownedAttribute>
-    <ownedAttribute xmi:type="uml:Property" xmi:id="_nUUl8uQqEfGI49-xH37OIg" name="sparepartusage" type="_fmbHIOQfEfGI49-xH37OIg" association="_nUTX0OQqEfGI49-xH37OIg">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_nUUl8uQqEfGI49-xH37OIg" name="sparePartUsages" type="_fmbHIOQfEfGI49-xH37OIg" association="_nUTX0OQqEfGI49-xH37OIg">
       <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_vrg9kOQuEfGI49-xH37OIg" name="LiteralInteger1"/>
       <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_vrg9keQuEfGI49-xH37OIg" name="LiteralUnlimitedNatural1" value="*"/>
     </ownedAttribute>
-    <ownedAttribute xmi:type="uml:Property" xmi:id="_M3SJouQuEfGI49-xH37OIg" name="repairevidence" type="_VY3G8OQfEfGI49-xH37OIg" association="_M3Q7gOQuEfGI49-xH37OIg">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_M3SJouQuEfGI49-xH37OIg" name="repairEvidence" type="_VY3G8OQfEfGI49-xH37OIg" association="_M3Q7gOQuEfGI49-xH37OIg">
       <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_rpy0kOQuEfGI49-xH37OIg" name="LiteralInteger1"/>
       <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_rp0pwOQuEfGI49-xH37OIg" name="LiteralUnlimitedNatural1" value="*"/>
     </ownedAttribute>
-    <ownedAttribute xmi:type="uml:Property" xmi:id="_SzKSMuQuEfGI49-xH37OIg" name="contractorrequest" type="_ofy7kOQfEfGI49-xH37OIg" association="_SzJEEOQuEfGI49-xH37OIg">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_SzKSMuQuEfGI49-xH37OIg" name="contractorRequests" type="_ofy7kOQfEfGI49-xH37OIg" association="_SzJEEOQuEfGI49-xH37OIg">
       <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_4GPuMOQuEfGI49-xH37OIg" name="LiteralInteger1"/>
       <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_4GPuMeQuEfGI49-xH37OIg" name="LiteralUnlimitedNatural1" value="*"/>
     </ownedAttribute>
     <ownedOperation xmi:type="uml:Operation" xmi:id="_WdIFsOQyEfGI49-xH37OIg" name="updateStatus">
       <ownedParameter xmi:type="uml:Parameter" xmi:id="_cNL_0OQyEfGI49-xH37OIg" name="newStatus">
         <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedParameter>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_wd_return_6cbfc68e999b" direction="return">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
       </ownedParameter>
     </ownedOperation>
   </packagedElement>
@@ -677,7 +1010,12 @@
       <ownedParameter xmi:type="uml:Parameter" xmi:id="_cJmD0OQzEfGI49-xH37OIg" name="photoId">
         <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
       </ownedParameter>
-      <ownedParameter xmi:type="uml:Parameter" xmi:id="_eV7_kOQzEfGI49-xH37OIg" name="resolutionNotes"/>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_eV7_kOQzEfGI49-xH37OIg" name="resolutionNotes">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedParameter>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_wd_return_fab789f49194" direction="return">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+      </ownedParameter>
     </ownedOperation>
   </packagedElement>
   <packagedElement xmi:type="uml:Class" xmi:id="_d1fVAOQfEfGI49-xH37OIg" name="SparePart">
@@ -693,6 +1031,9 @@
     <ownedOperation xmi:type="uml:Operation" xmi:id="_kADCsOQzEfGI49-xH37OIg" name="adjustStock">
       <ownedParameter xmi:type="uml:Parameter" xmi:id="_oIPnIOQzEfGI49-xH37OIg" name="quantityChange">
         <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+      </ownedParameter>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_wd_return_5b22969fc800" direction="return">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
       </ownedParameter>
     </ownedOperation>
   </packagedElement>
@@ -713,6 +1054,9 @@
     <ownedOperation xmi:type="uml:Operation" xmi:id="_rLq74OQzEfGI49-xH37OIg" name="recordUsage">
       <ownedParameter xmi:type="uml:Parameter" xmi:id="_vnj4YOQzEfGI49-xH37OIg" name="quantityUsed">
         <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+      </ownedParameter>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_wd_return_ebc1eb992432" direction="return">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
       </ownedParameter>
     </ownedOperation>
   </packagedElement>
@@ -738,6 +1082,9 @@
       <ownedParameter xmi:type="uml:Parameter" xmi:id="_2AfwYOQzEfGI49-xH37OIg" name="newStatus">
         <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
       </ownedParameter>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_wd_return_3d5e542ef64c" direction="return">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+      </ownedParameter>
     </ownedOperation>
   </packagedElement>
   <packagedElement xmi:type="uml:Association" xmi:id="_gLKx8OQqEfGI49-xH37OIg" memberEnd="_gLWYIOQqEfGI49-xH37OIg _gLW_MuQqEfGI49-xH37OIg">
@@ -756,7 +1103,7 @@
     <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_JrBJUOQrEfGI49-xH37OIg" source="org.eclipse.papyrus">
       <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_JrBJUeQrEfGI49-xH37OIg" key="nature" value="UML_Nature"/>
     </eAnnotations>
-    <ownedEnd xmi:type="uml:Property" xmi:id="_JrBwYuQrEfGI49-xH37OIg" name="sparepartusage" type="_fmbHIOQfEfGI49-xH37OIg" association="_Jq_7MOQrEfGI49-xH37OIg">
+    <ownedEnd xmi:type="uml:Property" xmi:id="_JrBwYuQrEfGI49-xH37OIg" name="sparePartUsages" type="_fmbHIOQfEfGI49-xH37OIg" association="_Jq_7MOQrEfGI49-xH37OIg">
       <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_1Ra2IOQuEfGI49-xH37OIg" name="LiteralInteger1"/>
       <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_1RcEQOQuEfGI49-xH37OIg" name="LiteralUnlimitedNatural1" value="*"/>
     </ownedEnd>
@@ -773,12 +1120,17 @@
     </eAnnotations>
     <ownedEnd xmi:type="uml:Property" xmi:id="_SzK5QuQuEfGI49-xH37OIg" name="maintenanceticket" type="_NLIQgOQfEfGI49-xH37OIg" association="_SzJEEOQuEfGI49-xH37OIg"/>
   </packagedElement>
-  <packagedElement xmi:type="uml:Interaction" xmi:id="_XNricOQ-EfGI49-xH37OIg" name="Interaction46">
-    <lifeline xmi:type="uml:Lifeline" xmi:id="_sPVXUOQ-EfGI49-xH37OIg" name="wardenUI" coveredBy="_3_UhoORAEfGI49-xH37OIg _3_xNkORAEfGI49-xH37OIg _dWJOIORBEfGI49-xH37OIg _dW6DIORBEfGI49-xH37OIg _PggpIORDEfGI49-xH37OIg _PgtdcORDEfGI49-xH37OIg _uzgjQORJEfGI49-xH37OIg _ouBcoORSEfGI49-xH37OIg _GzypQORGEfGI49-xH37OIg _C5fZEORVEfGI49-xH37OIg _483qIeyzEfGN7e_3LpWu7A"/>
-    <lifeline xmi:type="uml:Lifeline" xmi:id="_wBxuMOQ-EfGI49-xH37OIg" name="maintenanceService" coveredBy="_3_VIsORAEfGI49-xH37OIg _3_wmgORAEfGI49-xH37OIg _dWJ1MORBEfGI49-xH37OIg _dW41AORBEfGI49-xH37OIg _PggpIORDEfGI49-xH37OIg _PgtdcORDEfGI49-xH37OIg _uzjmkORJEfGI49-xH37OIg _9PRpQORJEfGI49-xH37OIg _u0zjwORJEfGI49-xH37OIg _9QIk4ORJEfGI49-xH37OIg _taEKcORREfGI49-xH37OIg _tb-2AORREfGI49-xH37OIg _ouAOgORSEfGI49-xH37OIg _GzypQORGEfGI49-xH37OIg _C5gnMORVEfGI49-xH37OIg _2G59wORcEfGI49-xH37OIg _2JU_oORcEfGI49-xH37OIg _1o1GgOyzEfGN7e_3LpWu7A _1pqM8OyzEfGN7e_3LpWu7A _483qIOyzEfGN7e_3LpWu7A _C6h64ORVEfGI49-xH37OIg _3_ruAORAEfGI49-xH37OIg _dWyHUORBEfGI49-xH37OIg _u0qZ0ORJEfGI49-xH37OIg _C6WUsORVEfGI49-xH37OIg"/>
-    <lifeline xmi:type="uml:Lifeline" xmi:id="_y_0MoOQ-EfGI49-xH37OIg" name="ticket" coveredBy="_PggpIORDEfGI49-xH37OIg _PgtdcORDEfGI49-xH37OIg _taIb4ORREfGI49-xH37OIg _tb7ysORREfGI49-xH37OIg _GzypQORGEfGI49-xH37OIg _1o1tkOyzEfGN7e_3LpWu7A _1ppl4OyzEfGN7e_3LpWu7A _tbtwQORREfGI49-xH37OIg _Ft9s0ORKEfGI49-xH37OIg _Fu0ocORKEfGI49-xH37OIg _1plUcOyzEfGN7e_3LpWu7A"/>
-    <lifeline xmi:type="uml:Lifeline" xmi:id="_601BEOQ-EfGI49-xH37OIg" name="repairEvidence" coveredBy="_PggpIORDEfGI49-xH37OIg _PgtdcORDEfGI49-xH37OIg _9PSQUORJEfGI49-xH37OIg _9QH90ORJEfGI49-xH37OIg _GzypQORGEfGI49-xH37OIg _9QACAORJEfGI49-xH37OIg"/>
-    <lifeline xmi:type="uml:Lifeline" xmi:id="_870iwOQ-EfGI49-xH37OIg" name="contractorRequest" coveredBy="_PggpIORDEfGI49-xH37OIg _PgtdcORDEfGI49-xH37OIg _GzypQORGEfGI49-xH37OIg _2G-2QORcEfGI49-xH37OIg _2JR8UORcEfGI49-xH37OIg _2JCEsORcEfGI49-xH37OIg"/>
+  <packagedElement xmi:type="uml:Interaction" xmi:id="_XNricOQ-EfGI49-xH37OIg" name="Maintenance Ticket Lifecycle">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_wd_lifeline_ba244157dcb6" name="wardenUI" type="_wd_class_d28596de3ee8"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_wd_lifeline_2f01e1ea7dc4" name="maintenanceService" type="_HE8VYOQfEfGI49-xH37OIg"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_wd_lifeline_aa6faf6e9421" name="ticket" type="_NLIQgOQfEfGI49-xH37OIg"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_wd_lifeline_7e66b612b984" name="repairEvidence" type="_VY3G8OQfEfGI49-xH37OIg"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_wd_lifeline_d08a0d3a00ff" name="contractorRequest" type="_ofy7kOQfEfGI49-xH37OIg"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_sPVXUOQ-EfGI49-xH37OIg" name="wardenUI" represents="_wd_lifeline_ba244157dcb6" coveredBy="_3_UhoORAEfGI49-xH37OIg _3_xNkORAEfGI49-xH37OIg _dWJOIORBEfGI49-xH37OIg _dW6DIORBEfGI49-xH37OIg _PggpIORDEfGI49-xH37OIg _PgtdcORDEfGI49-xH37OIg _uzgjQORJEfGI49-xH37OIg _ouBcoORSEfGI49-xH37OIg _GzypQORGEfGI49-xH37OIg _C5fZEORVEfGI49-xH37OIg _483qIeyzEfGN7e_3LpWu7A"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_wBxuMOQ-EfGI49-xH37OIg" name="maintenanceService" represents="_wd_lifeline_2f01e1ea7dc4" coveredBy="_3_VIsORAEfGI49-xH37OIg _3_wmgORAEfGI49-xH37OIg _dWJ1MORBEfGI49-xH37OIg _dW41AORBEfGI49-xH37OIg _PggpIORDEfGI49-xH37OIg _PgtdcORDEfGI49-xH37OIg _uzjmkORJEfGI49-xH37OIg _9PRpQORJEfGI49-xH37OIg _u0zjwORJEfGI49-xH37OIg _9QIk4ORJEfGI49-xH37OIg _taEKcORREfGI49-xH37OIg _tb-2AORREfGI49-xH37OIg _ouAOgORSEfGI49-xH37OIg _GzypQORGEfGI49-xH37OIg _C5gnMORVEfGI49-xH37OIg _2G59wORcEfGI49-xH37OIg _2JU_oORcEfGI49-xH37OIg _1o1GgOyzEfGN7e_3LpWu7A _1pqM8OyzEfGN7e_3LpWu7A _483qIOyzEfGN7e_3LpWu7A _C6h64ORVEfGI49-xH37OIg _3_ruAORAEfGI49-xH37OIg _dWyHUORBEfGI49-xH37OIg _u0qZ0ORJEfGI49-xH37OIg _C6WUsORVEfGI49-xH37OIg"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_y_0MoOQ-EfGI49-xH37OIg" name="ticket" represents="_wd_lifeline_aa6faf6e9421" coveredBy="_PggpIORDEfGI49-xH37OIg _PgtdcORDEfGI49-xH37OIg _taIb4ORREfGI49-xH37OIg _tb7ysORREfGI49-xH37OIg _GzypQORGEfGI49-xH37OIg _1o1tkOyzEfGN7e_3LpWu7A _1ppl4OyzEfGN7e_3LpWu7A _tbtwQORREfGI49-xH37OIg _Ft9s0ORKEfGI49-xH37OIg _Fu0ocORKEfGI49-xH37OIg _1plUcOyzEfGN7e_3LpWu7A"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_601BEOQ-EfGI49-xH37OIg" name="repairEvidence" represents="_wd_lifeline_7e66b612b984" coveredBy="_PggpIORDEfGI49-xH37OIg _PgtdcORDEfGI49-xH37OIg _9PSQUORJEfGI49-xH37OIg _9QH90ORJEfGI49-xH37OIg _GzypQORGEfGI49-xH37OIg _9QACAORJEfGI49-xH37OIg"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_870iwOQ-EfGI49-xH37OIg" name="contractorRequest" represents="_wd_lifeline_d08a0d3a00ff" coveredBy="_PggpIORDEfGI49-xH37OIg _PgtdcORDEfGI49-xH37OIg _GzypQORGEfGI49-xH37OIg _2G-2QORcEfGI49-xH37OIg _2JR8UORcEfGI49-xH37OIg _2JCEsORcEfGI49-xH37OIg"/>
     <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_3_UhoORAEfGI49-xH37OIg" name="Message6SendEvent" covered="_sPVXUOQ-EfGI49-xH37OIg" message="_3_SscORAEfGI49-xH37OIg"/>
     <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_3_VIsORAEfGI49-xH37OIg" name="Message6ReceiveEvent" covered="_wBxuMOQ-EfGI49-xH37OIg" message="_3_SscORAEfGI49-xH37OIg"/>
     <fragment xmi:type="uml:BehaviorExecutionSpecification" xmi:id="_3_ruAORAEfGI49-xH37OIg" name="BehaviorExecutionSpecification9" covered="_wBxuMOQ-EfGI49-xH37OIg" finish="_3_wmgORAEfGI49-xH37OIg" start="_3_VIsORAEfGI49-xH37OIg"/>
@@ -789,8 +1141,8 @@
     <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_dWJOIORBEfGI49-xH37OIg" name="Message16SendEvent" covered="_sPVXUOQ-EfGI49-xH37OIg" message="_dWHY8ORBEfGI49-xH37OIg"/>
     <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_dW41AORBEfGI49-xH37OIg" name="Message21SendEvent" covered="_wBxuMOQ-EfGI49-xH37OIg" message="_dW3m4ORBEfGI49-xH37OIg"/>
     <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_dW6DIORBEfGI49-xH37OIg" name="Message21ReceiveEvent" covered="_sPVXUOQ-EfGI49-xH37OIg" message="_dW3m4ORBEfGI49-xH37OIg"/>
-    <fragment xmi:type="uml:CombinedFragment" xmi:id="_PggpIORDEfGI49-xH37OIg" name="CombinedFragment20" covered="_wBxuMOQ-EfGI49-xH37OIg _870iwOQ-EfGI49-xH37OIg _sPVXUOQ-EfGI49-xH37OIg _y_0MoOQ-EfGI49-xH37OIg _601BEOQ-EfGI49-xH37OIg" interactionOperator="alt">
-      <operand xmi:type="uml:InteractionOperand" xmi:id="_PgtdcORDEfGI49-xH37OIg" name="InteractionOperand0" covered="_wBxuMOQ-EfGI49-xH37OIg _870iwOQ-EfGI49-xH37OIg _sPVXUOQ-EfGI49-xH37OIg _y_0MoOQ-EfGI49-xH37OIg _601BEOQ-EfGI49-xH37OIg">
+    <fragment xmi:type="uml:CombinedFragment" xmi:id="_PggpIORDEfGI49-xH37OIg" name="CombinedFragment20" covered="_y_0MoOQ-EfGI49-xH37OIg _sPVXUOQ-EfGI49-xH37OIg _601BEOQ-EfGI49-xH37OIg _870iwOQ-EfGI49-xH37OIg _wBxuMOQ-EfGI49-xH37OIg" interactionOperator="alt">
+      <operand xmi:type="uml:InteractionOperand" xmi:id="_PgtdcORDEfGI49-xH37OIg" name="InteractionOperand0" covered="_y_0MoOQ-EfGI49-xH37OIg _sPVXUOQ-EfGI49-xH37OIg _601BEOQ-EfGI49-xH37OIg _870iwOQ-EfGI49-xH37OIg _wBxuMOQ-EfGI49-xH37OIg">
         <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_uzgjQORJEfGI49-xH37OIg" name="Message21SendEvent" covered="_sPVXUOQ-EfGI49-xH37OIg" message="_uzc44ORJEfGI49-xH37OIg"/>
         <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_uzjmkORJEfGI49-xH37OIg" name="Message21ReceiveEvent" covered="_wBxuMOQ-EfGI49-xH37OIg" message="_uzc44ORJEfGI49-xH37OIg"/>
         <fragment xmi:type="uml:BehaviorExecutionSpecification" xmi:id="_u0qZ0ORJEfGI49-xH37OIg" name="BehaviorExecutionSpecification24" covered="_wBxuMOQ-EfGI49-xH37OIg" finish="_u0zjwORJEfGI49-xH37OIg" start="_uzjmkORJEfGI49-xH37OIg"/>
@@ -816,15 +1168,15 @@
           </specification>
         </guard>
       </operand>
-      <operand xmi:type="uml:InteractionOperand" xmi:id="_GzypQORGEfGI49-xH37OIg" name="InteractionOperand2" covered="_wBxuMOQ-EfGI49-xH37OIg _870iwOQ-EfGI49-xH37OIg _sPVXUOQ-EfGI49-xH37OIg _y_0MoOQ-EfGI49-xH37OIg _601BEOQ-EfGI49-xH37OIg">
+      <operand xmi:type="uml:InteractionOperand" xmi:id="_GzypQORGEfGI49-xH37OIg" name="InteractionOperand2" covered="_y_0MoOQ-EfGI49-xH37OIg _sPVXUOQ-EfGI49-xH37OIg _601BEOQ-EfGI49-xH37OIg _870iwOQ-EfGI49-xH37OIg _wBxuMOQ-EfGI49-xH37OIg">
         <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_C5gnMORVEfGI49-xH37OIg" name="Message27ReceiveEvent" covered="_wBxuMOQ-EfGI49-xH37OIg" message="_C5cVwORVEfGI49-xH37OIg"/>
         <fragment xmi:type="uml:BehaviorExecutionSpecification" xmi:id="_C6WUsORVEfGI49-xH37OIg" name="BehaviorExecutionSpecification30" covered="_wBxuMOQ-EfGI49-xH37OIg" finish="_C6h64ORVEfGI49-xH37OIg" start="_C5gnMORVEfGI49-xH37OIg"/>
         <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_C5fZEORVEfGI49-xH37OIg" name="Message27SendEvent" covered="_sPVXUOQ-EfGI49-xH37OIg" message="_C5cVwORVEfGI49-xH37OIg"/>
         <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_2G59wORcEfGI49-xH37OIg" name="Message28SendEvent" covered="_wBxuMOQ-EfGI49-xH37OIg" message="_2GypAORcEfGI49-xH37OIg"/>
         <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_2JU_oORcEfGI49-xH37OIg" name="Message33ReceiveEvent" covered="_wBxuMOQ-EfGI49-xH37OIg" message="_2JOR8ORcEfGI49-xH37OIg"/>
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_1o1GgOyzEfGN7e_3LpWu7A" name="UpdateStatusEscalatedSendEvent" covered="_wBxuMOQ-EfGI49-xH37OIg" message="_1ozRUOyzEfGN7e_3LpWu7A"/>
         <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_1o1tkOyzEfGN7e_3LpWu7A" name="UpdateStatusEscalatedReceiveEvent" covered="_y_0MoOQ-EfGI49-xH37OIg" message="_1ozRUOyzEfGN7e_3LpWu7A"/>
         <fragment xmi:type="uml:BehaviorExecutionSpecification" xmi:id="_1plUcOyzEfGN7e_3LpWu7A" name="BehaviorExecutionSpecification36" covered="_y_0MoOQ-EfGI49-xH37OIg" finish="_1ppl4OyzEfGN7e_3LpWu7A" start="_1o1tkOyzEfGN7e_3LpWu7A"/>
-        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_1o1GgOyzEfGN7e_3LpWu7A" name="UpdateStatusEscalatedSendEvent" covered="_wBxuMOQ-EfGI49-xH37OIg" message="_1ozRUOyzEfGN7e_3LpWu7A"/>
         <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_1ppl4OyzEfGN7e_3LpWu7A" name="UpdateStatusEscalatedReplySendEvent" covered="_y_0MoOQ-EfGI49-xH37OIg" message="_1po-0OyzEfGN7e_3LpWu7A"/>
         <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_1pqM8OyzEfGN7e_3LpWu7A" name="UpdateStatusEscalatedReplyReceiveEvent" covered="_wBxuMOQ-EfGI49-xH37OIg" message="_1po-0OyzEfGN7e_3LpWu7A"/>
         <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_483qIOyzEfGN7e_3LpWu7A" name="Message35SendEvent" covered="_wBxuMOQ-EfGI49-xH37OIg" message="_48108OyzEfGN7e_3LpWu7A"/>
@@ -841,21 +1193,171 @@
     <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_2G-2QORcEfGI49-xH37OIg" name="Message28ReceiveEvent" covered="_870iwOQ-EfGI49-xH37OIg" message="_2GypAORcEfGI49-xH37OIg"/>
     <fragment xmi:type="uml:BehaviorExecutionSpecification" xmi:id="_2JCEsORcEfGI49-xH37OIg" name="BehaviorExecutionSpecification31" covered="_870iwOQ-EfGI49-xH37OIg" finish="_2JR8UORcEfGI49-xH37OIg" start="_2G-2QORcEfGI49-xH37OIg"/>
     <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_2JR8UORcEfGI49-xH37OIg" name="Message33SendEvent" covered="_870iwOQ-EfGI49-xH37OIg" message="_2JOR8ORcEfGI49-xH37OIg"/>
-    <message xmi:type="uml:Message" xmi:id="_3_SscORAEfGI49-xH37OIg" name="getMaintenanceTickets(buildingId" receiveEvent="_3_VIsORAEfGI49-xH37OIg" sendEvent="_3_UhoORAEfGI49-xH37OIg"/>
+    <message xmi:type="uml:Message" xmi:id="_3_SscORAEfGI49-xH37OIg" name="getMaintenanceTickets(buildingId)" receiveEvent="_3_VIsORAEfGI49-xH37OIg" sendEvent="_3_UhoORAEfGI49-xH37OIg" signature="_YQ74kOQlEfGI49-xH37OIg"/>
     <message xmi:type="uml:Message" xmi:id="_3_v_cORAEfGI49-xH37OIg" name="ticketList" messageSort="reply" receiveEvent="_3_xNkORAEfGI49-xH37OIg" sendEvent="_3_wmgORAEfGI49-xH37OIg"/>
-    <message xmi:type="uml:Message" xmi:id="_dWHY8ORBEfGI49-xH37OIg" name="claimTicket(ticketId" receiveEvent="_dWJ1MORBEfGI49-xH37OIg" sendEvent="_dWJOIORBEfGI49-xH37OIg"/>
+    <message xmi:type="uml:Message" xmi:id="_dWHY8ORBEfGI49-xH37OIg" name="claimTicket(ticketId)" receiveEvent="_dWJ1MORBEfGI49-xH37OIg" sendEvent="_dWJOIORBEfGI49-xH37OIg" signature="_ivosEOQlEfGI49-xH37OIg"/>
     <message xmi:type="uml:Message" xmi:id="_dW3m4ORBEfGI49-xH37OIg" name="claimResult" messageSort="reply" receiveEvent="_dW6DIORBEfGI49-xH37OIg" sendEvent="_dW41AORBEfGI49-xH37OIg"/>
-    <message xmi:type="uml:Message" xmi:id="_uzc44ORJEfGI49-xH37OIg" name="closeTicket(ticketId, repairNotes, photoId)" receiveEvent="_uzjmkORJEfGI49-xH37OIg" sendEvent="_uzgjQORJEfGI49-xH37OIg"/>
-    <message xmi:type="uml:Message" xmi:id="_9PPNAORJEfGI49-xH37OIg" name="recordEvidence(photoId, repairNotes)" receiveEvent="_9PSQUORJEfGI49-xH37OIg" sendEvent="_9PRpQORJEfGI49-xH37OIg"/>
-    <message xmi:type="uml:Message" xmi:id="_9QGIoORJEfGI49-xH37OIg" name="Message28" messageSort="reply" receiveEvent="_9QIk4ORJEfGI49-xH37OIg" sendEvent="_9QH90ORJEfGI49-xH37OIg"/>
-    <message xmi:type="uml:Message" xmi:id="_tZ7nkORREfGI49-xH37OIg" name="updateStatus(&quot;Closed&quot;)" receiveEvent="_taIb4ORREfGI49-xH37OIg" sendEvent="_taEKcORREfGI49-xH37OIg"/>
-    <message xmi:type="uml:Message" xmi:id="_tb5WcORREfGI49-xH37OIg" name="Message29" messageSort="reply" receiveEvent="_tb-2AORREfGI49-xH37OIg" sendEvent="_tb7ysORREfGI49-xH37OIg"/>
+    <message xmi:type="uml:Message" xmi:id="_uzc44ORJEfGI49-xH37OIg" name="closeTicket(ticketId, repairNotes, photoId)" receiveEvent="_uzjmkORJEfGI49-xH37OIg" sendEvent="_uzgjQORJEfGI49-xH37OIg" signature="__OfSUOQlEfGI49-xH37OIg"/>
+    <message xmi:type="uml:Message" xmi:id="_9PPNAORJEfGI49-xH37OIg" name="recordEvidence(photoId, resolutionNotes)" receiveEvent="_9PSQUORJEfGI49-xH37OIg" sendEvent="_9PRpQORJEfGI49-xH37OIg" signature="_ZVBDYOQzEfGI49-xH37OIg"/>
+    <message xmi:type="uml:Message" xmi:id="_9QGIoORJEfGI49-xH37OIg" name="evidenceRecorded" messageSort="reply" receiveEvent="_9QIk4ORJEfGI49-xH37OIg" sendEvent="_9QH90ORJEfGI49-xH37OIg"/>
+    <message xmi:type="uml:Message" xmi:id="_tZ7nkORREfGI49-xH37OIg" name="updateStatus(&quot;Closed&quot;)" receiveEvent="_taIb4ORREfGI49-xH37OIg" sendEvent="_taEKcORREfGI49-xH37OIg" signature="_WdIFsOQyEfGI49-xH37OIg"/>
+    <message xmi:type="uml:Message" xmi:id="_tb5WcORREfGI49-xH37OIg" name="ticketStatusUpdated" messageSort="reply" receiveEvent="_tb-2AORREfGI49-xH37OIg" sendEvent="_tb7ysORREfGI49-xH37OIg"/>
     <message xmi:type="uml:Message" xmi:id="_ot8kIORSEfGI49-xH37OIg" name="closeResult" messageSort="reply" receiveEvent="_ouBcoORSEfGI49-xH37OIg" sendEvent="_ouAOgORSEfGI49-xH37OIg"/>
-    <message xmi:type="uml:Message" xmi:id="_C5cVwORVEfGI49-xH37OIg" name="escalateTicket(ticketId, reason) " receiveEvent="_C5gnMORVEfGI49-xH37OIg" sendEvent="_C5fZEORVEfGI49-xH37OIg"/>
-    <message xmi:type="uml:Message" xmi:id="_2GypAORcEfGI49-xH37OIg" name="updateRequestStatus(&quot;Pending&quot;)" receiveEvent="_2G-2QORcEfGI49-xH37OIg" sendEvent="_2G59wORcEfGI49-xH37OIg"/>
-    <message xmi:type="uml:Message" xmi:id="_2JOR8ORcEfGI49-xH37OIg" name="Message33" messageSort="reply" receiveEvent="_2JU_oORcEfGI49-xH37OIg" sendEvent="_2JR8UORcEfGI49-xH37OIg"/>
-    <message xmi:type="uml:Message" xmi:id="_1ozRUOyzEfGN7e_3LpWu7A" name="updateStatus(&quot;Escalated&quot;)" receiveEvent="_1o1tkOyzEfGN7e_3LpWu7A" sendEvent="_1o1GgOyzEfGN7e_3LpWu7A"/>
-    <message xmi:type="uml:Message" xmi:id="_1po-0OyzEfGN7e_3LpWu7A" name="Message38" messageSort="reply" receiveEvent="_1pqM8OyzEfGN7e_3LpWu7A" sendEvent="_1ppl4OyzEfGN7e_3LpWu7A"/>
+    <message xmi:type="uml:Message" xmi:id="_C5cVwORVEfGI49-xH37OIg" name="escalateTicket(ticketId, reason) " receiveEvent="_C5gnMORVEfGI49-xH37OIg" sendEvent="_C5fZEORVEfGI49-xH37OIg" signature="_kEoJEOQlEfGI49-xH37OIg"/>
+    <message xmi:type="uml:Message" xmi:id="_2GypAORcEfGI49-xH37OIg" name="updateRequestStatus(&quot;Pending&quot;)" receiveEvent="_2G-2QORcEfGI49-xH37OIg" sendEvent="_2G59wORcEfGI49-xH37OIg" signature="_zx7AAOQzEfGI49-xH37OIg"/>
+    <message xmi:type="uml:Message" xmi:id="_2JOR8ORcEfGI49-xH37OIg" name="workOrderQueued" messageSort="reply" receiveEvent="_2JU_oORcEfGI49-xH37OIg" sendEvent="_2JR8UORcEfGI49-xH37OIg"/>
+    <message xmi:type="uml:Message" xmi:id="_1ozRUOyzEfGN7e_3LpWu7A" name="updateStatus(&quot;Escalated&quot;)" receiveEvent="_1o1tkOyzEfGN7e_3LpWu7A" sendEvent="_1o1GgOyzEfGN7e_3LpWu7A" signature="_WdIFsOQyEfGI49-xH37OIg"/>
+    <message xmi:type="uml:Message" xmi:id="_1po-0OyzEfGN7e_3LpWu7A" name="statusUpdated" messageSort="reply" receiveEvent="_1pqM8OyzEfGN7e_3LpWu7A" sendEvent="_1ppl4OyzEfGN7e_3LpWu7A"/>
     <message xmi:type="uml:Message" xmi:id="_48108OyzEfGN7e_3LpWu7A" name="escalationResult" messageSort="reply" receiveEvent="_483qIeyzEfGN7e_3LpWu7A" sendEvent="_483qIOyzEfGN7e_3LpWu7A"/>
   </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_wd_class_d28596de3ee8" name="WardenMaintenanceClient">
+    <ownedDependency xmi:type="uml:Usage" xmi:id="_wd_use_ec02fbb7045c" client="_wd_class_d28596de3ee8" supplier="_5380cN7gEfGKkrK-O5GPvw"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Interaction" xmi:id="_wd_interaction_f7d10b39088a46" name="Maintenance Spare Parts and Emergency Requests">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_wd_property_2c3ec6d80ca340" name="wardenUI" type="_wd_class_d28596de3ee8"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_wd_property_ac00247814e84e" name="maintenanceService" type="_HE8VYOQfEfGI49-xH37OIg"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_wd_property_4107bcc6a34c41" name="sparePartUsage" type="_fmbHIOQfEfGI49-xH37OIg"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_wd_property_3924ebcd391949" name="sparePart" type="_d1fVAOQfEfGI49-xH37OIg"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_wd_property_c5398e0b125740" name="contractorRequest" type="_ofy7kOQfEfGI49-xH37OIg"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_wd_lifeline_528cd35f196e46" name="wardenUI" represents="_wd_property_2c3ec6d80ca340" coveredBy="_wd_messageoccurrencespecification_c03d3484dd2642 _wd_messageoccurrencespecification_ddb67092e26e4b _wd_messageoccurrencespecification_c81d94df99f740 _wd_messageoccurrencespecification_b784932c5e1a48 _wd_messageoccurrencespecification_9c7e25dd1aa24d _wd_messageoccurrencespecification_98cbaf0ca34c49 _wd_combinedfragment_d1964560b2774b"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_wd_lifeline_93f8860edf474b" name="maintenanceService" represents="_wd_property_ac00247814e84e" coveredBy="_wd_messageoccurrencespecification_1707865b52e146 _wd_messageoccurrencespecification_f457dc89326948 _wd_messageoccurrencespecification_47249322ea184e _wd_messageoccurrencespecification_4344aa473c144a _wd_messageoccurrencespecification_78827aa8556741 _wd_messageoccurrencespecification_e1d0e7318f3345 _wd_messageoccurrencespecification_2206cee9f0b343 _wd_messageoccurrencespecification_d237f7196f7940 _wd_messageoccurrencespecification_997e91406bf54f _wd_messageoccurrencespecification_d847d1ad21024f _wd_messageoccurrencespecification_8f764fd7b99844 _wd_messageoccurrencespecification_c65d2175e46943 _wd_combinedfragment_d1964560b2774b"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_wd_lifeline_3f5c817047a84f" name="sparePartUsage" represents="_wd_property_4107bcc6a34c41" coveredBy="_wd_messageoccurrencespecification_9082b5a4f30744 _wd_messageoccurrencespecification_eda491e2ab894b _wd_combinedfragment_d1964560b2774b"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_wd_lifeline_e781f9f4dd774a" name="sparePart" represents="_wd_property_3924ebcd391949" coveredBy="_wd_messageoccurrencespecification_a83135da388b48 _wd_messageoccurrencespecification_b8c67d90f2f84c _wd_combinedfragment_d1964560b2774b"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_wd_lifeline_99db3e777ba14c" name="contractorRequest" represents="_wd_property_c5398e0b125740" coveredBy="_wd_messageoccurrencespecification_ed3cc86550f140 _wd_messageoccurrencespecification_6d1c5ef54a7149 _wd_combinedfragment_d1964560b2774b"/>
+    <fragment xmi:type="uml:CombinedFragment" xmi:id="_wd_combinedfragment_d1964560b2774b" name="Maintenance request type" covered="_wd_lifeline_e781f9f4dd774a _wd_lifeline_99db3e777ba14c _wd_lifeline_528cd35f196e46 _wd_lifeline_3f5c817047a84f _wd_lifeline_93f8860edf474b" interactionOperator="alt">
+      <operand xmi:type="uml:InteractionOperand" xmi:id="_wd_interactionoperand_35a2a1dda2514d" name="stockUsage">
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_wd_messageoccurrencespecification_c03d3484dd2642" name="updateSparePartsSendEvent" covered="_wd_lifeline_528cd35f196e46" message="_wd_message_647ec163990243"/>
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_wd_messageoccurrencespecification_1707865b52e146" name="updateSparePartsReceiveEvent" covered="_wd_lifeline_93f8860edf474b" message="_wd_message_647ec163990243"/>
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_wd_messageoccurrencespecification_f457dc89326948" name="recordUsageSendEvent" covered="_wd_lifeline_93f8860edf474b" message="_wd_message_8b380eb3a6e444"/>
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_wd_messageoccurrencespecification_9082b5a4f30744" name="recordUsageReceiveEvent" covered="_wd_lifeline_3f5c817047a84f" message="_wd_message_8b380eb3a6e444"/>
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_wd_messageoccurrencespecification_eda491e2ab894b" name="usageRecordedSendEvent" covered="_wd_lifeline_3f5c817047a84f" message="_wd_message_6d2264727a0a4d"/>
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_wd_messageoccurrencespecification_47249322ea184e" name="usageRecordedReceiveEvent" covered="_wd_lifeline_93f8860edf474b" message="_wd_message_6d2264727a0a4d"/>
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_wd_messageoccurrencespecification_4344aa473c144a" name="adjustStockSendEvent" covered="_wd_lifeline_93f8860edf474b" message="_wd_message_10c43810b50149"/>
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_wd_messageoccurrencespecification_a83135da388b48" name="adjustStockReceiveEvent" covered="_wd_lifeline_e781f9f4dd774a" message="_wd_message_10c43810b50149"/>
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_wd_messageoccurrencespecification_b8c67d90f2f84c" name="stockAdjustedSendEvent" covered="_wd_lifeline_e781f9f4dd774a" message="_wd_message_d66c6b753cca42"/>
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_wd_messageoccurrencespecification_78827aa8556741" name="stockAdjustedReceiveEvent" covered="_wd_lifeline_93f8860edf474b" message="_wd_message_d66c6b753cca42"/>
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_wd_messageoccurrencespecification_e1d0e7318f3345" name="stockUsageResultSendEvent" covered="_wd_lifeline_93f8860edf474b" message="_wd_message_b4db2d7123e84d"/>
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_wd_messageoccurrencespecification_ddb67092e26e4b" name="stockUsageResultReceiveEvent" covered="_wd_lifeline_528cd35f196e46" message="_wd_message_b4db2d7123e84d"/>
+        <guard xmi:type="uml:InteractionConstraint" xmi:id="_wd_interactionconstraint_c840eb5b2fdb40" name="stockUsageGuard">
+          <specification xmi:type="uml:OpaqueExpression" xmi:id="_wd_opaqueexpression_940748e5371f40">
+            <language>Natural Language</language>
+            <body>repair uses spare parts</body>
+          </specification>
+        </guard>
+      </operand>
+      <operand xmi:type="uml:InteractionOperand" xmi:id="_wd_interactionoperand_2d22854b38aa4b" name="stockReorder">
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_wd_messageoccurrencespecification_c81d94df99f740" name="reorderSparePartsSendEvent" covered="_wd_lifeline_528cd35f196e46" message="_wd_message_9cd4be8e8e9b43"/>
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_wd_messageoccurrencespecification_2206cee9f0b343" name="reorderSparePartsReceiveEvent" covered="_wd_lifeline_93f8860edf474b" message="_wd_message_9cd4be8e8e9b43"/>
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_wd_messageoccurrencespecification_d237f7196f7940" name="reorderConfirmedSendEvent" covered="_wd_lifeline_93f8860edf474b" message="_wd_message_107947a21f8c41"/>
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_wd_messageoccurrencespecification_b784932c5e1a48" name="reorderConfirmedReceiveEvent" covered="_wd_lifeline_528cd35f196e46" message="_wd_message_107947a21f8c41"/>
+        <guard xmi:type="uml:InteractionConstraint" xmi:id="_wd_interactionconstraint_a493f4b4aa214c" name="stockReorderGuard">
+          <specification xmi:type="uml:OpaqueExpression" xmi:id="_wd_opaqueexpression_154ce72c3e7249">
+            <language>Natural Language</language>
+            <body>stock below threshold</body>
+          </specification>
+        </guard>
+      </operand>
+      <operand xmi:type="uml:InteractionOperand" xmi:id="_wd_interactionoperand_2c4e1cdf540b4d" name="emergency">
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_wd_messageoccurrencespecification_9c7e25dd1aa24d" name="requestEmergencyContractorSendEvent" covered="_wd_lifeline_528cd35f196e46" message="_wd_message_f7129b77b4ce45"/>
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_wd_messageoccurrencespecification_997e91406bf54f" name="requestEmergencyContractorReceiveEvent" covered="_wd_lifeline_93f8860edf474b" message="_wd_message_f7129b77b4ce45"/>
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_wd_messageoccurrencespecification_d847d1ad21024f" name="updateRequestStatusSendEvent" covered="_wd_lifeline_93f8860edf474b" message="_wd_message_f881e3d2508a4b"/>
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_wd_messageoccurrencespecification_ed3cc86550f140" name="updateRequestStatusReceiveEvent" covered="_wd_lifeline_99db3e777ba14c" message="_wd_message_f881e3d2508a4b"/>
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_wd_messageoccurrencespecification_6d1c5ef54a7149" name="contractorCalloutRecordedSendEvent" covered="_wd_lifeline_99db3e777ba14c" message="_wd_message_ea4f238e77ff45"/>
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_wd_messageoccurrencespecification_8f764fd7b99844" name="contractorCalloutRecordedReceiveEvent" covered="_wd_lifeline_93f8860edf474b" message="_wd_message_ea4f238e77ff45"/>
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_wd_messageoccurrencespecification_c65d2175e46943" name="emergencyRequestResultSendEvent" covered="_wd_lifeline_93f8860edf474b" message="_wd_message_b3769818a98145"/>
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_wd_messageoccurrencespecification_98cbaf0ca34c49" name="emergencyRequestResultReceiveEvent" covered="_wd_lifeline_528cd35f196e46" message="_wd_message_b3769818a98145"/>
+        <guard xmi:type="uml:InteractionConstraint" xmi:id="_wd_interactionconstraint_56ef7092476843" name="emergencyGuard">
+          <specification xmi:type="uml:OpaqueExpression" xmi:id="_wd_opaqueexpression_10fb3cd854624d">
+            <language>Natural Language</language>
+            <body>emergency contractor required</body>
+          </specification>
+        </guard>
+      </operand>
+    </fragment>
+    <message xmi:type="uml:Message" xmi:id="_wd_message_647ec163990243" name="updateSpareParts(itemId, quantityUsed, ticketId)" receiveEvent="_wd_messageoccurrencespecification_1707865b52e146" sendEvent="_wd_messageoccurrencespecification_c03d3484dd2642" signature="_mp1QwOQlEfGI49-xH37OIg"/>
+    <message xmi:type="uml:Message" xmi:id="_wd_message_8b380eb3a6e444" name="recordUsage(quantityUsed)" receiveEvent="_wd_messageoccurrencespecification_9082b5a4f30744" sendEvent="_wd_messageoccurrencespecification_f457dc89326948" signature="_rLq74OQzEfGI49-xH37OIg"/>
+    <message xmi:type="uml:Message" xmi:id="_wd_message_6d2264727a0a4d" name="usageRecorded" messageSort="reply" receiveEvent="_wd_messageoccurrencespecification_47249322ea184e" sendEvent="_wd_messageoccurrencespecification_eda491e2ab894b"/>
+    <message xmi:type="uml:Message" xmi:id="_wd_message_10c43810b50149" name="adjustStock(-quantityUsed)" receiveEvent="_wd_messageoccurrencespecification_a83135da388b48" sendEvent="_wd_messageoccurrencespecification_4344aa473c144a" signature="_kADCsOQzEfGI49-xH37OIg"/>
+    <message xmi:type="uml:Message" xmi:id="_wd_message_d66c6b753cca42" name="stockAdjusted" messageSort="reply" receiveEvent="_wd_messageoccurrencespecification_78827aa8556741" sendEvent="_wd_messageoccurrencespecification_b8c67d90f2f84c"/>
+    <message xmi:type="uml:Message" xmi:id="_wd_message_b4db2d7123e84d" name="stockUsageResult" messageSort="reply" receiveEvent="_wd_messageoccurrencespecification_ddb67092e26e4b" sendEvent="_wd_messageoccurrencespecification_e1d0e7318f3345"/>
+    <message xmi:type="uml:Message" xmi:id="_wd_message_9cd4be8e8e9b43" name="reorderSpareParts(itemId, quantity)" receiveEvent="_wd_messageoccurrencespecification_2206cee9f0b343" sendEvent="_wd_messageoccurrencespecification_c81d94df99f740" signature="_oMjAsOQlEfGI49-xH37OIg"/>
+    <message xmi:type="uml:Message" xmi:id="_wd_message_107947a21f8c41" name="reorderConfirmed" messageSort="reply" receiveEvent="_wd_messageoccurrencespecification_b784932c5e1a48" sendEvent="_wd_messageoccurrencespecification_d237f7196f7940"/>
+    <message xmi:type="uml:Message" xmi:id="_wd_message_f7129b77b4ce45" name="requestEmergencyContractor(ticketId, emergencyType)" receiveEvent="_wd_messageoccurrencespecification_997e91406bf54f" sendEvent="_wd_messageoccurrencespecification_9c7e25dd1aa24d" signature="_qnmt4OQlEfGI49-xH37OIg"/>
+    <message xmi:type="uml:Message" xmi:id="_wd_message_f881e3d2508a4b" name="updateRequestStatus(&quot;Emergency&quot;)" receiveEvent="_wd_messageoccurrencespecification_ed3cc86550f140" sendEvent="_wd_messageoccurrencespecification_d847d1ad21024f" signature="_zx7AAOQzEfGI49-xH37OIg"/>
+    <message xmi:type="uml:Message" xmi:id="_wd_message_ea4f238e77ff45" name="contractorCalloutRecorded" messageSort="reply" receiveEvent="_wd_messageoccurrencespecification_8f764fd7b99844" sendEvent="_wd_messageoccurrencespecification_6d1c5ef54a7149"/>
+    <message xmi:type="uml:Message" xmi:id="_wd_message_b3769818a98145" name="emergencyRequestResult" messageSort="reply" receiveEvent="_wd_messageoccurrencespecification_98cbaf0ca34c49" sendEvent="_wd_messageoccurrencespecification_c65d2175e46943"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_wd_intf_e408ebccd6ab" name="IUniversitySSO">
+    <ownedComment xmi:type="uml:Comment" xmi:id="_wd_note_2f31b37138d5">
+      <body>EXTERNAL / PROVISIONAL contract for integration; verify the operation names and types against responsible group subsystem before merging.</body>
+    </ownedComment>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_wd_api_7d11ca2c8859" name="validateWardenToken" visibility="public">
+      <ownedComment xmi:type="uml:Comment" xmi:id="_wd_comment_660a6eb7128c">
+        <body>PROVISIONAL external interface — Validate university SSO token for warden authentication. FR-WD-1.1.</body>
+      </ownedComment>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_wd_param_c4f7f3190f7b" name="ssoToken">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedParameter>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_wd_return_d3d892fab0f1" direction="return">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="_wd_comp_31e3a7b8d44c" name="University SSO Gateway (external)">
+    <ownedComment xmi:type="uml:Comment" xmi:id="_wd_note_896d90f8a674">
+      <body>External integration stub only. Service definition and final interface signatures must be reconciled with responsible subsystem team.</body>
+    </ownedComment>
+    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_wd_real_0277cc00f9a3" client="_wd_comp_31e3a7b8d44c" supplier="_wd_intf_e408ebccd6ab" contract="_wd_intf_e408ebccd6ab"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_wd_intf_c23f4ae785c6" name="IIoTFacilityAlertFeed">
+    <ownedComment xmi:type="uml:Comment" xmi:id="_wd_note_9cb0de2f707e">
+      <body>EXTERNAL / PROVISIONAL contract for integration; verify the operation names and types against responsible group subsystem before merging.</body>
+    </ownedComment>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_wd_api_dff60ab76fcd" name="getFacilityAlerts" visibility="public">
+      <ownedComment xmi:type="uml:Comment" xmi:id="_wd_comment_a7e4eee58ac4">
+        <body>PROVISIONAL external interface — Read sensor events for monitored facilities. FR-WD-5.4.</body>
+      </ownedComment>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_wd_param_7b61228b5a75" name="buildingId">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedParameter>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_wd_return_31380dd35458" direction="return">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="_wd_comp_9e15e78976b5" name="IoT Sensor Gateway (external)">
+    <ownedComment xmi:type="uml:Comment" xmi:id="_wd_note_2101960599ec">
+      <body>External integration stub only. Service definition and final interface signatures must be reconciled with responsible subsystem team.</body>
+    </ownedComment>
+    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_wd_real_4569479b5833" client="_wd_comp_9e15e78976b5" supplier="_wd_intf_c23f4ae785c6" contract="_wd_intf_c23f4ae785c6"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_wd_intf_6268012b612e" name="IPlatformNotificationGateway">
+    <ownedComment xmi:type="uml:Comment" xmi:id="_wd_note_4278ecabd5c1">
+      <body>EXTERNAL / PROVISIONAL contract for integration; verify the operation names and types against responsible group subsystem before merging.</body>
+    </ownedComment>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_wd_api_ead495675ada" name="sendPushNotification" visibility="public">
+      <ownedComment xmi:type="uml:Comment" xmi:id="_wd_comment_c769746a90d2">
+        <body>PROVISIONAL external interface — Deliver parcel, maintenance or emergency notifications. FR-WD-3.2/6.2.</body>
+      </ownedComment>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_wd_param_e318b14f500b" name="residentId">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedParameter>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_wd_param_0c820035793b" name="message">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedParameter>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_wd_return_ff1151ec09f6" direction="return">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="_wd_comp_fdd43adc195d" name="Platform Notification Gateway (external)">
+    <ownedComment xmi:type="uml:Comment" xmi:id="_wd_note_41ea3e0aa4d4">
+      <body>External integration stub only. Service definition and final interface signatures must be reconciled with responsible subsystem team.</body>
+    </ownedComment>
+    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_wd_real_5198ed89919b" client="_wd_comp_fdd43adc195d" supplier="_wd_intf_6268012b612e" contract="_wd_intf_6268012b612e"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="_1zoroO2gEfG5E8bECwrvEw" client="_HE8VYOQfEfGI49-xH37OIg" supplier="_UdOewOQXEfGI49-xH37OIg"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="_8yCoMO2gEfG5E8bECwrvEw" client="_HE8VYOQfEfGI49-xH37OIg" supplier="_YbaLkOQXEfGI49-xH37OIg"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="_-GhH0O2gEfG5E8bECwrvEw" client="_HE8VYOQfEfGI49-xH37OIg" supplier="_BkdMgOQYEfGI49-xH37OIg"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="_Y8X6gO2iEfG5E8bECwrvEw" client="_wd_class_d28596de3ee8" supplier="_5380cN7gEfGKkrK-O5GPvw"/>
 </uml:Model>
