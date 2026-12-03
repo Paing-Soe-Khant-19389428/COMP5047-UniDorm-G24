@@ -96,3 +96,28 @@ Tasks to Complete
 >	Prepare supporting documentation for the architectural design.
 >	Prepare a shared document for the group project management report.
 
+Seventh Meeting and Project Discussion (2 Dec 2026)
+
+Meeting method - In-person collabration
+Meeting duration – 1 hour
+Meeting location - Library, John Henry Brookes Building, Oxford Brookes University
+Team members involved - Paing, Ahmed, Samiya
+
+Tasks Discussed 
+
+> Reviewed the progress of individual subsystem designs and provided feedback on each other's architectural designs.
+> Discussed the remaining individual and group coursework tasks before the submission deadline of 4 December 2026.
+> Discussed the development of the whole-system component diagram for Task 4(b), integrating the Student, Warden and Accommodation Office subsystems.
+> Discussed the components and interfaces required to support communication between the three subsystems.
+> Discussed the preparation of supporting documentation for the integrated system architecture.
+> Reviewed the requirements for the team project management report and identified the remaining sections to be completed.
+> Allocated responsibilities among the three team members for completing different sections of the team report.
+> Paing was assigned responsibility for preparing the integrated component diagram, explaining component integration and diagram responsibilities, and documenting integration decisions and architectural changes, if any.
+
+Tasks to Complete
+
+> Complete the remaining individual subsystem diagrams and supporting documentation.
+> Complete the integrated component diagram for the whole UniDorm system.
+> Prepare supporting documentation explaining the integration of the three subsystems.
+> Review the completed team report and integrated component diagram before the final submission.
+> Commit and push the completed coursework files and group meeting notes to the appropriate branches in the group GitHub repository.
