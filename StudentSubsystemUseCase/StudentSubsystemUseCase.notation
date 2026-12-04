@@ -1,0 +1,604 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmlns:notation="http://www.eclipse.org/gmf/runtime/1.0.3/notation" xmlns:xmi="http://www.omg.org/XMI" xmlns:style="http://www.eclipse.org/papyrus/infra/gmfdiag/style" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:version="2.0">
+  <notation:Diagram xmi:id="_UCD0001" type="UseCase" name="Student Use Case Diagram" measurementUnit="Pixel">
+    <children xmi:type="notation:Shape" xmi:id="_uc0154" type="Classifier_SubjectShape">
+      <children xmi:type="notation:DecorationNode" xmi:id="_uc0155" type="Classifier_NameLabel"/>
+      <children xmi:type="notation:DecorationNode" xmi:id="_uc0156" type="Classifier_FloatingNameLabel">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_uc0157" y="15"/>
+      </children>
+      <children xmi:type="notation:BasicCompartment" xmi:id="_uc0158" type="Classifier_UseCaseCompartment">
+        <children xmi:type="notation:Shape" xmi:id="_uc0001" type="UseCase_Shape_CCN">
+          <children xmi:type="notation:DecorationNode" xmi:id="_uc0002" type="UseCase_NameLabel_CCN"/>
+          <children xmi:type="notation:DecorationNode" xmi:id="_uc0003" type="UseCase_FloatingNameLabel_CCN">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_uc0004" y="15"/>
+          </children>
+          <children xmi:type="notation:BasicCompartment" xmi:id="_uc0005" type="UseCase_ExtensionPointCompartment_CCN">
+            <styles xmi:type="notation:SortingStyle" xmi:id="_uc0006"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_uc0007"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_uc0008"/>
+          </children>
+          <element xmi:type="uml:UseCase" href="StudentSubsystemUseCase.uml#_uc_apply"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_uc0009" x="40" y="130" width="270" height="70"/>
+        </children>
+        <children xmi:type="notation:Shape" xmi:id="_uc0010" type="UseCase_Shape_CCN">
+          <children xmi:type="notation:DecorationNode" xmi:id="_uc0011" type="UseCase_NameLabel_CCN"/>
+          <children xmi:type="notation:DecorationNode" xmi:id="_uc0012" type="UseCase_FloatingNameLabel_CCN">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_uc0013" y="15"/>
+          </children>
+          <children xmi:type="notation:BasicCompartment" xmi:id="_uc0014" type="UseCase_ExtensionPointCompartment_CCN">
+            <styles xmi:type="notation:SortingStyle" xmi:id="_uc0015"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_uc0016"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_uc0017"/>
+          </children>
+          <element xmi:type="uml:UseCase" href="StudentSubsystemUseCase.uml#_uc_pay"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_uc0018" x="40" y="250" width="270" height="70"/>
+        </children>
+        <children xmi:type="notation:Shape" xmi:id="_uc0019" type="UseCase_Shape_CCN">
+          <children xmi:type="notation:DecorationNode" xmi:id="_uc0020" type="UseCase_NameLabel_CCN"/>
+          <children xmi:type="notation:DecorationNode" xmi:id="_uc0021" type="UseCase_FloatingNameLabel_CCN">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_uc0022" y="15"/>
+          </children>
+          <children xmi:type="notation:BasicCompartment" xmi:id="_uc0023" type="UseCase_ExtensionPointCompartment_CCN">
+            <styles xmi:type="notation:SortingStyle" xmi:id="_uc0024"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_uc0025"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_uc0026"/>
+          </children>
+          <element xmi:type="uml:UseCase" href="StudentSubsystemUseCase.uml#_uc_checkin"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_uc0027" x="40" y="370" width="270" height="70"/>
+        </children>
+        <children xmi:type="notation:Shape" xmi:id="_uc0028" type="UseCase_Shape_CCN">
+          <children xmi:type="notation:DecorationNode" xmi:id="_uc0029" type="UseCase_NameLabel_CCN"/>
+          <children xmi:type="notation:DecorationNode" xmi:id="_uc0030" type="UseCase_FloatingNameLabel_CCN">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_uc0031" y="15"/>
+          </children>
+          <children xmi:type="notation:BasicCompartment" xmi:id="_uc0032" type="UseCase_ExtensionPointCompartment_CCN">
+            <styles xmi:type="notation:SortingStyle" xmi:id="_uc0033"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_uc0034"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_uc0035"/>
+          </children>
+          <element xmi:type="uml:UseCase" href="StudentSubsystemUseCase.uml#_uc_unlock"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_uc0036" x="40" y="490" width="270" height="70"/>
+        </children>
+        <children xmi:type="notation:Shape" xmi:id="_uc0037" type="UseCase_Shape_CCN">
+          <children xmi:type="notation:DecorationNode" xmi:id="_uc0038" type="UseCase_NameLabel_CCN"/>
+          <children xmi:type="notation:DecorationNode" xmi:id="_uc0039" type="UseCase_FloatingNameLabel_CCN">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_uc0040" y="15"/>
+          </children>
+          <children xmi:type="notation:BasicCompartment" xmi:id="_uc0041" type="UseCase_ExtensionPointCompartment_CCN">
+            <styles xmi:type="notation:SortingStyle" xmi:id="_uc0042"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_uc0043"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_uc0044"/>
+          </children>
+          <element xmi:type="uml:UseCase" href="StudentSubsystemUseCase.uml#_uc_guest"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_uc0045" x="40" y="590" width="270" height="70"/>
+        </children>
+        <children xmi:type="notation:Shape" xmi:id="_uc0046" type="UseCase_Shape_CCN">
+          <children xmi:type="notation:DecorationNode" xmi:id="_uc0047" type="UseCase_NameLabel_CCN"/>
+          <children xmi:type="notation:DecorationNode" xmi:id="_uc0048" type="UseCase_FloatingNameLabel_CCN">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_uc0049" y="15"/>
+          </children>
+          <children xmi:type="notation:BasicCompartment" xmi:id="_uc0050" type="UseCase_ExtensionPointCompartment_CCN">
+            <styles xmi:type="notation:SortingStyle" xmi:id="_uc0051"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_uc0052"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_uc0053"/>
+          </children>
+          <element xmi:type="uml:UseCase" href="StudentSubsystemUseCase.uml#_uc_iot"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_uc0054" x="40" y="690" width="270" height="70"/>
+        </children>
+        <children xmi:type="notation:Shape" xmi:id="_uc0055" type="UseCase_Shape_CCN">
+          <children xmi:type="notation:DecorationNode" xmi:id="_uc0056" type="UseCase_NameLabel_CCN"/>
+          <children xmi:type="notation:DecorationNode" xmi:id="_uc0057" type="UseCase_FloatingNameLabel_CCN">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_uc0058" y="15"/>
+          </children>
+          <children xmi:type="notation:BasicCompartment" xmi:id="_uc0059" type="UseCase_ExtensionPointCompartment_CCN">
+            <styles xmi:type="notation:SortingStyle" xmi:id="_uc0060"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_uc0061"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_uc0062"/>
+          </children>
+          <element xmi:type="uml:UseCase" href="StudentSubsystemUseCase.uml#_uc_util"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_uc0063" x="40" y="790" width="270" height="70"/>
+        </children>
+        <children xmi:type="notation:Shape" xmi:id="_uc0064" type="UseCase_Shape_CCN">
+          <children xmi:type="notation:DecorationNode" xmi:id="_uc0065" type="UseCase_NameLabel_CCN"/>
+          <children xmi:type="notation:DecorationNode" xmi:id="_uc0066" type="UseCase_FloatingNameLabel_CCN">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_uc0067" y="15"/>
+          </children>
+          <children xmi:type="notation:BasicCompartment" xmi:id="_uc0068" type="UseCase_ExtensionPointCompartment_CCN">
+            <styles xmi:type="notation:SortingStyle" xmi:id="_uc0069"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_uc0070"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_uc0071"/>
+          </children>
+          <element xmi:type="uml:UseCase" href="StudentSubsystemUseCase.uml#_uc_ticket"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_uc0072" x="40" y="890" width="270" height="70"/>
+        </children>
+        <children xmi:type="notation:Shape" xmi:id="_uc0073" type="UseCase_Shape_CCN">
+          <children xmi:type="notation:DecorationNode" xmi:id="_uc0074" type="UseCase_NameLabel_CCN"/>
+          <children xmi:type="notation:DecorationNode" xmi:id="_uc0075" type="UseCase_FloatingNameLabel_CCN">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_uc0076" y="15"/>
+          </children>
+          <children xmi:type="notation:BasicCompartment" xmi:id="_uc0077" type="UseCase_ExtensionPointCompartment_CCN">
+            <styles xmi:type="notation:SortingStyle" xmi:id="_uc0078"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_uc0079"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_uc0080"/>
+          </children>
+          <element xmi:type="uml:UseCase" href="StudentSubsystemUseCase.uml#_uc_moveout"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_uc0081" x="40" y="990" width="270" height="70"/>
+        </children>
+        <children xmi:type="notation:Shape" xmi:id="_uc0082" type="UseCase_Shape_CCN">
+          <children xmi:type="notation:DecorationNode" xmi:id="_uc0083" type="UseCase_NameLabel_CCN"/>
+          <children xmi:type="notation:DecorationNode" xmi:id="_uc0084" type="UseCase_FloatingNameLabel_CCN">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_uc0085" y="15"/>
+          </children>
+          <children xmi:type="notation:BasicCompartment" xmi:id="_uc0086" type="UseCase_ExtensionPointCompartment_CCN">
+            <styles xmi:type="notation:SortingStyle" xmi:id="_uc0087"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_uc0088"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_uc0089"/>
+          </children>
+          <element xmi:type="uml:UseCase" href="StudentSubsystemUseCase.uml#_uc_parcel"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_uc0090" x="40" y="1090" width="270" height="70"/>
+        </children>
+        <children xmi:type="notation:Shape" xmi:id="_uc0091" type="UseCase_Shape_CCN">
+          <children xmi:type="notation:DecorationNode" xmi:id="_uc0092" type="UseCase_NameLabel_CCN"/>
+          <children xmi:type="notation:DecorationNode" xmi:id="_uc0093" type="UseCase_FloatingNameLabel_CCN">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_uc0094" y="15"/>
+          </children>
+          <children xmi:type="notation:BasicCompartment" xmi:id="_uc0095" type="UseCase_ExtensionPointCompartment_CCN">
+            <styles xmi:type="notation:SortingStyle" xmi:id="_uc0096"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_uc0097"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_uc0098"/>
+          </children>
+          <element xmi:type="uml:UseCase" href="StudentSubsystemUseCase.uml#_uc_visitor"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_uc0099" x="40" y="1190" width="270" height="70"/>
+        </children>
+        <children xmi:type="notation:Shape" xmi:id="_uc0100" type="UseCase_Shape_CCN">
+          <children xmi:type="notation:DecorationNode" xmi:id="_uc0101" type="UseCase_NameLabel_CCN"/>
+          <children xmi:type="notation:DecorationNode" xmi:id="_uc0102" type="UseCase_FloatingNameLabel_CCN">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_uc0103" y="15"/>
+          </children>
+          <children xmi:type="notation:BasicCompartment" xmi:id="_uc0104" type="UseCase_ExtensionPointCompartment_CCN">
+            <styles xmi:type="notation:SortingStyle" xmi:id="_uc0105"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_uc0106"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_uc0107"/>
+          </children>
+          <element xmi:type="uml:UseCase" href="StudentSubsystemUseCase.uml#_uc_notice"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_uc0108" x="40" y="1290" width="270" height="70"/>
+        </children>
+        <children xmi:type="notation:Shape" xmi:id="_uc0109" type="UseCase_Shape_CCN">
+          <children xmi:type="notation:DecorationNode" xmi:id="_uc0110" type="UseCase_NameLabel_CCN"/>
+          <children xmi:type="notation:DecorationNode" xmi:id="_uc0111" type="UseCase_FloatingNameLabel_CCN">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_uc0112" y="15"/>
+          </children>
+          <children xmi:type="notation:BasicCompartment" xmi:id="_uc0113" type="UseCase_ExtensionPointCompartment_CCN">
+            <styles xmi:type="notation:SortingStyle" xmi:id="_uc0114"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_uc0115"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_uc0116"/>
+          </children>
+          <element xmi:type="uml:UseCase" href="StudentSubsystemUseCase.uml#_uc_prefs"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_uc0117" x="420" y="30" width="270" height="70"/>
+        </children>
+        <children xmi:type="notation:Shape" xmi:id="_uc0118" type="UseCase_Shape_CCN">
+          <children xmi:type="notation:DecorationNode" xmi:id="_uc0119" type="UseCase_NameLabel_CCN"/>
+          <children xmi:type="notation:DecorationNode" xmi:id="_uc0120" type="UseCase_FloatingNameLabel_CCN">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_uc0121" y="15"/>
+          </children>
+          <children xmi:type="notation:BasicCompartment" xmi:id="_uc0122" type="UseCase_ExtensionPointCompartment_CCN">
+            <styles xmi:type="notation:SortingStyle" xmi:id="_uc0123"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_uc0124"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_uc0125"/>
+          </children>
+          <element xmi:type="uml:UseCase" href="StudentSubsystemUseCase.uml#_uc_deposit"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_uc0126" x="420" y="190" width="270" height="70"/>
+        </children>
+        <children xmi:type="notation:Shape" xmi:id="_uc0127" type="UseCase_Shape_CCN">
+          <children xmi:type="notation:DecorationNode" xmi:id="_uc0128" type="UseCase_NameLabel_CCN"/>
+          <children xmi:type="notation:DecorationNode" xmi:id="_uc0129" type="UseCase_FloatingNameLabel_CCN">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_uc0130" y="15"/>
+          </children>
+          <children xmi:type="notation:BasicCompartment" xmi:id="_uc0131" type="UseCase_ExtensionPointCompartment_CCN">
+            <styles xmi:type="notation:SortingStyle" xmi:id="_uc0132"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_uc0133"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_uc0134"/>
+          </children>
+          <element xmi:type="uml:UseCase" href="StudentSubsystemUseCase.uml#_uc_bio"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_uc0135" x="420" y="490" width="270" height="70"/>
+        </children>
+        <children xmi:type="notation:Shape" xmi:id="_uc0136" type="UseCase_Shape_CCN">
+          <children xmi:type="notation:DecorationNode" xmi:id="_uc0137" type="UseCase_NameLabel_CCN"/>
+          <children xmi:type="notation:DecorationNode" xmi:id="_uc0138" type="UseCase_FloatingNameLabel_CCN">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_uc0139" y="15"/>
+          </children>
+          <children xmi:type="notation:BasicCompartment" xmi:id="_uc0140" type="UseCase_ExtensionPointCompartment_CCN">
+            <styles xmi:type="notation:SortingStyle" xmi:id="_uc0141"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_uc0142"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_uc0143"/>
+          </children>
+          <element xmi:type="uml:UseCase" href="StudentSubsystemUseCase.uml#_uc_repair"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_uc0144" x="420" y="890" width="270" height="70"/>
+        </children>
+        <children xmi:type="notation:Shape" xmi:id="_uc0145" type="UseCase_Shape_CCN">
+          <children xmi:type="notation:DecorationNode" xmi:id="_uc0146" type="UseCase_NameLabel_CCN"/>
+          <children xmi:type="notation:DecorationNode" xmi:id="_uc0147" type="UseCase_FloatingNameLabel_CCN">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_uc0148" y="15"/>
+          </children>
+          <children xmi:type="notation:BasicCompartment" xmi:id="_uc0149" type="UseCase_ExtensionPointCompartment_CCN">
+            <styles xmi:type="notation:SortingStyle" xmi:id="_uc0150"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_uc0151"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_uc0152"/>
+          </children>
+          <element xmi:type="uml:UseCase" href="StudentSubsystemUseCase.uml#_uc_checklist"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_uc0153" x="420" y="990" width="270" height="70"/>
+        </children>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_uc0159"/>
+      </children>
+      <element xmi:type="uml:Component" href="StudentSubsystemUseCase.uml#_sub_Student"/>
+      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_uc0160" x="200" y="20" width="730" height="1460"/>
+    </children>
+    <children xmi:type="notation:Shape" xmi:id="_uc0161" type="Actor_Shape">
+      <children xmi:type="notation:DecorationNode" xmi:id="_uc0162" type="Actor_NameLabel">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_uc0163" y="15"/>
+      </children>
+      <children xmi:type="notation:DecorationNode" xmi:id="_uc0164" type="Actor_StereotypeLabel">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_uc0165" y="100"/>
+      </children>
+      <children xmi:type="notation:DecorationNode" xmi:id="_uc0166" type="Actor_QualifiedNameLabel">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_uc0167" y="80"/>
+      </children>
+      <children xmi:type="notation:DecorationNode" xmi:id="_uc0168" type="Actor_FloatingNameLabel">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_uc0169" y="15"/>
+      </children>
+      <element xmi:type="uml:Actor" href="StudentSubsystemUseCase.uml#_act_student"/>
+      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_uc0170" x="20" y="720" width="81" height="101"/>
+    </children>
+    <children xmi:type="notation:Shape" xmi:id="_uc0171" type="Actor_Shape">
+      <children xmi:type="notation:DecorationNode" xmi:id="_uc0172" type="Actor_NameLabel">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_uc0173" y="15"/>
+      </children>
+      <children xmi:type="notation:DecorationNode" xmi:id="_uc0174" type="Actor_StereotypeLabel">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_uc0175" y="100"/>
+      </children>
+      <children xmi:type="notation:DecorationNode" xmi:id="_uc0176" type="Actor_QualifiedNameLabel">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_uc0177" y="80"/>
+      </children>
+      <children xmi:type="notation:DecorationNode" xmi:id="_uc0178" type="Actor_FloatingNameLabel">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_uc0179" y="15"/>
+      </children>
+      <element xmi:type="uml:Actor" href="StudentSubsystemUseCase.uml#_act_pg"/>
+      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_uc0180" x="1010" y="250" width="81" height="101"/>
+    </children>
+    <children xmi:type="notation:Shape" xmi:id="_uc0181" type="Actor_Shape">
+      <children xmi:type="notation:DecorationNode" xmi:id="_uc0182" type="Actor_NameLabel">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_uc0183" y="15"/>
+      </children>
+      <children xmi:type="notation:DecorationNode" xmi:id="_uc0184" type="Actor_StereotypeLabel">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_uc0185" y="100"/>
+      </children>
+      <children xmi:type="notation:DecorationNode" xmi:id="_uc0186" type="Actor_QualifiedNameLabel">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_uc0187" y="80"/>
+      </children>
+      <children xmi:type="notation:DecorationNode" xmi:id="_uc0188" type="Actor_FloatingNameLabel">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_uc0189" y="15"/>
+      </children>
+      <element xmi:type="uml:Actor" href="StudentSubsystemUseCase.uml#_act_lock"/>
+      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_uc0190" x="1010" y="550" width="81" height="101"/>
+    </children>
+    <styles xmi:type="notation:StringValueStyle" xmi:id="_uc0422" name="diagram_compatibility_version" stringValue="1.4.0"/>
+    <styles xmi:type="notation:DiagramStyle" xmi:id="_uc0423"/>
+    <styles xmi:type="style:PapyrusDiagramStyle" xmi:id="_uc0424" diagramKindId="org.eclipse.papyrus.uml.diagram.useCase"/>
+    <element xmi:type="uml:Model" href="StudentSubsystemUseCase.uml#_model"/>
+    <edges xmi:type="notation:Connector" xmi:id="_uc0197" type="Association_Edge" source="_uc0161" target="_uc0001">
+      <children xmi:type="notation:DecorationNode" xmi:id="_uc0191" type="Association_NameLabel">
+        <styles xmi:type="notation:BooleanValueStyle" xmi:id="_uc0192" name="IS_UPDATED_POSITION" booleanValue="true"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_uc0193" y="38"/>
+      </children>
+      <children xmi:type="notation:DecorationNode" xmi:id="_uc0194" type="Association_StereotypeLabel">
+        <styles xmi:type="notation:BooleanValueStyle" xmi:id="_uc0195" name="IS_UPDATED_POSITION" booleanValue="true"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_uc0196" y="-17"/>
+      </children>
+      <styles xmi:type="notation:FontStyle" xmi:id="_uc0198"/>
+      <element xmi:type="uml:Association" href="StudentSubsystemUseCase.uml#_as_student_apply"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_uc0199" points="[0, 0, -643984, -643984]$[0, 0, -643984, -643984]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_uc0200" id="(1.0,0.5)"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_uc0201" id="(0.0,0.5)"/>
+    </edges>
+    <edges xmi:type="notation:Connector" xmi:id="_uc0208" type="Association_Edge" source="_uc0161" target="_uc0010">
+      <children xmi:type="notation:DecorationNode" xmi:id="_uc0202" type="Association_NameLabel">
+        <styles xmi:type="notation:BooleanValueStyle" xmi:id="_uc0203" name="IS_UPDATED_POSITION" booleanValue="true"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_uc0204" y="38"/>
+      </children>
+      <children xmi:type="notation:DecorationNode" xmi:id="_uc0205" type="Association_StereotypeLabel">
+        <styles xmi:type="notation:BooleanValueStyle" xmi:id="_uc0206" name="IS_UPDATED_POSITION" booleanValue="true"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_uc0207" y="-17"/>
+      </children>
+      <styles xmi:type="notation:FontStyle" xmi:id="_uc0209"/>
+      <element xmi:type="uml:Association" href="StudentSubsystemUseCase.uml#_as_student_pay"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_uc0210" points="[0, 0, -643984, -643984]$[0, 0, -643984, -643984]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_uc0211" id="(1.0,0.5)"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_uc0212" id="(0.0,0.5)"/>
+    </edges>
+    <edges xmi:type="notation:Connector" xmi:id="_uc0219" type="Association_Edge" source="_uc0161" target="_uc0019">
+      <children xmi:type="notation:DecorationNode" xmi:id="_uc0213" type="Association_NameLabel">
+        <styles xmi:type="notation:BooleanValueStyle" xmi:id="_uc0214" name="IS_UPDATED_POSITION" booleanValue="true"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_uc0215" y="38"/>
+      </children>
+      <children xmi:type="notation:DecorationNode" xmi:id="_uc0216" type="Association_StereotypeLabel">
+        <styles xmi:type="notation:BooleanValueStyle" xmi:id="_uc0217" name="IS_UPDATED_POSITION" booleanValue="true"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_uc0218" y="-17"/>
+      </children>
+      <styles xmi:type="notation:FontStyle" xmi:id="_uc0220"/>
+      <element xmi:type="uml:Association" href="StudentSubsystemUseCase.uml#_as_student_checkin"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_uc0221" points="[0, 0, -643984, -643984]$[0, 0, -643984, -643984]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_uc0222" id="(1.0,0.5)"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_uc0223" id="(0.0,0.5)"/>
+    </edges>
+    <edges xmi:type="notation:Connector" xmi:id="_uc0230" type="Association_Edge" source="_uc0161" target="_uc0028">
+      <children xmi:type="notation:DecorationNode" xmi:id="_uc0224" type="Association_NameLabel">
+        <styles xmi:type="notation:BooleanValueStyle" xmi:id="_uc0225" name="IS_UPDATED_POSITION" booleanValue="true"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_uc0226" y="38"/>
+      </children>
+      <children xmi:type="notation:DecorationNode" xmi:id="_uc0227" type="Association_StereotypeLabel">
+        <styles xmi:type="notation:BooleanValueStyle" xmi:id="_uc0228" name="IS_UPDATED_POSITION" booleanValue="true"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_uc0229" y="-17"/>
+      </children>
+      <styles xmi:type="notation:FontStyle" xmi:id="_uc0231"/>
+      <element xmi:type="uml:Association" href="StudentSubsystemUseCase.uml#_as_student_unlock"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_uc0232" points="[0, 0, -643984, -643984]$[0, 0, -643984, -643984]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_uc0233" id="(1.0,0.5)"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_uc0234" id="(0.0,0.5)"/>
+    </edges>
+    <edges xmi:type="notation:Connector" xmi:id="_uc0241" type="Association_Edge" source="_uc0161" target="_uc0037">
+      <children xmi:type="notation:DecorationNode" xmi:id="_uc0235" type="Association_NameLabel">
+        <styles xmi:type="notation:BooleanValueStyle" xmi:id="_uc0236" name="IS_UPDATED_POSITION" booleanValue="true"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_uc0237" y="38"/>
+      </children>
+      <children xmi:type="notation:DecorationNode" xmi:id="_uc0238" type="Association_StereotypeLabel">
+        <styles xmi:type="notation:BooleanValueStyle" xmi:id="_uc0239" name="IS_UPDATED_POSITION" booleanValue="true"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_uc0240" y="-17"/>
+      </children>
+      <styles xmi:type="notation:FontStyle" xmi:id="_uc0242"/>
+      <element xmi:type="uml:Association" href="StudentSubsystemUseCase.uml#_as_student_guest"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_uc0243" points="[0, 0, -643984, -643984]$[0, 0, -643984, -643984]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_uc0244" id="(1.0,0.5)"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_uc0245" id="(0.0,0.5)"/>
+    </edges>
+    <edges xmi:type="notation:Connector" xmi:id="_uc0252" type="Association_Edge" source="_uc0161" target="_uc0046">
+      <children xmi:type="notation:DecorationNode" xmi:id="_uc0246" type="Association_NameLabel">
+        <styles xmi:type="notation:BooleanValueStyle" xmi:id="_uc0247" name="IS_UPDATED_POSITION" booleanValue="true"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_uc0248" y="38"/>
+      </children>
+      <children xmi:type="notation:DecorationNode" xmi:id="_uc0249" type="Association_StereotypeLabel">
+        <styles xmi:type="notation:BooleanValueStyle" xmi:id="_uc0250" name="IS_UPDATED_POSITION" booleanValue="true"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_uc0251" y="-17"/>
+      </children>
+      <styles xmi:type="notation:FontStyle" xmi:id="_uc0253"/>
+      <element xmi:type="uml:Association" href="StudentSubsystemUseCase.uml#_as_student_iot"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_uc0254" points="[0, 0, -643984, -643984]$[0, 0, -643984, -643984]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_uc0255" id="(1.0,0.5)"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_uc0256" id="(0.0,0.5)"/>
+    </edges>
+    <edges xmi:type="notation:Connector" xmi:id="_uc0263" type="Association_Edge" source="_uc0161" target="_uc0055">
+      <children xmi:type="notation:DecorationNode" xmi:id="_uc0257" type="Association_NameLabel">
+        <styles xmi:type="notation:BooleanValueStyle" xmi:id="_uc0258" name="IS_UPDATED_POSITION" booleanValue="true"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_uc0259" y="38"/>
+      </children>
+      <children xmi:type="notation:DecorationNode" xmi:id="_uc0260" type="Association_StereotypeLabel">
+        <styles xmi:type="notation:BooleanValueStyle" xmi:id="_uc0261" name="IS_UPDATED_POSITION" booleanValue="true"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_uc0262" y="-17"/>
+      </children>
+      <styles xmi:type="notation:FontStyle" xmi:id="_uc0264"/>
+      <element xmi:type="uml:Association" href="StudentSubsystemUseCase.uml#_as_student_util"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_uc0265" points="[0, 0, -643984, -643984]$[0, 0, -643984, -643984]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_uc0266" id="(1.0,0.5)"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_uc0267" id="(0.0,0.5)"/>
+    </edges>
+    <edges xmi:type="notation:Connector" xmi:id="_uc0274" type="Association_Edge" source="_uc0161" target="_uc0064">
+      <children xmi:type="notation:DecorationNode" xmi:id="_uc0268" type="Association_NameLabel">
+        <styles xmi:type="notation:BooleanValueStyle" xmi:id="_uc0269" name="IS_UPDATED_POSITION" booleanValue="true"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_uc0270" y="38"/>
+      </children>
+      <children xmi:type="notation:DecorationNode" xmi:id="_uc0271" type="Association_StereotypeLabel">
+        <styles xmi:type="notation:BooleanValueStyle" xmi:id="_uc0272" name="IS_UPDATED_POSITION" booleanValue="true"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_uc0273" y="-17"/>
+      </children>
+      <styles xmi:type="notation:FontStyle" xmi:id="_uc0275"/>
+      <element xmi:type="uml:Association" href="StudentSubsystemUseCase.uml#_as_student_ticket"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_uc0276" points="[0, 0, -643984, -643984]$[0, 0, -643984, -643984]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_uc0277" id="(1.0,0.5)"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_uc0278" id="(0.0,0.5)"/>
+    </edges>
+    <edges xmi:type="notation:Connector" xmi:id="_uc0285" type="Association_Edge" source="_uc0161" target="_uc0073">
+      <children xmi:type="notation:DecorationNode" xmi:id="_uc0279" type="Association_NameLabel">
+        <styles xmi:type="notation:BooleanValueStyle" xmi:id="_uc0280" name="IS_UPDATED_POSITION" booleanValue="true"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_uc0281" y="38"/>
+      </children>
+      <children xmi:type="notation:DecorationNode" xmi:id="_uc0282" type="Association_StereotypeLabel">
+        <styles xmi:type="notation:BooleanValueStyle" xmi:id="_uc0283" name="IS_UPDATED_POSITION" booleanValue="true"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_uc0284" y="-17"/>
+      </children>
+      <styles xmi:type="notation:FontStyle" xmi:id="_uc0286"/>
+      <element xmi:type="uml:Association" href="StudentSubsystemUseCase.uml#_as_student_moveout"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_uc0287" points="[0, 0, -643984, -643984]$[0, 0, -643984, -643984]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_uc0288" id="(1.0,0.5)"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_uc0289" id="(0.0,0.5)"/>
+    </edges>
+    <edges xmi:type="notation:Connector" xmi:id="_uc0296" type="Association_Edge" source="_uc0161" target="_uc0082">
+      <children xmi:type="notation:DecorationNode" xmi:id="_uc0290" type="Association_NameLabel">
+        <styles xmi:type="notation:BooleanValueStyle" xmi:id="_uc0291" name="IS_UPDATED_POSITION" booleanValue="true"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_uc0292" y="38"/>
+      </children>
+      <children xmi:type="notation:DecorationNode" xmi:id="_uc0293" type="Association_StereotypeLabel">
+        <styles xmi:type="notation:BooleanValueStyle" xmi:id="_uc0294" name="IS_UPDATED_POSITION" booleanValue="true"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_uc0295" y="-17"/>
+      </children>
+      <styles xmi:type="notation:FontStyle" xmi:id="_uc0297"/>
+      <element xmi:type="uml:Association" href="StudentSubsystemUseCase.uml#_as_student_parcel"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_uc0298" points="[0, 0, -643984, -643984]$[0, 0, -643984, -643984]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_uc0299" id="(1.0,0.5)"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_uc0300" id="(0.0,0.5)"/>
+    </edges>
+    <edges xmi:type="notation:Connector" xmi:id="_uc0307" type="Association_Edge" source="_uc0161" target="_uc0091">
+      <children xmi:type="notation:DecorationNode" xmi:id="_uc0301" type="Association_NameLabel">
+        <styles xmi:type="notation:BooleanValueStyle" xmi:id="_uc0302" name="IS_UPDATED_POSITION" booleanValue="true"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_uc0303" y="38"/>
+      </children>
+      <children xmi:type="notation:DecorationNode" xmi:id="_uc0304" type="Association_StereotypeLabel">
+        <styles xmi:type="notation:BooleanValueStyle" xmi:id="_uc0305" name="IS_UPDATED_POSITION" booleanValue="true"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_uc0306" y="-17"/>
+      </children>
+      <styles xmi:type="notation:FontStyle" xmi:id="_uc0308"/>
+      <element xmi:type="uml:Association" href="StudentSubsystemUseCase.uml#_as_student_visitor"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_uc0309" points="[0, 0, -643984, -643984]$[0, 0, -643984, -643984]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_uc0310" id="(1.0,0.5)"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_uc0311" id="(0.0,0.5)"/>
+    </edges>
+    <edges xmi:type="notation:Connector" xmi:id="_uc0318" type="Association_Edge" source="_uc0161" target="_uc0100">
+      <children xmi:type="notation:DecorationNode" xmi:id="_uc0312" type="Association_NameLabel">
+        <styles xmi:type="notation:BooleanValueStyle" xmi:id="_uc0313" name="IS_UPDATED_POSITION" booleanValue="true"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_uc0314" y="38"/>
+      </children>
+      <children xmi:type="notation:DecorationNode" xmi:id="_uc0315" type="Association_StereotypeLabel">
+        <styles xmi:type="notation:BooleanValueStyle" xmi:id="_uc0316" name="IS_UPDATED_POSITION" booleanValue="true"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_uc0317" y="-17"/>
+      </children>
+      <styles xmi:type="notation:FontStyle" xmi:id="_uc0319"/>
+      <element xmi:type="uml:Association" href="StudentSubsystemUseCase.uml#_as_student_notice"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_uc0320" points="[0, 0, -643984, -643984]$[0, 0, -643984, -643984]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_uc0321" id="(1.0,0.5)"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_uc0322" id="(0.0,0.5)"/>
+    </edges>
+    <edges xmi:type="notation:Connector" xmi:id="_uc0329" type="Association_Edge" source="_uc0171" target="_uc0118">
+      <children xmi:type="notation:DecorationNode" xmi:id="_uc0323" type="Association_NameLabel">
+        <styles xmi:type="notation:BooleanValueStyle" xmi:id="_uc0324" name="IS_UPDATED_POSITION" booleanValue="true"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_uc0325" y="38"/>
+      </children>
+      <children xmi:type="notation:DecorationNode" xmi:id="_uc0326" type="Association_StereotypeLabel">
+        <styles xmi:type="notation:BooleanValueStyle" xmi:id="_uc0327" name="IS_UPDATED_POSITION" booleanValue="true"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_uc0328" y="-17"/>
+      </children>
+      <styles xmi:type="notation:FontStyle" xmi:id="_uc0330"/>
+      <element xmi:type="uml:Association" href="StudentSubsystemUseCase.uml#_as_pg_deposit"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_uc0331" points="[0, 0, -643984, -643984]$[0, 0, -643984, -643984]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_uc0332" id="(0.0,0.5)"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_uc0333" id="(1.0,0.5)"/>
+    </edges>
+    <edges xmi:type="notation:Connector" xmi:id="_uc0340" type="Association_Edge" source="_uc0181" target="_uc0127">
+      <children xmi:type="notation:DecorationNode" xmi:id="_uc0334" type="Association_NameLabel">
+        <styles xmi:type="notation:BooleanValueStyle" xmi:id="_uc0335" name="IS_UPDATED_POSITION" booleanValue="true"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_uc0336" y="38"/>
+      </children>
+      <children xmi:type="notation:DecorationNode" xmi:id="_uc0337" type="Association_StereotypeLabel">
+        <styles xmi:type="notation:BooleanValueStyle" xmi:id="_uc0338" name="IS_UPDATED_POSITION" booleanValue="true"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_uc0339" y="-17"/>
+      </children>
+      <styles xmi:type="notation:FontStyle" xmi:id="_uc0341"/>
+      <element xmi:type="uml:Association" href="StudentSubsystemUseCase.uml#_as_lock_bio"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_uc0342" points="[0, 0, -643984, -643984]$[0, 0, -643984, -643984]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_uc0343" id="(0.0,0.5)"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_uc0344" id="(1.0,0.5)"/>
+    </edges>
+    <edges xmi:type="notation:Connector" xmi:id="_uc0351" type="Include_Edge" source="_uc0001" target="_uc0118">
+      <children xmi:type="notation:DecorationNode" xmi:id="_uc0345" type="Include_KeywordLabel">
+        <styles xmi:type="notation:BooleanValueStyle" xmi:id="_uc0346" name="IS_UPDATED_POSITION" booleanValue="true"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_uc0347" y="19"/>
+      </children>
+      <children xmi:type="notation:DecorationNode" xmi:id="_uc0348" type="Include_StereotypeLabel">
+        <styles xmi:type="notation:BooleanValueStyle" xmi:id="_uc0349" name="IS_UPDATED_POSITION" booleanValue="true"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_uc0350" y="-18"/>
+      </children>
+      <styles xmi:type="notation:FontStyle" xmi:id="_uc0352"/>
+      <element xmi:type="uml:Include" href="StudentSubsystemUseCase.uml#_inc_apply_deposit"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_uc0353" points="[0, 0, -643984, -643984]$[0, 0, -643984, -643984]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_uc0354" id="(1.0,0.5)"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_uc0355" id="(0.0,0.5)"/>
+    </edges>
+    <edges xmi:type="notation:Connector" xmi:id="_uc0362" type="Include_Edge" source="_uc0010" target="_uc0118">
+      <children xmi:type="notation:DecorationNode" xmi:id="_uc0356" type="Include_KeywordLabel">
+        <styles xmi:type="notation:BooleanValueStyle" xmi:id="_uc0357" name="IS_UPDATED_POSITION" booleanValue="true"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_uc0358" y="19"/>
+      </children>
+      <children xmi:type="notation:DecorationNode" xmi:id="_uc0359" type="Include_StereotypeLabel">
+        <styles xmi:type="notation:BooleanValueStyle" xmi:id="_uc0360" name="IS_UPDATED_POSITION" booleanValue="true"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_uc0361" y="-18"/>
+      </children>
+      <styles xmi:type="notation:FontStyle" xmi:id="_uc0363"/>
+      <element xmi:type="uml:Include" href="StudentSubsystemUseCase.uml#_inc_pay_deposit"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_uc0364" points="[0, 0, -643984, -643984]$[0, 0, -643984, -643984]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_uc0365" id="(1.0,0.5)"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_uc0366" id="(0.0,0.5)"/>
+    </edges>
+    <edges xmi:type="notation:Connector" xmi:id="_uc0373" type="Include_Edge" source="_uc0028" target="_uc0127">
+      <children xmi:type="notation:DecorationNode" xmi:id="_uc0367" type="Include_KeywordLabel">
+        <styles xmi:type="notation:BooleanValueStyle" xmi:id="_uc0368" name="IS_UPDATED_POSITION" booleanValue="true"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_uc0369" y="19"/>
+      </children>
+      <children xmi:type="notation:DecorationNode" xmi:id="_uc0370" type="Include_StereotypeLabel">
+        <styles xmi:type="notation:BooleanValueStyle" xmi:id="_uc0371" name="IS_UPDATED_POSITION" booleanValue="true"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_uc0372" y="-18"/>
+      </children>
+      <styles xmi:type="notation:FontStyle" xmi:id="_uc0374"/>
+      <element xmi:type="uml:Include" href="StudentSubsystemUseCase.uml#_inc_unlock_bio"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_uc0375" points="[0, 0, -643984, -643984]$[0, 0, -643984, -643984]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_uc0376" id="(1.0,0.5)"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_uc0377" id="(0.0,0.5)"/>
+    </edges>
+    <edges xmi:type="notation:Connector" xmi:id="_uc0384" type="Include_Edge" source="_uc0073" target="_uc0145">
+      <children xmi:type="notation:DecorationNode" xmi:id="_uc0378" type="Include_KeywordLabel">
+        <styles xmi:type="notation:BooleanValueStyle" xmi:id="_uc0379" name="IS_UPDATED_POSITION" booleanValue="true"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_uc0380" y="19"/>
+      </children>
+      <children xmi:type="notation:DecorationNode" xmi:id="_uc0381" type="Include_StereotypeLabel">
+        <styles xmi:type="notation:BooleanValueStyle" xmi:id="_uc0382" name="IS_UPDATED_POSITION" booleanValue="true"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_uc0383" y="-18"/>
+      </children>
+      <styles xmi:type="notation:FontStyle" xmi:id="_uc0385"/>
+      <element xmi:type="uml:Include" href="StudentSubsystemUseCase.uml#_inc_moveout_checklist"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_uc0386" points="[0, 0, -643984, -643984]$[0, 0, -643984, -643984]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_uc0387" id="(1.0,0.5)"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_uc0388" id="(0.0,0.5)"/>
+    </edges>
+    <edges xmi:type="notation:Connector" xmi:id="_uc0395" type="Extend_Edge" source="_uc0109" target="_uc0001">
+      <children xmi:type="notation:DecorationNode" xmi:id="_uc0389" type="Extend_KeywordLabel">
+        <styles xmi:type="notation:BooleanValueStyle" xmi:id="_uc0390" name="IS_UPDATED_POSITION" booleanValue="true"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_uc0391" y="20"/>
+      </children>
+      <children xmi:type="notation:DecorationNode" xmi:id="_uc0392" type="Extend_StereotypeLabel">
+        <styles xmi:type="notation:BooleanValueStyle" xmi:id="_uc0393" name="IS_UPDATED_POSITION" booleanValue="true"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_uc0394" y="-20"/>
+      </children>
+      <styles xmi:type="notation:FontStyle" xmi:id="_uc0396"/>
+      <element xmi:type="uml:Extend" href="StudentSubsystemUseCase.uml#_ext_prefs_apply"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_uc0397" points="[0, 0, -643984, -643984]$[0, 0, -643984, -643984]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_uc0398" id="(0.0,0.5)"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_uc0399" id="(1.0,0.5)"/>
+    </edges>
+    <edges xmi:type="notation:Connector" xmi:id="_uc0406" type="Extend_Edge" source="_uc0037" target="_uc0028">
+      <children xmi:type="notation:DecorationNode" xmi:id="_uc0400" type="Extend_KeywordLabel">
+        <styles xmi:type="notation:BooleanValueStyle" xmi:id="_uc0401" name="IS_UPDATED_POSITION" booleanValue="true"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_uc0402" y="20"/>
+      </children>
+      <children xmi:type="notation:DecorationNode" xmi:id="_uc0403" type="Extend_StereotypeLabel">
+        <styles xmi:type="notation:BooleanValueStyle" xmi:id="_uc0404" name="IS_UPDATED_POSITION" booleanValue="true"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_uc0405" y="-20"/>
+      </children>
+      <styles xmi:type="notation:FontStyle" xmi:id="_uc0407"/>
+      <element xmi:type="uml:Extend" href="StudentSubsystemUseCase.uml#_ext_guest_unlock"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_uc0408" points="[0, 0, -643984, -643984]$[0, 0, -643984, -643984]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_uc0409" id="(0.5,0.0)"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_uc0410" id="(0.5,1.0)"/>
+    </edges>
+    <edges xmi:type="notation:Connector" xmi:id="_uc0417" type="Extend_Edge" source="_uc0136" target="_uc0064">
+      <children xmi:type="notation:DecorationNode" xmi:id="_uc0411" type="Extend_KeywordLabel">
+        <styles xmi:type="notation:BooleanValueStyle" xmi:id="_uc0412" name="IS_UPDATED_POSITION" booleanValue="true"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_uc0413" y="20"/>
+      </children>
+      <children xmi:type="notation:DecorationNode" xmi:id="_uc0414" type="Extend_StereotypeLabel">
+        <styles xmi:type="notation:BooleanValueStyle" xmi:id="_uc0415" name="IS_UPDATED_POSITION" booleanValue="true"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_uc0416" y="-20"/>
+      </children>
+      <styles xmi:type="notation:FontStyle" xmi:id="_uc0418"/>
+      <element xmi:type="uml:Extend" href="StudentSubsystemUseCase.uml#_ext_repair_ticket"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_uc0419" points="[0, 0, -643984, -643984]$[0, 0, -643984, -643984]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_uc0420" id="(0.0,0.5)"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_uc0421" id="(1.0,0.5)"/>
+    </edges>
+  </notation:Diagram>
+</xmi:XMI>

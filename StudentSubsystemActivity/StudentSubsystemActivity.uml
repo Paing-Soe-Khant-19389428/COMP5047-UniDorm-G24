@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="_model" name="StudentSubsystemActivity">
+  <packagedElement xmi:type="uml:Activity" xmi:id="_act_ApplyForRoom" name="Apply for Room">
+    <edge xmi:type="uml:ControlFlow" xmi:id="_e_init" target="_a_start" source="_init"/>
+    <edge xmi:type="uml:ObjectFlow" xmi:id="_e_req" target="_b_req" source="_p_start_o"/>
+    <edge xmi:type="uml:ObjectFlow" xmi:id="_e_req2" target="_p_fetch_i" source="_b_req"/>
+    <edge xmi:type="uml:ObjectFlow" xmi:id="_e_form" target="_b_form" source="_p_fetch_o"/>
+    <edge xmi:type="uml:ObjectFlow" xmi:id="_e_form2" target="_d_quit" source="_b_form"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_e_q1" target="_f_quit" source="_d_quit">
+      <guard xmi:type="uml:OpaqueExpression" xmi:id="_g_e_q1">
+        <language>Natural Language</language>
+        <body>quit application      </body>
+      </guard>
+    </edge>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_e_q2" target="_m_sel" source="_d_quit">
+      <guard xmi:type="uml:OpaqueExpression" xmi:id="_g_e_q2">
+        <language>Natural Language</language>
+        <body>else</body>
+      </guard>
+    </edge>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_e_ms" target="_a_sel" source="_m_sel"/>
+    <edge xmi:type="uml:ObjectFlow" xmi:id="_e_data" target="_b_data" source="_p_sel_o"/>
+    <edge xmi:type="uml:ObjectFlow" xmi:id="_e_data2" target="_p_check_i" source="_b_data"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_e_chk" target="_d_avail" source="_a_check"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_e_av1" target="_a_errR" source="_d_avail">
+      <guard xmi:type="uml:OpaqueExpression" xmi:id="_g_e_av1">
+        <language>Natural Language</language>
+        <body>Room unavailable</body>
+      </guard>
+    </edge>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_e_av2" target="_a_gen" source="_d_avail">
+      <guard xmi:type="uml:OpaqueExpression" xmi:id="_g_e_av2">
+        <language>Natural Language</language>
+        <body>Room available</body>
+      </guard>
+    </edge>
+    <edge xmi:type="uml:ObjectFlow" xmi:id="_e_er" target="_b_errR" source="_p_errR_o"/>
+    <edge xmi:type="uml:ObjectFlow" xmi:id="_e_er2" target="_m_sel" source="_b_errR"/>
+    <edge xmi:type="uml:ObjectFlow" xmi:id="_e_inv" target="_b_inv" source="_p_gen_o"/>
+    <edge xmi:type="uml:ObjectFlow" xmi:id="_e_inv2" target="_m_pay" source="_b_inv"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_e_mp" target="_a_sign" source="_m_pay"/>
+    <edge xmi:type="uml:ObjectFlow" xmi:id="_e_sg" target="_b_sign" source="_p_sign_o"/>
+    <edge xmi:type="uml:ObjectFlow" xmi:id="_e_sg2" target="_p_pay_i" source="_b_sign"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_e_pp" target="_d_pay" source="_a_pay"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_e_pf" target="_a_errP" source="_d_pay">
+      <guard xmi:type="uml:OpaqueExpression" xmi:id="_g_e_pf">
+        <language>Natural Language</language>
+        <body>Payment Failed</body>
+      </guard>
+    </edge>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_e_pv" target="_a_conf" source="_d_pay">
+      <guard xmi:type="uml:OpaqueExpression" xmi:id="_g_e_pv">
+        <language>Natural Language</language>
+        <body>Payment valid</body>
+      </guard>
+    </edge>
+    <edge xmi:type="uml:ObjectFlow" xmi:id="_e_ep" target="_b_errP" source="_p_errP_o"/>
+    <edge xmi:type="uml:ObjectFlow" xmi:id="_e_ep2" target="_m_pay" source="_b_errP"/>
+    <edge xmi:type="uml:ObjectFlow" xmi:id="_e_bk" target="_b_book" source="_p_conf_o"/>
+    <edge xmi:type="uml:ObjectFlow" xmi:id="_e_bk2" target="_p_view_i" source="_b_book"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_e_vw" target="_f_end" source="_a_view"/>
+    <group xmi:type="uml:ActivityPartition" xmi:id="_part_Student" name="Student" node="_init _a_start _p_start_o _d_quit _f_quit _m_sel _a_sel _p_sel_o _m_pay _a_sign _p_sign_o _a_view _p_view_i _f_end"/>
+    <group xmi:type="uml:ActivityPartition" xmi:id="_part_Subsystem" name="UniDorm Student Subsystem" node="_a_fetch _p_fetch_i _p_fetch_o _a_check _p_check_i _d_avail _a_errR _p_errR_o _a_gen _p_gen_o _a_pay _p_pay_i _d_pay _a_errP _p_errP_o _a_conf _p_conf_o"/>
+    <node xmi:type="uml:InitialNode" xmi:id="_init" outgoing="_e_init" inPartition="_part_Student"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_a_start" name="Start Room Application" incoming="_e_init" inPartition="_part_Student">
+      <outputValue xmi:type="uml:OutputPin" xmi:id="_p_start_o" name="Request Room Application Form" outgoing="_e_req" inPartition="_part_Student"/>
+    </node>
+    <node xmi:type="uml:DecisionNode" xmi:id="_d_quit" incoming="_e_form2" outgoing="_e_q1 _e_q2" inPartition="_part_Student"/>
+    <node xmi:type="uml:ActivityFinalNode" xmi:id="_f_quit" incoming="_e_q1" inPartition="_part_Student"/>
+    <node xmi:type="uml:MergeNode" xmi:id="_m_sel" incoming="_e_q2 _e_er2" outgoing="_e_ms" inPartition="_part_Student"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_a_sel" name="Select Room &amp; Optional Preferences" incoming="_e_ms" inPartition="_part_Student">
+      <outputValue xmi:type="uml:OutputPin" xmi:id="_p_sel_o" name="Room Application Data" outgoing="_e_data" inPartition="_part_Student"/>
+    </node>
+    <node xmi:type="uml:MergeNode" xmi:id="_m_pay" name="Sign &amp; Pay" incoming="_e_inv2 _e_ep2" outgoing="_e_mp" inPartition="_part_Student"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_a_sign" name="Sign Contract &amp; Enter Payment Details" incoming="_e_mp" inPartition="_part_Student">
+      <outputValue xmi:type="uml:OutputPin" xmi:id="_p_sign_o" name="Signed Contract &amp; Payment Data" outgoing="_e_sg" inPartition="_part_Student"/>
+    </node>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_a_view" name="View Booking Confirmation" outgoing="_e_vw" inPartition="_part_Student">
+      <inputValue xmi:type="uml:InputPin" xmi:id="_p_view_i" name="Booking Confirmation" incoming="_e_bk2" inPartition="_part_Student"/>
+    </node>
+    <node xmi:type="uml:ActivityFinalNode" xmi:id="_f_end" incoming="_e_vw" inPartition="_part_Student"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_a_fetch" name="Fetch &amp; Send Room Application Form" inPartition="_part_Subsystem">
+      <inputValue xmi:type="uml:InputPin" xmi:id="_p_fetch_i" name="Request Room Application Form" incoming="_e_req2" inPartition="_part_Subsystem"/>
+      <outputValue xmi:type="uml:OutputPin" xmi:id="_p_fetch_o" name="Room Application Form" outgoing="_e_form" inPartition="_part_Subsystem"/>
+    </node>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_a_check" name="Check Room Availability" outgoing="_e_chk" inPartition="_part_Subsystem">
+      <inputValue xmi:type="uml:InputPin" xmi:id="_p_check_i" name="Room Application Data" incoming="_e_data2" inPartition="_part_Subsystem"/>
+    </node>
+    <node xmi:type="uml:DecisionNode" xmi:id="_d_avail" incoming="_e_chk" outgoing="_e_av1 _e_av2" inPartition="_part_Subsystem"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_a_errR" name="Display Error &quot;Room Unavailable&quot;" incoming="_e_av1" inPartition="_part_Subsystem">
+      <outputValue xmi:type="uml:OutputPin" xmi:id="_p_errR_o" name="Error: Room Unavailable" outgoing="_e_er" inPartition="_part_Subsystem"/>
+    </node>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_a_gen" name="Generate Contract &amp; Deposit Invoice" incoming="_e_av2" inPartition="_part_Subsystem">
+      <outputValue xmi:type="uml:OutputPin" xmi:id="_p_gen_o" name="Contract &amp; Deposit Invoice" outgoing="_e_inv" inPartition="_part_Subsystem"/>
+    </node>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_a_pay" name="Process Deposit via Payment Gateway" outgoing="_e_pp" inPartition="_part_Subsystem">
+      <inputValue xmi:type="uml:InputPin" xmi:id="_p_pay_i" name="Signed Contract &amp; Payment Data" incoming="_e_sg2" inPartition="_part_Subsystem"/>
+    </node>
+    <node xmi:type="uml:DecisionNode" xmi:id="_d_pay" incoming="_e_pp" outgoing="_e_pf _e_pv" inPartition="_part_Subsystem"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_a_errP" name="Display Error &quot;Payment Failed&quot;" incoming="_e_pf" inPartition="_part_Subsystem">
+      <outputValue xmi:type="uml:OutputPin" xmi:id="_p_errP_o" name="Error: Payment Failed" outgoing="_e_ep" inPartition="_part_Subsystem"/>
+    </node>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_a_conf" name="Confirm Room Booking" incoming="_e_pv" inPartition="_part_Subsystem">
+      <outputValue xmi:type="uml:OutputPin" xmi:id="_p_conf_o" name="Booking Confirmation" outgoing="_e_bk" inPartition="_part_Subsystem"/>
+    </node>
+    <node xmi:type="uml:CentralBufferNode" xmi:id="_b_req" name="Request Room Application Form" incoming="_e_req" outgoing="_e_req2"/>
+    <node xmi:type="uml:CentralBufferNode" xmi:id="_b_form" name="Room Application Form" incoming="_e_form" outgoing="_e_form2"/>
+    <node xmi:type="uml:CentralBufferNode" xmi:id="_b_data" name="Room Application Data" incoming="_e_data" outgoing="_e_data2"/>
+    <node xmi:type="uml:CentralBufferNode" xmi:id="_b_errR" name="Error: &quot;Room Unavailable&quot;" incoming="_e_er" outgoing="_e_er2"/>
+    <node xmi:type="uml:CentralBufferNode" xmi:id="_b_inv" name="Contract &amp; Deposit Invoice" incoming="_e_inv" outgoing="_e_inv2"/>
+    <node xmi:type="uml:CentralBufferNode" xmi:id="_b_sign" name="Signed Contract &amp; Payment Data" incoming="_e_sg" outgoing="_e_sg2"/>
+    <node xmi:type="uml:CentralBufferNode" xmi:id="_b_errP" name="Error: &quot;Payment Failed&quot;" incoming="_e_ep" outgoing="_e_ep2"/>
+    <node xmi:type="uml:CentralBufferNode" xmi:id="_b_book" name="Booking Confirmation" incoming="_e_bk" outgoing="_e_bk2"/>
+  </packagedElement>
+</uml:Model>

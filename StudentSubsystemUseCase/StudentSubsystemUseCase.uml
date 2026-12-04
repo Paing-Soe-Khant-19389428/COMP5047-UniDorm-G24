@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="_model" name="StudentSubsystemUseCase">
+  <packagedElement xmi:type="uml:Component" xmi:id="_sub_Student" name="UniDorm Student Subsystem" useCase="_uc_apply _uc_pay _uc_checkin _uc_unlock _uc_guest _uc_iot _uc_util _uc_ticket _uc_moveout _uc_parcel _uc_visitor _uc_notice _uc_prefs _uc_deposit _uc_bio _uc_repair _uc_checklist">
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_uc_apply" name="Apply for Room" subject="_sub_Student">
+      <include xmi:type="uml:Include" xmi:id="_inc_apply_deposit" addition="_uc_deposit"/>
+    </ownedUseCase>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_uc_pay" name="ViewAndPayInvoice" subject="_sub_Student">
+      <include xmi:type="uml:Include" xmi:id="_inc_pay_deposit" addition="_uc_deposit"/>
+    </ownedUseCase>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_uc_checkin" name="SelfCheckIn" subject="_sub_Student"/>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_uc_unlock" name="Unlock Door" subject="_sub_Student">
+      <include xmi:type="uml:Include" xmi:id="_inc_unlock_bio" addition="_uc_bio"/>
+    </ownedUseCase>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_uc_guest" name="GenerateGuestPass" subject="_sub_Student">
+      <extend xmi:type="uml:Extend" xmi:id="_ext_guest_unlock" extendedCase="_uc_unlock"/>
+    </ownedUseCase>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_uc_iot" name="Control Room IoT" subject="_sub_Student"/>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_uc_util" name="Monitor Utilities" subject="_sub_Student"/>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_uc_ticket" name="SubmitMaintenanceTicket" subject="_sub_Student"/>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_uc_moveout" name="ScheduleMoveOut" subject="_sub_Student">
+      <include xmi:type="uml:Include" xmi:id="_inc_moveout_checklist" addition="_uc_checklist"/>
+    </ownedUseCase>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_uc_parcel" name="CollectParcel" subject="_sub_Student"/>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_uc_visitor" name="PreRegisterVisitor" subject="_sub_Student"/>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_uc_notice" name="ViewNoticesAndMessageWarden" subject="_sub_Student"/>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_uc_prefs" name="SelectRoomPreferences" subject="_sub_Student">
+      <extend xmi:type="uml:Extend" xmi:id="_ext_prefs_apply" extendedCase="_uc_apply"/>
+    </ownedUseCase>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_uc_deposit" name="Make Deposit Payment" subject="_sub_Student"/>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_uc_bio" name="AuthenticateBiometrics" subject="_sub_Student"/>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_uc_repair" name="RepairStatusTracking" subject="_sub_Student">
+      <extend xmi:type="uml:Extend" xmi:id="_ext_repair_ticket" extendedCase="_uc_ticket"/>
+    </ownedUseCase>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_uc_checklist" name="CompleteMoveOutChecklist" subject="_sub_Student"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Actor" xmi:id="_act_student" name="Student"/>
+  <packagedElement xmi:type="uml:Actor" xmi:id="_act_pg" name="Payment Gateway"/>
+  <packagedElement xmi:type="uml:Actor" xmi:id="_act_lock" name="IoT Smart Lock"/>
+  <packagedElement xmi:type="uml:Association" xmi:id="_as_student_apply" memberEnd="_as_student_apply_e1 _as_student_apply_e2">
+    <ownedEnd xmi:type="uml:Property" xmi:id="_as_student_apply_e1" name="apply for room" type="_uc_apply" association="_as_student_apply"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_as_student_apply_e2" name="student" type="_act_student" association="_as_student_apply"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_as_student_pay" memberEnd="_as_student_pay_e1 _as_student_pay_e2">
+    <ownedEnd xmi:type="uml:Property" xmi:id="_as_student_pay_e1" name="viewandpayinvoice" type="_uc_pay" association="_as_student_pay"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_as_student_pay_e2" name="student" type="_act_student" association="_as_student_pay"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_as_student_checkin" memberEnd="_as_student_checkin_e1 _as_student_checkin_e2">
+    <ownedEnd xmi:type="uml:Property" xmi:id="_as_student_checkin_e1" name="selfcheckin" type="_uc_checkin" association="_as_student_checkin"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_as_student_checkin_e2" name="student" type="_act_student" association="_as_student_checkin"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_as_student_unlock" memberEnd="_as_student_unlock_e1 _as_student_unlock_e2">
+    <ownedEnd xmi:type="uml:Property" xmi:id="_as_student_unlock_e1" name="unlock door" type="_uc_unlock" association="_as_student_unlock"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_as_student_unlock_e2" name="student" type="_act_student" association="_as_student_unlock"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_as_student_guest" memberEnd="_as_student_guest_e1 _as_student_guest_e2">
+    <ownedEnd xmi:type="uml:Property" xmi:id="_as_student_guest_e1" name="generateguestpass" type="_uc_guest" association="_as_student_guest"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_as_student_guest_e2" name="student" type="_act_student" association="_as_student_guest"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_as_student_iot" memberEnd="_as_student_iot_e1 _as_student_iot_e2">
+    <ownedEnd xmi:type="uml:Property" xmi:id="_as_student_iot_e1" name="control room iot" type="_uc_iot" association="_as_student_iot"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_as_student_iot_e2" name="student" type="_act_student" association="_as_student_iot"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_as_student_util" memberEnd="_as_student_util_e1 _as_student_util_e2">
+    <ownedEnd xmi:type="uml:Property" xmi:id="_as_student_util_e1" name="monitor utilities" type="_uc_util" association="_as_student_util"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_as_student_util_e2" name="student" type="_act_student" association="_as_student_util"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_as_student_ticket" memberEnd="_as_student_ticket_e1 _as_student_ticket_e2">
+    <ownedEnd xmi:type="uml:Property" xmi:id="_as_student_ticket_e1" name="submitmaintenanceticket" type="_uc_ticket" association="_as_student_ticket"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_as_student_ticket_e2" name="student" type="_act_student" association="_as_student_ticket"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_as_student_moveout" memberEnd="_as_student_moveout_e1 _as_student_moveout_e2">
+    <ownedEnd xmi:type="uml:Property" xmi:id="_as_student_moveout_e1" name="schedulemoveout" type="_uc_moveout" association="_as_student_moveout"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_as_student_moveout_e2" name="student" type="_act_student" association="_as_student_moveout"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_as_student_parcel" memberEnd="_as_student_parcel_e1 _as_student_parcel_e2">
+    <ownedEnd xmi:type="uml:Property" xmi:id="_as_student_parcel_e1" name="collectparcel" type="_uc_parcel" association="_as_student_parcel"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_as_student_parcel_e2" name="student" type="_act_student" association="_as_student_parcel"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_as_student_visitor" memberEnd="_as_student_visitor_e1 _as_student_visitor_e2">
+    <ownedEnd xmi:type="uml:Property" xmi:id="_as_student_visitor_e1" name="preregistervisitor" type="_uc_visitor" association="_as_student_visitor"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_as_student_visitor_e2" name="student" type="_act_student" association="_as_student_visitor"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_as_student_notice" memberEnd="_as_student_notice_e1 _as_student_notice_e2">
+    <ownedEnd xmi:type="uml:Property" xmi:id="_as_student_notice_e1" name="viewnoticesandmessagewarden" type="_uc_notice" association="_as_student_notice"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_as_student_notice_e2" name="student" type="_act_student" association="_as_student_notice"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_as_pg_deposit" memberEnd="_as_pg_deposit_e1 _as_pg_deposit_e2">
+    <ownedEnd xmi:type="uml:Property" xmi:id="_as_pg_deposit_e1" name="make deposit payment" type="_uc_deposit" association="_as_pg_deposit"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_as_pg_deposit_e2" name="paymentgateway" type="_act_pg" association="_as_pg_deposit"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_as_lock_bio" memberEnd="_as_lock_bio_e1 _as_lock_bio_e2">
+    <ownedEnd xmi:type="uml:Property" xmi:id="_as_lock_bio_e1" name="authenticatebiometrics" type="_uc_bio" association="_as_lock_bio"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_as_lock_bio_e2" name="iotsmartlock" type="_act_lock" association="_as_lock_bio"/>
+  </packagedElement>
+</uml:Model>

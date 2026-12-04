@@ -1,0 +1,809 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:standard="http://www.eclipse.org/uml2/5.0.0/UML/Profile/Standard" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML">
+  <uml:Model xmi:id="_model" name="StudentSubsystemModel">
+    <packageImport xmi:type="uml:PackageImport" xmi:id="_pkgimp1">
+      <importedPackage xmi:type="uml:Model" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#_0"/>
+    </packageImport>
+    <packagedElement xmi:type="uml:Component" xmi:id="_StudentMobileApp" name="StudentMobileApp">
+      <packagedElement xmi:type="uml:Component" xmi:id="_StudentGUI" name="StudentGUI">
+      </packagedElement>
+      <packagedElement xmi:type="uml:Component" xmi:id="_RoomApplicationClientManager" name="RoomApplicationClientManager">
+      </packagedElement>
+      <packagedElement xmi:type="uml:Component" xmi:id="_IoTAccessClientManager" name="IoTAccessClientManager">
+      </packagedElement>
+      <packagedElement xmi:type="uml:Component" xmi:id="_MaintenanceClientManager" name="MaintenanceClientManager">
+      </packagedElement>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_StudentSubsystem_Services" name="StudentSubsystem-Services">
+      <packagedElement xmi:type="uml:Component" xmi:id="_RoomApplicationManager" name="RoomApplicationManager">
+        <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_ir_RoomApplicationManager_IRoomApplication" client="_RoomApplicationManager" supplier="_IRoomApplication" contract="_IRoomApplication"/>
+        <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_ir_RoomApplicationManager_ApplicationData" client="_RoomApplicationManager" supplier="_ApplicationData" contract="_ApplicationData"/>
+        <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_ir_RoomApplicationManager_LifestylePreference" client="_RoomApplicationManager" supplier="_LifestylePreference" contract="_LifestylePreference"/>
+        <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_ir_RoomApplicationManager_TenancyResponse" client="_RoomApplicationManager" supplier="_TenancyResponse" contract="_TenancyResponse"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Component" xmi:id="_SmartRoomIoTService" name="SmartRoomIoTService">
+        <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_ir_SmartRoomIoTService_ISmartRoomIoT" client="_SmartRoomIoTService" supplier="_ISmartRoomIoT" contract="_ISmartRoomIoT"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Component" xmi:id="_StudentOpsService" name="StudentOpsService">
+        <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_ir_StudentOpsService_IStudentOps" client="_StudentOpsService" supplier="_IStudentOps" contract="_IStudentOps"/>
+        <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_ir_StudentOpsService_IStudentTicketService" client="_StudentOpsService" supplier="_IStudentTicketService" contract="_IStudentTicketService"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Component" xmi:id="_AuthenticationManager" name="StudentAuthenticationManager">
+        <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_ir_AuthenticationManager_IAuth" client="_AuthenticationManager" supplier="_IAuth" contract="_IAuth"/>
+        <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_ir_AuthenticationManager_CheckPermission" client="_AuthenticationManager" supplier="_CheckPermission" contract="_CheckPermission"/>
+      </packagedElement>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_AccommodationOfficeSubsystem_Services" name="AccommodationOfficeSubsystem-Services">
+      <packagedElement xmi:type="uml:Component" xmi:id="_ApplicationManagementService" name="ApplicationManagementService">
+      </packagedElement>
+      <packagedElement xmi:type="uml:Component" xmi:id="_RoomAllocationService" name="RoomAllocationService">
+      </packagedElement>
+      <packagedElement xmi:type="uml:Component" xmi:id="_TenancyPricingService" name="TenancyPricingService">
+        <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_ir_TenancyPricingService_RoomInventory" client="_TenancyPricingService" supplier="_RoomInventory" contract="_RoomInventory"/>
+        <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_ir_TenancyPricingService_UpdateRoomStatus" client="_TenancyPricingService" supplier="_UpdateRoomStatus" contract="_UpdateRoomStatus"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Component" xmi:id="_WorkOrderService" name="WorkOrderService">
+        <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_ir_WorkOrderService_ManageWorkOrders" client="_WorkOrderService" supplier="_ManageWorkOrders" contract="_ManageWorkOrders"/>
+      </packagedElement>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_UniDorm_Warden_Subsystem" name="UniDorm Warden Subsystem">
+      <packagedElement xmi:type="uml:Component" xmi:id="_Maintenance_Management_Service" name="MaintenanceManagementService">
+      </packagedElement>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_UniversitySSO_IdP" name="UniversitySSO_IdP">
+      <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_ir_UniversitySSO_IdP_OIDC_Provider" client="_UniversitySSO_IdP" supplier="_OIDC_Provider" contract="_OIDC_Provider"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_External_PaymentGateway" name="External_PaymentGateway">
+      <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_ir_External_PaymentGateway_ProcessPayment" client="_External_PaymentGateway" supplier="_ProcessPayment" contract="_ProcessPayment"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_External_BiometricSmartLock" name="External_BiometricSmartLock">
+      <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_ir_External_BiometricSmartLock_VerifyBiometrics" client="_External_BiometricSmartLock" supplier="_VerifyBiometrics" contract="_VerifyBiometrics"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Interface" xmi:id="_IRoomApplication" name="IRoomApplication">
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_op_fetchApplicationForm" name="fetchApplicationForm">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_fetchApplicationForm_studentId" name="studentId">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_fetchApplicationForm_tenantId" name="tenantId">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_fetchApplicationForm_ret" direction="return" type="_DT_ApplicationFormDTO"/>
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_op_submitRoomApplication" name="submitRoomApplication">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_submitRoomApplication_studentId" name="studentId">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_submitRoomApplication_appData" name="appData" type="_DT_RoomApplicationDataDTO"/>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_submitRoomApplication_ret" direction="return" type="_DT_ContractInvoiceDTO"/>
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_op_confirmRoomBooking" name="confirmRoomBooking">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_confirmRoomBooking_studentId" name="studentId">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_confirmRoomBooking_signedData" name="signedData" type="_DT_SignedContractPaymentDTO"/>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_confirmRoomBooking_ret" direction="return" type="_DT_BookingConfirmationDTO"/>
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_op_getTenancyContract" name="getTenancyContract">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_getTenancyContract_studentId" name="studentId">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_getTenancyContract_bookingId" name="bookingId">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_getTenancyContract_ret" direction="return" type="_DT_ContractDTO"/>
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_op_signContract" name="signContract">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_signContract_studentId" name="studentId">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_signContract_contractId" name="contractId">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_signContract_signature" name="signature" type="_DT_SignatureDTO"/>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_signContract_idempotencyKey" name="idempotencyKey">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_signContract_ret" direction="return" type="_DT_SignedContractDTO"/>
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_op_downloadSignedContract" name="downloadSignedContract">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_downloadSignedContract_studentId" name="studentId">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_downloadSignedContract_contractId" name="contractId">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_downloadSignedContract_ret" direction="return" type="_DT_PdfLinkDTO"/>
+      </ownedOperation>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Interface" xmi:id="_ISmartRoomIoT" name="ISmartRoomIoT">
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_op_unlockDoor" name="unlockDoor">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_unlockDoor_studentId" name="studentId">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_unlockDoor_roomId" name="roomId">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_unlockDoor_biometricToken" name="biometricToken">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_unlockDoor_ret" direction="return" type="_DT_AccessResultDTO"/>
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_op_generateGuestPass" name="generateGuestPass">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_generateGuestPass_studentId" name="studentId">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_generateGuestPass_roomId" name="roomId">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_generateGuestPass_guestDetails" name="guestDetails" type="_DT_GuestPassDTO"/>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_generateGuestPass_ret" direction="return" type="_DT_QRTokenDTO"/>
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_op_controlRoomIoT" name="controlRoomIoT">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_controlRoomIoT_roomId" name="roomId">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_controlRoomIoT_deviceId" name="deviceId">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_controlRoomIoT_command" name="command">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_controlRoomIoT_ret" direction="return" type="_DT_DeviceStateDTO"/>
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_op_monitorUtilities" name="monitorUtilities">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_monitorUtilities_roomId" name="roomId">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_monitorUtilities_period" name="period" type="_DT_DateRange"/>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_monitorUtilities_ret" direction="return" type="_DT_UtilityUsageDTO"/>
+      </ownedOperation>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Interface" xmi:id="_IStudentOps" name="IStudentOps">
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_op_selfCheckIn" name="selfCheckIn">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_selfCheckIn_studentId" name="studentId">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_selfCheckIn_bookingId" name="bookingId">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_selfCheckIn_ret" direction="return" type="_DT_CheckInConfirmationDTO"/>
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_op_submitMaintenanceTicket" name="submitMaintenanceTicket">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_submitMaintenanceTicket_studentId" name="studentId">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_submitMaintenanceTicket_roomId" name="roomId">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_submitMaintenanceTicket_issueDesc" name="issueDesc">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_submitMaintenanceTicket_ret" direction="return" type="_DT_TicketDTO"/>
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_op_getRepairStatus" name="getRepairStatus">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_getRepairStatus_ticketId" name="ticketId">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_getRepairStatus_ret" direction="return" type="_DT_RepairStatusDTO"/>
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_op_scheduleMoveOut" name="scheduleMoveOut">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_scheduleMoveOut_studentId" name="studentId">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_scheduleMoveOut_moveOutDate" name="moveOutDate" type="_DT_Date"/>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_scheduleMoveOut_checklist" name="checklist" type="_DT_ChecklistDTO"/>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_scheduleMoveOut_ret" direction="return" type="_DT_MoveOutConfirmationDTO"/>
+      </ownedOperation>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Interface" xmi:id="_IAuth" name="IAuth">
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_op_authenticateStudent" name="authenticateStudent">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_authenticateStudent_ssoToken" name="ssoToken">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_authenticateStudent_ret" direction="return" type="_DT_AccessTokenDTO"/>
+      </ownedOperation>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Interface" xmi:id="_CheckPermission" name="CheckStudentPermission">
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_op_isOperationPermitted" name="isOperationPermitted">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_isOperationPermitted_accessToken" name="accessToken">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_isOperationPermitted_studentId" name="studentId">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_isOperationPermitted_operation" name="operation">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_isOperationPermitted_ret" direction="return">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+        </ownedParameter>
+      </ownedOperation>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Interface" xmi:id="_ApplicationData" name="ApplicationData">
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_op_getSubmittedApplication" name="getSubmittedApplication">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_getSubmittedApplication_studentId" name="studentId">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_getSubmittedApplication_applicationId" name="applicationId">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_getSubmittedApplication_ret" direction="return" type="_DT_RoomApplicationDataDTO"/>
+      </ownedOperation>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Interface" xmi:id="_LifestylePreference" name="LifestylePreference">
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_op_getLifestylePreferences" name="getLifestylePreferences">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_getLifestylePreferences_studentId" name="studentId">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_getLifestylePreferences_ret" direction="return" type="_DT_PreferenceDTO"/>
+      </ownedOperation>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Interface" xmi:id="_TenancyResponse" name="TenancyResponse">
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_op_submitTenancyResponse" name="submitTenancyResponse">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_submitTenancyResponse_studentId" name="studentId">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_submitTenancyResponse_contractId" name="contractId">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_submitTenancyResponse_decision" name="decision">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_submitTenancyResponse_ret" direction="return" type="_DT_TenancyResponseDTO"/>
+      </ownedOperation>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Interface" xmi:id="_IStudentTicketService" name="StudentTicketService">
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_op_fetchSubmittedTicket" name="fetchSubmittedTicket">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_fetchSubmittedTicket_ticketId" name="ticketId">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_fetchSubmittedTicket_ret" direction="return" type="_DT_TicketDTO"/>
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_op_updateStudentTicketStatus" name="updateStudentTicketStatus">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_updateStudentTicketStatus_ticketId" name="ticketId">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_updateStudentTicketStatus_status" name="status">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_updateStudentTicketStatus_ret" direction="return">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+        </ownedParameter>
+      </ownedOperation>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Interface" xmi:id="_RoomInventory" name="RoomInventory">
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_op_checkAvailability" name="checkAvailability">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_checkAvailability_roomCategory" name="roomCategory">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_checkAvailability_tenantId" name="tenantId">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_checkAvailability_ret" direction="return">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+        </ownedParameter>
+      </ownedOperation>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Interface" xmi:id="_UpdateRoomStatus" name="UpdateRoomStatus">
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_op_updateRoomStatus" name="updateRoomStatus">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_updateRoomStatus_bookingId" name="bookingId">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_updateRoomStatus_status" name="status">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_updateRoomStatus_ret" direction="return">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+        </ownedParameter>
+      </ownedOperation>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Interface" xmi:id="_ManageWorkOrders" name="ManageWorkOrders">
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_op_createWorkOrder" name="createWorkOrder">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_createWorkOrder_ticketId" name="ticketId">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_createWorkOrder_roomId" name="roomId">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_createWorkOrder_issueDesc" name="issueDesc">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_createWorkOrder_ret" direction="return" type="_DT_WorkOrderDTO"/>
+      </ownedOperation>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Interface" xmi:id="_ProcessPayment" name="ProcessPayment">
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_op_processDeposit" name="processDeposit">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_processDeposit_studentId" name="studentId">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_processDeposit_payment" name="payment" type="_DT_PaymentDataDTO"/>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_processDeposit_ret" direction="return" type="_DT_PaymentResultDTO"/>
+      </ownedOperation>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Interface" xmi:id="_VerifyBiometrics" name="VerifyBiometrics">
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_op_verify" name="verify">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_verify_studentId" name="studentId">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_verify_biometricToken" name="biometricToken">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_verify_ret" direction="return">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+        </ownedParameter>
+      </ownedOperation>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Interface" xmi:id="_OIDC_Provider" name="OIDC_Provider">
+    </packagedElement>
+    <packagedElement xmi:type="uml:Usage" xmi:id="_use_RoomApplicationClientManager_IRoomApplication" client="_RoomApplicationClientManager" supplier="_IRoomApplication"/>
+    <packagedElement xmi:type="uml:Usage" xmi:id="_use_IoTAccessClientManager_ISmartRoomIoT" client="_IoTAccessClientManager" supplier="_ISmartRoomIoT"/>
+    <packagedElement xmi:type="uml:Usage" xmi:id="_use_MaintenanceClientManager_IStudentOps" client="_MaintenanceClientManager" supplier="_IStudentOps"/>
+    <packagedElement xmi:type="uml:Usage" xmi:id="_use_StudentMobileApp_IAuth" client="_StudentMobileApp" supplier="_IAuth"/>
+    <packagedElement xmi:type="uml:Usage" xmi:id="_use_RoomApplicationManager_RoomInventory" client="_RoomApplicationManager" supplier="_RoomInventory"/>
+    <packagedElement xmi:type="uml:Usage" xmi:id="_use_RoomApplicationManager_ProcessPayment" client="_RoomApplicationManager" supplier="_ProcessPayment"/>
+    <packagedElement xmi:type="uml:Usage" xmi:id="_use_RoomApplicationManager_CheckPermission" client="_RoomApplicationManager" supplier="_CheckPermission"/>
+    <packagedElement xmi:type="uml:Usage" xmi:id="_use_SmartRoomIoTService_VerifyBiometrics" client="_SmartRoomIoTService" supplier="_VerifyBiometrics"/>
+    <packagedElement xmi:type="uml:Usage" xmi:id="_use_SmartRoomIoTService_CheckPermission" client="_SmartRoomIoTService" supplier="_CheckPermission"/>
+    <packagedElement xmi:type="uml:Usage" xmi:id="_use_StudentOpsService_ManageWorkOrders" client="_StudentOpsService" supplier="_ManageWorkOrders"/>
+    <packagedElement xmi:type="uml:Usage" xmi:id="_use_StudentOpsService_UpdateRoomStatus" client="_StudentOpsService" supplier="_UpdateRoomStatus"/>
+    <packagedElement xmi:type="uml:Usage" xmi:id="_use_StudentOpsService_CheckPermission" client="_StudentOpsService" supplier="_CheckPermission"/>
+    <packagedElement xmi:type="uml:Usage" xmi:id="_use_AuthenticationManager_OIDC_Provider" client="_AuthenticationManager" supplier="_OIDC_Provider"/>
+    <packagedElement xmi:type="uml:Usage" xmi:id="_use_ApplicationManagementService_ApplicationData" client="_ApplicationManagementService" supplier="_ApplicationData"/>
+    <packagedElement xmi:type="uml:Usage" xmi:id="_use_RoomAllocationService_LifestylePreference" client="_RoomAllocationService" supplier="_LifestylePreference"/>
+    <packagedElement xmi:type="uml:Usage" xmi:id="_use_TenancyPricingService_TenancyResponse" client="_TenancyPricingService" supplier="_TenancyResponse"/>
+    <packagedElement xmi:type="uml:Usage" xmi:id="_use_Maintenance_Management_Service_IStudentTicketService" client="_Maintenance_Management_Service" supplier="_IStudentTicketService"/>
+    <packagedElement xmi:type="uml:DataType" xmi:id="_DT_AccessResultDTO" name="AccessResultDTO"/>
+    <packagedElement xmi:type="uml:DataType" xmi:id="_DT_AccessTokenDTO" name="AccessTokenDTO"/>
+    <packagedElement xmi:type="uml:DataType" xmi:id="_DT_ApplicationFormDTO" name="ApplicationFormDTO"/>
+    <packagedElement xmi:type="uml:DataType" xmi:id="_DT_BookingConfirmationDTO" name="BookingConfirmationDTO"/>
+    <packagedElement xmi:type="uml:DataType" xmi:id="_DT_CheckInConfirmationDTO" name="CheckInConfirmationDTO"/>
+    <packagedElement xmi:type="uml:DataType" xmi:id="_DT_ChecklistDTO" name="ChecklistDTO"/>
+    <packagedElement xmi:type="uml:DataType" xmi:id="_DT_ContractDTO" name="ContractDTO"/>
+    <packagedElement xmi:type="uml:DataType" xmi:id="_DT_ContractInvoiceDTO" name="ContractInvoiceDTO"/>
+    <packagedElement xmi:type="uml:DataType" xmi:id="_DT_Date" name="Date"/>
+    <packagedElement xmi:type="uml:DataType" xmi:id="_DT_DateRange" name="DateRange"/>
+    <packagedElement xmi:type="uml:DataType" xmi:id="_DT_DeviceStateDTO" name="DeviceStateDTO"/>
+    <packagedElement xmi:type="uml:DataType" xmi:id="_DT_GuestPassDTO" name="GuestPassDTO"/>
+    <packagedElement xmi:type="uml:DataType" xmi:id="_DT_MoveOutConfirmationDTO" name="MoveOutConfirmationDTO"/>
+    <packagedElement xmi:type="uml:DataType" xmi:id="_DT_PaymentDataDTO" name="PaymentDataDTO"/>
+    <packagedElement xmi:type="uml:DataType" xmi:id="_DT_PaymentResultDTO" name="PaymentResultDTO"/>
+    <packagedElement xmi:type="uml:DataType" xmi:id="_DT_PdfLinkDTO" name="PdfLinkDTO"/>
+    <packagedElement xmi:type="uml:DataType" xmi:id="_DT_PreferenceDTO" name="PreferenceDTO"/>
+    <packagedElement xmi:type="uml:DataType" xmi:id="_DT_QRTokenDTO" name="QRTokenDTO"/>
+    <packagedElement xmi:type="uml:DataType" xmi:id="_DT_RepairStatusDTO" name="RepairStatusDTO"/>
+    <packagedElement xmi:type="uml:DataType" xmi:id="_DT_RoomApplicationDataDTO" name="RoomApplicationDataDTO"/>
+    <packagedElement xmi:type="uml:DataType" xmi:id="_DT_SignatureDTO" name="SignatureDTO"/>
+    <packagedElement xmi:type="uml:DataType" xmi:id="_DT_SignedContractDTO" name="SignedContractDTO"/>
+    <packagedElement xmi:type="uml:DataType" xmi:id="_DT_SignedContractPaymentDTO" name="SignedContractPaymentDTO"/>
+    <packagedElement xmi:type="uml:DataType" xmi:id="_DT_TenancyResponseDTO" name="TenancyResponseDTO"/>
+    <packagedElement xmi:type="uml:DataType" xmi:id="_DT_TicketDTO" name="TicketDTO"/>
+    <packagedElement xmi:type="uml:DataType" xmi:id="_DT_UtilityUsageDTO" name="UtilityUsageDTO"/>
+    <packagedElement xmi:type="uml:DataType" xmi:id="_DT_WorkOrderDTO" name="WorkOrderDTO"/>
+    <profileApplication xmi:type="uml:ProfileApplication" xmi:id="_profapp1">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_profann1" source="http://www.eclipse.org/uml2/2.0.0/UML">
+        <references xmi:type="ecore:EPackage" href="http://www.eclipse.org/uml2/5.0.0/UML/Profile/Standard#/"/>
+      </eAnnotations>
+      <appliedProfile xmi:type="uml:Profile" href="pathmap://UML_PROFILES/Standard.profile.uml#_0"/>
+    </profileApplication>
+    <packagedElement xmi:type="uml:Class" xmi:id="_cls_RoomApplicationManagerService" name="RoomApplicationManagerService">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_attr_A1" name="database" type="_cls_ApplicationDatabase" association="_assoc_A1">
+      </ownedAttribute>
+      <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_ir_cls_RAMS_IRoomApplication" client="_cls_RoomApplicationManagerService" supplier="_IRoomApplication" contract="_IRoomApplication"/>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_opc_RoomApplicationManagerService_fetchApplicationForm" name="fetchApplicationForm">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_opc_RoomApplicationManagerService_fetchApplicationForm_studentId" name="studentId">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_opc_RoomApplicationManagerService_fetchApplicationForm_tenantId" name="tenantId">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_opc_RoomApplicationManagerService_fetchApplicationForm_ret" direction="return" type="_DT_ApplicationFormDTO"/>
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_opc_RoomApplicationManagerService_submitRoomApplication" name="submitRoomApplication">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_opc_RoomApplicationManagerService_submitRoomApplication_studentId" name="studentId">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_opc_RoomApplicationManagerService_submitRoomApplication_appData" name="appData" type="_DT_RoomApplicationDataDTO"/>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_opc_RoomApplicationManagerService_submitRoomApplication_ret" direction="return" type="_DT_ContractInvoiceDTO"/>
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_opc_RoomApplicationManagerService_confirmRoomBooking" name="confirmRoomBooking">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_opc_RoomApplicationManagerService_confirmRoomBooking_studentId" name="studentId">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_opc_RoomApplicationManagerService_confirmRoomBooking_signedData" name="signedData" type="_DT_SignedContractPaymentDTO"/>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_opc_RoomApplicationManagerService_confirmRoomBooking_ret" direction="return" type="_DT_BookingConfirmationDTO"/>
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_opc_RoomApplicationManagerService_getTenancyContract" name="getTenancyContract">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_opc_RoomApplicationManagerService_getTenancyContract_studentId" name="studentId">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_opc_RoomApplicationManagerService_getTenancyContract_bookingId" name="bookingId">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_opc_RoomApplicationManagerService_getTenancyContract_ret" direction="return" type="_DT_ContractDTO"/>
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_opc_RoomApplicationManagerService_signContract" name="signContract">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_opc_RoomApplicationManagerService_signContract_studentId" name="studentId">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_opc_RoomApplicationManagerService_signContract_contractId" name="contractId">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_opc_RoomApplicationManagerService_signContract_signature" name="signature" type="_DT_SignatureDTO"/>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_opc_RoomApplicationManagerService_signContract_idempotencyKey" name="idempotencyKey">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_opc_RoomApplicationManagerService_signContract_ret" direction="return" type="_DT_SignedContractDTO"/>
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_opc_RoomApplicationManagerService_downloadSignedContract" name="downloadSignedContract">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_opc_RoomApplicationManagerService_downloadSignedContract_studentId" name="studentId">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_opc_RoomApplicationManagerService_downloadSignedContract_contractId" name="contractId">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_opc_RoomApplicationManagerService_downloadSignedContract_ret" direction="return" type="_DT_PdfLinkDTO"/>
+      </ownedOperation>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_cls_ApplicationDatabase" name="ApplicationDatabase">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_attr_A2" name="applications" type="_cls_RoomApplication" association="_assoc_A2">
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_attr_A2_hi" value="*"/>
+      </ownedAttribute>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_opc_ApplicationDatabase_loadApplicationForm" name="loadApplicationForm">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_opc_ApplicationDatabase_loadApplicationForm_tenantId" name="tenantId">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_opc_ApplicationDatabase_loadApplicationForm_ret" direction="return" type="_DT_ApplicationFormDTO"/>
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_opc_ApplicationDatabase_saveApplication" name="saveApplication">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_opc_ApplicationDatabase_saveApplication_application" name="application" type="_cls_RoomApplication"/>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_opc_ApplicationDatabase_saveApplication_ret" direction="return">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_opc_ApplicationDatabase_saveRoomPreferences" name="saveRoomPreferences">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_opc_ApplicationDatabase_saveRoomPreferences_applicationId" name="applicationId">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_opc_ApplicationDatabase_saveRoomPreferences_preferences" name="preferences" type="_cls_RoomPreference"/>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_opc_ApplicationDatabase_saveRoomPreferences_ret" direction="return">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+        </ownedParameter>
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_opc_ApplicationDatabase_saveContract" name="saveContract">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_opc_ApplicationDatabase_saveContract_contract" name="contract" type="_cls_TenancyContract"/>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_opc_ApplicationDatabase_saveContract_ret" direction="return">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_opc_ApplicationDatabase_findContract" name="findContract">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_opc_ApplicationDatabase_findContract_contractId" name="contractId">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_opc_ApplicationDatabase_findContract_ret" direction="return" type="_cls_TenancyContract"/>
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_opc_ApplicationDatabase_confirmBooking" name="confirmBooking">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_opc_ApplicationDatabase_confirmBooking_applicationId" name="applicationId">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_opc_ApplicationDatabase_confirmBooking_payment" name="payment" type="_cls_DepositPayment"/>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_opc_ApplicationDatabase_confirmBooking_ret" direction="return" type="_DT_BookingConfirmationDTO"/>
+      </ownedOperation>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_cls_RoomApplication" name="RoomApplication">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_attr_A3" name="preferences" type="_cls_RoomPreference" association="_assoc_A3">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_attr_A3_lo" value="0"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_attr_A3_hi" value="*"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_attr_A4" name="contract" type="_cls_TenancyContract" association="_assoc_A4">
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_attr_A5" name="deposit" type="_cls_DepositPayment" association="_assoc_A5">
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_attr_RoomApplication_applicationId" name="applicationId" visibility="private">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_attr_RoomApplication_studentId" name="studentId" visibility="private">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_attr_RoomApplication_tenantId" name="tenantId" visibility="private">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_attr_RoomApplication_roomCategory" name="roomCategory" visibility="private">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_attr_RoomApplication_status" name="status" visibility="private">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_attr_RoomApplication_submittedAt" name="submittedAt" visibility="private">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedAttribute>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_opc_RoomApplication_addPreference" name="addPreference">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_opc_RoomApplication_addPreference_preference" name="preference" type="_cls_RoomPreference"/>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_opc_RoomApplication_addPreference_ret" direction="return">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+        </ownedParameter>
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_opc_RoomApplication_isComplete" name="isComplete">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_opc_RoomApplication_isComplete_ret" direction="return">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+        </ownedParameter>
+      </ownedOperation>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_cls_RoomPreference" name="RoomPreference">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_attr_RoomPreference_preferenceId" name="preferenceId" visibility="private">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_attr_RoomPreference_type" name="type" visibility="private">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_attr_RoomPreference_value" name="value" visibility="private">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_cls_TenancyContract" name="TenancyContract">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_attr_TenancyContract_contractId" name="contractId" visibility="private">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_attr_TenancyContract_bookingId" name="bookingId" visibility="private">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_attr_TenancyContract_startDate" name="startDate" visibility="private">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_attr_TenancyContract_endDate" name="endDate" visibility="private">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_attr_TenancyContract_monthlyRent" name="monthlyRent" visibility="private">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Real"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_attr_TenancyContract_signed" name="signed" visibility="private">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_attr_TenancyContract_pdfUrl" name="pdfUrl" visibility="private">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedAttribute>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_opc_TenancyContract_sign" name="sign">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_opc_TenancyContract_sign_signature" name="signature" type="_DT_SignatureDTO"/>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_opc_TenancyContract_sign_ret" direction="return">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+        </ownedParameter>
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_opc_TenancyContract_isSigned" name="isSigned">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_opc_TenancyContract_isSigned_ret" direction="return">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+        </ownedParameter>
+      </ownedOperation>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_cls_DepositPayment" name="DepositPayment">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_attr_DepositPayment_paymentId" name="paymentId" visibility="private">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_attr_DepositPayment_amount" name="amount" visibility="private">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Real"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_attr_DepositPayment_status" name="status" visibility="private">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_attr_DepositPayment_paidAt" name="paidAt" visibility="private">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedAttribute>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_opc_DepositPayment_isSettled" name="isSettled">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_opc_DepositPayment_isSettled_ret" direction="return">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+        </ownedParameter>
+      </ownedOperation>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_assoc_A1" memberEnd="_attr_A1 _end_A1">
+      <ownedEnd xmi:type="uml:Property" xmi:id="_end_A1" name="service" type="_cls_RoomApplicationManagerService" association="_assoc_A1">
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_assoc_A2" memberEnd="_attr_A2 _end_A2">
+      <ownedEnd xmi:type="uml:Property" xmi:id="_end_A2" name="database" type="_cls_ApplicationDatabase" association="_assoc_A2" aggregation="composite">
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_assoc_A3" memberEnd="_attr_A3 _end_A3">
+      <ownedEnd xmi:type="uml:Property" xmi:id="_end_A3" name="application" type="_cls_RoomApplication" association="_assoc_A3" aggregation="shared">
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_assoc_A4" memberEnd="_attr_A4 _end_A4">
+      <ownedEnd xmi:type="uml:Property" xmi:id="_end_A4" name="application" type="_cls_RoomApplication" association="_assoc_A4">
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_assoc_A5" memberEnd="_attr_A5 _end_A5">
+      <ownedEnd xmi:type="uml:Property" xmi:id="_end_A5" name="application" type="_cls_RoomApplication" association="_assoc_A5">
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Usage" xmi:id="_use_cls_U1" client="_cls_RoomApplicationManagerService" supplier="_CheckPermission"/>
+    <packagedElement xmi:type="uml:Usage" xmi:id="_use_cls_U2" client="_cls_RoomApplicationManagerService" supplier="_RoomInventory"/>
+    <packagedElement xmi:type="uml:Usage" xmi:id="_use_cls_U3" client="_cls_RoomApplicationManagerService" supplier="_ProcessPayment"/>
+    <packagedElement xmi:type="uml:Interaction" xmi:id="_interaction_RAM" name="RoomApplicationManager Interaction">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_prop_iRoomApplication" name="iRoomApplication" type="_IRoomApplication"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_prop_roomAppManager" name="roomAppManager" type="_cls_RoomApplicationManagerService"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_prop_checkPermission" name="checkPermission" type="_CheckPermission"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_prop_roomInventory" name="roomInventory" type="_RoomInventory"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_prop_processPayment" name="processPayment" type="_ProcessPayment"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_prop_applicationDB" name="applicationDB" type="_cls_ApplicationDatabase"/>
+      <lifeline xmi:type="uml:Lifeline" xmi:id="_ll_iRoomApplication" name="iRoomApplication" represents="_prop_iRoomApplication" coveredBy="_mos__m0002_s _mos__m0005_r _mos__m0006_s _mos__m0020_r _mos__m0021_r _mos__m0022_r _mos__m0023_s _mos__m0029_r _mos__m0030_r _cf__cf0001 _cf__cf0009 _cf__cf0012 _cf__cf0015 _cf__cf0026"/>
+      <lifeline xmi:type="uml:Lifeline" xmi:id="_ll_roomAppManager" name="roomAppManager" represents="_prop_roomAppManager" coveredBy="_mos__m0002_r _mos__m0003_s _mos__m0004_r _mos__m0005_s _mos__m0006_r _mos__m0007_s _mos__m0008_r _mos__m0010_s _mos__m0011_r _mos__m0013_s _mos__m0014_r _mos__m0016_s _mos__m0017_r _mos__m0018_s _mos__m0019_r _mos__m0020_s _mos__m0021_s _mos__m0022_s _mos__m0023_r _mos__m0024_s _mos__m0025_r _mos__m0027_s _mos__m0028_r _mos__m0029_s _mos__m0030_s _cf__cf0001 _cf__cf0009 _cf__cf0012 _cf__cf0015 _cf__cf0026"/>
+      <lifeline xmi:type="uml:Lifeline" xmi:id="_ll_checkPermission" name="checkPermission" represents="_prop_checkPermission" coveredBy="_mos__m0007_r _mos__m0008_s _cf__cf0001 _cf__cf0009 _cf__cf0012 _cf__cf0015 _cf__cf0026"/>
+      <lifeline xmi:type="uml:Lifeline" xmi:id="_ll_roomInventory" name="roomInventory" represents="_prop_roomInventory" coveredBy="_mos__m0010_r _mos__m0011_s _cf__cf0001 _cf__cf0009 _cf__cf0012 _cf__cf0015 _cf__cf0026"/>
+      <lifeline xmi:type="uml:Lifeline" xmi:id="_ll_processPayment" name="processPayment" represents="_prop_processPayment" coveredBy="_mos__m0024_r _mos__m0025_s _cf__cf0001 _cf__cf0009 _cf__cf0012 _cf__cf0015 _cf__cf0026"/>
+      <lifeline xmi:type="uml:Lifeline" xmi:id="_ll_applicationDB" name="applicationDB" represents="_prop_applicationDB" coveredBy="_mos__m0003_r _mos__m0004_s _mos__m0013_r _mos__m0014_s _mos__m0016_r _mos__m0017_s _mos__m0018_r _mos__m0019_s _mos__m0027_r _mos__m0028_s _cf__cf0001 _cf__cf0009 _cf__cf0012 _cf__cf0015 _cf__cf0026"/>
+      <fragment xmi:type="uml:CombinedFragment" xmi:id="_cf__cf0001" name="Incoming request type" covered="_ll_iRoomApplication _ll_roomAppManager _ll_checkPermission _ll_roomInventory _ll_processPayment _ll_applicationDB" interactionOperator="alt">
+        <operand xmi:type="uml:InteractionOperand" xmi:id="_op__cf0001_fetchApplicationForm" name="fetchApplicationForm">
+          <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_mos__m0002_s" name="fetchApplicationFormstudentIdtSend" covered="_ll_iRoomApplication" message="_msg__m0002"/>
+          <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_mos__m0002_r" name="fetchApplicationFormstudentIdtRecv" covered="_ll_roomAppManager" message="_msg__m0002"/>
+          <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_mos__m0003_s" name="loadApplicationFormtenantIdSend" covered="_ll_roomAppManager" message="_msg__m0003"/>
+          <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_mos__m0003_r" name="loadApplicationFormtenantIdRecv" covered="_ll_applicationDB" message="_msg__m0003"/>
+          <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_mos__m0004_s" name="ApplicationFormDTOSend" covered="_ll_applicationDB" message="_msg__m0004"/>
+          <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_mos__m0004_r" name="ApplicationFormDTORecv" covered="_ll_roomAppManager" message="_msg__m0004"/>
+          <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_mos__m0005_s" name="ApplicationFormDTOSend" covered="_ll_roomAppManager" message="_msg__m0005"/>
+          <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_mos__m0005_r" name="ApplicationFormDTORecv" covered="_ll_iRoomApplication" message="_msg__m0005"/>
+          <guard xmi:type="uml:InteractionConstraint" xmi:id="_guard__cf0001_fetchApplicationForm" name="fetchApplicationFormGuard">
+            <specification xmi:type="uml:OpaqueExpression" xmi:id="_guard__cf0001_fetchApplicationForm_spec">
+              <language>Natural Language</language>
+              <body>request == fetchApplicationForm</body>
+            </specification>
+          </guard>
+        </operand>
+        <operand xmi:type="uml:InteractionOperand" xmi:id="_op__cf0001_submitRoomApplication" name="submitRoomApplication">
+          <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_mos__m0006_s" name="submitRoomApplicationstudentIdSend" covered="_ll_iRoomApplication" message="_msg__m0006"/>
+          <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_mos__m0006_r" name="submitRoomApplicationstudentIdRecv" covered="_ll_roomAppManager" message="_msg__m0006"/>
+          <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_mos__m0007_s" name="isOperationPermittedaccessTokeSend" covered="_ll_roomAppManager" message="_msg__m0007"/>
+          <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_mos__m0007_r" name="isOperationPermittedaccessTokeRecv" covered="_ll_checkPermission" message="_msg__m0007"/>
+          <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_mos__m0008_s" name="permissionBooleanSend" covered="_ll_checkPermission" message="_msg__m0008"/>
+          <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_mos__m0008_r" name="permissionBooleanRecv" covered="_ll_roomAppManager" message="_msg__m0008"/>
+          <fragment xmi:type="uml:CombinedFragment" xmi:id="_cf__cf0009" name="Permission check" covered="_ll_iRoomApplication _ll_roomAppManager _ll_checkPermission _ll_roomInventory _ll_processPayment _ll_applicationDB" interactionOperator="alt">
+            <operand xmi:type="uml:InteractionOperand" xmi:id="_op__cf0009_permitted" name="permitted">
+              <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_mos__m0010_s" name="checkAvailabilityroomCategorytSend" covered="_ll_roomAppManager" message="_msg__m0010"/>
+              <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_mos__m0010_r" name="checkAvailabilityroomCategorytRecv" covered="_ll_roomInventory" message="_msg__m0010"/>
+              <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_mos__m0011_s" name="roomAvailableBooleanSend" covered="_ll_roomInventory" message="_msg__m0011"/>
+              <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_mos__m0011_r" name="roomAvailableBooleanRecv" covered="_ll_roomAppManager" message="_msg__m0011"/>
+              <fragment xmi:type="uml:CombinedFragment" xmi:id="_cf__cf0012" name="Room availability" covered="_ll_iRoomApplication _ll_roomAppManager _ll_checkPermission _ll_roomInventory _ll_processPayment _ll_applicationDB" interactionOperator="alt">
+                <operand xmi:type="uml:InteractionOperand" xmi:id="_op__cf0012_available" name="available">
+                  <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_mos__m0013_s" name="saveApplicationapplicationSend" covered="_ll_roomAppManager" message="_msg__m0013"/>
+                  <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_mos__m0013_r" name="saveApplicationapplicationRecv" covered="_ll_applicationDB" message="_msg__m0013"/>
+                  <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_mos__m0014_s" name="applicationIdStringSend" covered="_ll_applicationDB" message="_msg__m0014"/>
+                  <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_mos__m0014_r" name="applicationIdStringRecv" covered="_ll_roomAppManager" message="_msg__m0014"/>
+                  <fragment xmi:type="uml:CombinedFragment" xmi:id="_cf__cf0015" name="Optional preferences" covered="_ll_iRoomApplication _ll_roomAppManager _ll_checkPermission _ll_roomInventory _ll_processPayment _ll_applicationDB" interactionOperator="opt">
+                    <operand xmi:type="uml:InteractionOperand" xmi:id="_op__cf0015_hasPrefs" name="hasPrefs">
+                      <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_mos__m0016_s" name="saveRoomPreferencesapplicationSend" covered="_ll_roomAppManager" message="_msg__m0016"/>
+                      <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_mos__m0016_r" name="saveRoomPreferencesapplicationRecv" covered="_ll_applicationDB" message="_msg__m0016"/>
+                      <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_mos__m0017_s" name="savedBooleanSend" covered="_ll_applicationDB" message="_msg__m0017"/>
+                      <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_mos__m0017_r" name="savedBooleanRecv" covered="_ll_roomAppManager" message="_msg__m0017"/>
+                      <guard xmi:type="uml:InteractionConstraint" xmi:id="_guard__cf0015_hasPrefs" name="hasPrefsGuard">
+                        <specification xmi:type="uml:OpaqueExpression" xmi:id="_guard__cf0015_hasPrefs_spec">
+                          <language>Natural Language</language>
+                          <body>hasPreferences</body>
+                        </specification>
+                      </guard>
+                    </operand>
+                  </fragment>
+                  <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_mos__m0018_s" name="saveContractcontractSend" covered="_ll_roomAppManager" message="_msg__m0018"/>
+                  <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_mos__m0018_r" name="saveContractcontractRecv" covered="_ll_applicationDB" message="_msg__m0018"/>
+                  <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_mos__m0019_s" name="contractIdStringSend" covered="_ll_applicationDB" message="_msg__m0019"/>
+                  <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_mos__m0019_r" name="contractIdStringRecv" covered="_ll_roomAppManager" message="_msg__m0019"/>
+                  <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_mos__m0020_s" name="ContractInvoiceDTOSend" covered="_ll_roomAppManager" message="_msg__m0020"/>
+                  <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_mos__m0020_r" name="ContractInvoiceDTORecv" covered="_ll_iRoomApplication" message="_msg__m0020"/>
+                  <guard xmi:type="uml:InteractionConstraint" xmi:id="_guard__cf0012_available" name="availableGuard">
+                    <specification xmi:type="uml:OpaqueExpression" xmi:id="_guard__cf0012_available_spec">
+                      <language>Natural Language</language>
+                      <body>roomAvailable == true</body>
+                    </specification>
+                  </guard>
+                </operand>
+                <operand xmi:type="uml:InteractionOperand" xmi:id="_op__cf0012_unavailable" name="unavailable">
+                  <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_mos__m0021_s" name="errorRoomUnavailableSend" covered="_ll_roomAppManager" message="_msg__m0021"/>
+                  <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_mos__m0021_r" name="errorRoomUnavailableRecv" covered="_ll_iRoomApplication" message="_msg__m0021"/>
+                  <guard xmi:type="uml:InteractionConstraint" xmi:id="_guard__cf0012_unavailable" name="unavailableGuard">
+                    <specification xmi:type="uml:OpaqueExpression" xmi:id="_guard__cf0012_unavailable_spec">
+                      <language>Natural Language</language>
+                      <body>else</body>
+                    </specification>
+                  </guard>
+                </operand>
+              </fragment>
+              <guard xmi:type="uml:InteractionConstraint" xmi:id="_guard__cf0009_permitted" name="permittedGuard">
+                <specification xmi:type="uml:OpaqueExpression" xmi:id="_guard__cf0009_permitted_spec">
+                  <language>Natural Language</language>
+                  <body>permission == true</body>
+                </specification>
+              </guard>
+            </operand>
+            <operand xmi:type="uml:InteractionOperand" xmi:id="_op__cf0009_denied" name="denied">
+              <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_mos__m0022_s" name="errorPermissionDeniedSend" covered="_ll_roomAppManager" message="_msg__m0022"/>
+              <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_mos__m0022_r" name="errorPermissionDeniedRecv" covered="_ll_iRoomApplication" message="_msg__m0022"/>
+              <guard xmi:type="uml:InteractionConstraint" xmi:id="_guard__cf0009_denied" name="deniedGuard">
+                <specification xmi:type="uml:OpaqueExpression" xmi:id="_guard__cf0009_denied_spec">
+                  <language>Natural Language</language>
+                  <body>else</body>
+                </specification>
+              </guard>
+            </operand>
+          </fragment>
+          <guard xmi:type="uml:InteractionConstraint" xmi:id="_guard__cf0001_submitRoomApplication" name="submitRoomApplicationGuard">
+            <specification xmi:type="uml:OpaqueExpression" xmi:id="_guard__cf0001_submitRoomApplication_spec">
+              <language>Natural Language</language>
+              <body>request == submitRoomApplication</body>
+            </specification>
+          </guard>
+        </operand>
+        <operand xmi:type="uml:InteractionOperand" xmi:id="_op__cf0001_confirmRoomBooking" name="confirmRoomBooking">
+          <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_mos__m0023_s" name="confirmRoomBookingstudentIdsigSend" covered="_ll_iRoomApplication" message="_msg__m0023"/>
+          <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_mos__m0023_r" name="confirmRoomBookingstudentIdsigRecv" covered="_ll_roomAppManager" message="_msg__m0023"/>
+          <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_mos__m0024_s" name="processDepositstudentIdpaymentSend" covered="_ll_roomAppManager" message="_msg__m0024"/>
+          <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_mos__m0024_r" name="processDepositstudentIdpaymentRecv" covered="_ll_processPayment" message="_msg__m0024"/>
+          <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_mos__m0025_s" name="paymentValidBooleanSend" covered="_ll_processPayment" message="_msg__m0025"/>
+          <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_mos__m0025_r" name="paymentValidBooleanRecv" covered="_ll_roomAppManager" message="_msg__m0025"/>
+          <fragment xmi:type="uml:CombinedFragment" xmi:id="_cf__cf0026" name="Deposit payment result" covered="_ll_iRoomApplication _ll_roomAppManager _ll_checkPermission _ll_roomInventory _ll_processPayment _ll_applicationDB" interactionOperator="alt">
+            <operand xmi:type="uml:InteractionOperand" xmi:id="_op__cf0026_paid" name="paid">
+              <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_mos__m0027_s" name="confirmBookingapplicationIdpaySend" covered="_ll_roomAppManager" message="_msg__m0027"/>
+              <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_mos__m0027_r" name="confirmBookingapplicationIdpayRecv" covered="_ll_applicationDB" message="_msg__m0027"/>
+              <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_mos__m0028_s" name="BookingConfirmationDTOSend" covered="_ll_applicationDB" message="_msg__m0028"/>
+              <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_mos__m0028_r" name="BookingConfirmationDTORecv" covered="_ll_roomAppManager" message="_msg__m0028"/>
+              <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_mos__m0029_s" name="BookingConfirmationDTOSend" covered="_ll_roomAppManager" message="_msg__m0029"/>
+              <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_mos__m0029_r" name="BookingConfirmationDTORecv" covered="_ll_iRoomApplication" message="_msg__m0029"/>
+              <guard xmi:type="uml:InteractionConstraint" xmi:id="_guard__cf0026_paid" name="paidGuard">
+                <specification xmi:type="uml:OpaqueExpression" xmi:id="_guard__cf0026_paid_spec">
+                  <language>Natural Language</language>
+                  <body>paymentValid == true</body>
+                </specification>
+              </guard>
+            </operand>
+            <operand xmi:type="uml:InteractionOperand" xmi:id="_op__cf0026_failed" name="failed">
+              <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_mos__m0030_s" name="errorPaymentFailedSend" covered="_ll_roomAppManager" message="_msg__m0030"/>
+              <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_mos__m0030_r" name="errorPaymentFailedRecv" covered="_ll_iRoomApplication" message="_msg__m0030"/>
+              <guard xmi:type="uml:InteractionConstraint" xmi:id="_guard__cf0026_failed" name="failedGuard">
+                <specification xmi:type="uml:OpaqueExpression" xmi:id="_guard__cf0026_failed_spec">
+                  <language>Natural Language</language>
+                  <body>paymentValid == false</body>
+                </specification>
+              </guard>
+            </operand>
+          </fragment>
+          <guard xmi:type="uml:InteractionConstraint" xmi:id="_guard__cf0001_confirmRoomBooking" name="confirmRoomBookingGuard">
+            <specification xmi:type="uml:OpaqueExpression" xmi:id="_guard__cf0001_confirmRoomBooking_spec">
+              <language>Natural Language</language>
+              <body>request == confirmRoomBooking</body>
+            </specification>
+          </guard>
+        </operand>
+      </fragment>
+      <message xmi:type="uml:Message" xmi:id="_msg__m0002" name="fetchApplicationForm(studentId, tenantId)" receiveEvent="_mos__m0002_r" sendEvent="_mos__m0002_s"/>
+      <message xmi:type="uml:Message" xmi:id="_msg__m0003" name="loadApplicationForm(tenantId)" receiveEvent="_mos__m0003_r" sendEvent="_mos__m0003_s"/>
+      <message xmi:type="uml:Message" xmi:id="_msg__m0004" name="ApplicationFormDTO" messageSort="reply" receiveEvent="_mos__m0004_r" sendEvent="_mos__m0004_s"/>
+      <message xmi:type="uml:Message" xmi:id="_msg__m0005" name="ApplicationFormDTO" messageSort="reply" receiveEvent="_mos__m0005_r" sendEvent="_mos__m0005_s"/>
+      <message xmi:type="uml:Message" xmi:id="_msg__m0006" name="submitRoomApplication(studentId, appData)" receiveEvent="_mos__m0006_r" sendEvent="_mos__m0006_s"/>
+      <message xmi:type="uml:Message" xmi:id="_msg__m0007" name="isOperationPermitted(accessToken, studentId, &quot;submitRoomApplication&quot;)" receiveEvent="_mos__m0007_r" sendEvent="_mos__m0007_s"/>
+      <message xmi:type="uml:Message" xmi:id="_msg__m0008" name="permission : Boolean" messageSort="reply" receiveEvent="_mos__m0008_r" sendEvent="_mos__m0008_s"/>
+      <message xmi:type="uml:Message" xmi:id="_msg__m0010" name="checkAvailability(roomCategory, tenantId)" receiveEvent="_mos__m0010_r" sendEvent="_mos__m0010_s"/>
+      <message xmi:type="uml:Message" xmi:id="_msg__m0011" name="roomAvailable : Boolean" messageSort="reply" receiveEvent="_mos__m0011_r" sendEvent="_mos__m0011_s"/>
+      <message xmi:type="uml:Message" xmi:id="_msg__m0013" name="saveApplication(application)" receiveEvent="_mos__m0013_r" sendEvent="_mos__m0013_s"/>
+      <message xmi:type="uml:Message" xmi:id="_msg__m0014" name="applicationId : String" messageSort="reply" receiveEvent="_mos__m0014_r" sendEvent="_mos__m0014_s"/>
+      <message xmi:type="uml:Message" xmi:id="_msg__m0016" name="saveRoomPreferences(applicationId, preferences)" receiveEvent="_mos__m0016_r" sendEvent="_mos__m0016_s"/>
+      <message xmi:type="uml:Message" xmi:id="_msg__m0017" name="saved : Boolean" messageSort="reply" receiveEvent="_mos__m0017_r" sendEvent="_mos__m0017_s"/>
+      <message xmi:type="uml:Message" xmi:id="_msg__m0018" name="saveContract(contract)" receiveEvent="_mos__m0018_r" sendEvent="_mos__m0018_s"/>
+      <message xmi:type="uml:Message" xmi:id="_msg__m0019" name="contractId : String" messageSort="reply" receiveEvent="_mos__m0019_r" sendEvent="_mos__m0019_s"/>
+      <message xmi:type="uml:Message" xmi:id="_msg__m0020" name="ContractInvoiceDTO" messageSort="reply" receiveEvent="_mos__m0020_r" sendEvent="_mos__m0020_s"/>
+      <message xmi:type="uml:Message" xmi:id="_msg__m0021" name="error(&quot;Room Unavailable&quot;)" messageSort="reply" receiveEvent="_mos__m0021_r" sendEvent="_mos__m0021_s"/>
+      <message xmi:type="uml:Message" xmi:id="_msg__m0022" name="error(&quot;Permission Denied&quot;)" messageSort="reply" receiveEvent="_mos__m0022_r" sendEvent="_mos__m0022_s"/>
+      <message xmi:type="uml:Message" xmi:id="_msg__m0023" name="confirmRoomBooking(studentId, signedData)" receiveEvent="_mos__m0023_r" sendEvent="_mos__m0023_s"/>
+      <message xmi:type="uml:Message" xmi:id="_msg__m0024" name="processDeposit(studentId, payment)" receiveEvent="_mos__m0024_r" sendEvent="_mos__m0024_s"/>
+      <message xmi:type="uml:Message" xmi:id="_msg__m0025" name="paymentValid : Boolean" messageSort="reply" receiveEvent="_mos__m0025_r" sendEvent="_mos__m0025_s"/>
+      <message xmi:type="uml:Message" xmi:id="_msg__m0027" name="confirmBooking(applicationId, payment)" receiveEvent="_mos__m0027_r" sendEvent="_mos__m0027_s"/>
+      <message xmi:type="uml:Message" xmi:id="_msg__m0028" name="BookingConfirmationDTO" messageSort="reply" receiveEvent="_mos__m0028_r" sendEvent="_mos__m0028_s"/>
+      <message xmi:type="uml:Message" xmi:id="_msg__m0029" name="BookingConfirmationDTO" messageSort="reply" receiveEvent="_mos__m0029_r" sendEvent="_mos__m0029_s"/>
+      <message xmi:type="uml:Message" xmi:id="_msg__m0030" name="error(&quot;Payment Failed&quot;)" messageSort="reply" receiveEvent="_mos__m0030_r" sendEvent="_mos__m0030_s"/>
+    </packagedElement>
+  </uml:Model>
+  <standard:Service xmi:id="_svc_RoomApplicationManager" base_Component="_RoomApplicationManager"/>
+  <standard:Service xmi:id="_svc_SmartRoomIoTService" base_Component="_SmartRoomIoTService"/>
+  <standard:Service xmi:id="_svc_StudentOpsService" base_Component="_StudentOpsService"/>
+  <standard:Service xmi:id="_svc_AuthenticationManager" base_Component="_AuthenticationManager"/>
+  <standard:Service xmi:id="_svc_ApplicationManagementService" base_Component="_ApplicationManagementService"/>
+  <standard:Service xmi:id="_svc_RoomAllocationService" base_Component="_RoomAllocationService"/>
+  <standard:Service xmi:id="_svc_TenancyPricingService" base_Component="_TenancyPricingService"/>
+  <standard:Service xmi:id="_svc_WorkOrderService" base_Component="_WorkOrderService"/>
+  <standard:Service xmi:id="_svc_Maintenance_Management_Service" base_Component="_Maintenance_Management_Service"/>
+  <standard:Service xmi:id="_svc_External_PaymentGateway" base_Component="_External_PaymentGateway"/>
+  <standard:Service xmi:id="_svc_External_BiometricSmartLock" base_Component="_External_BiometricSmartLock"/>
+</xmi:XMI>

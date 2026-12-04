@@ -1,0 +1,1062 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<notation:Diagram xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:notation="http://www.eclipse.org/gmf/runtime/1.0.3/notation" xmlns:style="http://www.eclipse.org/papyrus/infra/gmfdiag/style" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="_ActD0001" type="PapyrusUMLActivityDiagram" name="Apply for Room Activity" measurementUnit="Pixel">
+  <children xmi:type="notation:Shape" xmi:id="_an0697" type="Activity_Shape">
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0698" type="Activity_NameLabel"/>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0699" type="Activity_KeywordLabel"/>
+    <children xmi:type="notation:BasicCompartment" xmi:id="_an0700" type="Activity_ParameterCompartment">
+      <styles xmi:type="notation:SortingStyle" xmi:id="_an0701"/>
+      <styles xmi:type="notation:FilteringStyle" xmi:id="_an0702"/>
+      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_an0703"/>
+    </children>
+    <children xmi:type="notation:BasicCompartment" xmi:id="_an0704" type="Activity_PreconditionCompartment">
+      <styles xmi:type="notation:SortingStyle" xmi:id="_an0705"/>
+      <styles xmi:type="notation:FilteringStyle" xmi:id="_an0706"/>
+      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_an0707"/>
+    </children>
+    <children xmi:type="notation:BasicCompartment" xmi:id="_an0708" type="Activity_PostconditionCompartment">
+      <styles xmi:type="notation:SortingStyle" xmi:id="_an0709"/>
+      <styles xmi:type="notation:FilteringStyle" xmi:id="_an0710"/>
+      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_an0711"/>
+    </children>
+    <children xmi:type="notation:BasicCompartment" xmi:id="_an0712" type="Activity_ActivityNodeCompartment">
+      <children xmi:type="notation:Shape" xmi:id="_an0001" type="ActivityPartition_Shape">
+        <children xmi:type="notation:DecorationNode" xmi:id="_an0002" type="ActivityPartition_NameLabel"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_an0003" type="ActivityPartition_FloatingNameLabel">
+          <layoutConstraint xmi:type="notation:Location" xmi:id="_an0004" y="15"/>
+        </children>
+        <children xmi:type="notation:BasicCompartment" xmi:id="_an0005" type="ActivityPartition_ActivityNodeCompartment">
+          <children xmi:type="notation:Shape" xmi:id="_an0006" type="InitialNode_Shape">
+            <children xmi:type="notation:DecorationNode" xmi:id="_an0007" type="InitialNode_FloatingNameLabel">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_an0008" y="15"/>
+            </children>
+            <children xmi:type="notation:DecorationNode" xmi:id="_an0009" type="InitialNode_StereotypeLabel">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_an0010" y="15"/>
+            </children>
+            <element xmi:type="uml:InitialNode" href="StudentSubsystemActivity.uml#_init"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_an0011" x="235" width="30" height="30"/>
+          </children>
+          <children xmi:type="notation:Shape" xmi:id="_an0012" type="OpaqueAction_Shape">
+            <children xmi:type="notation:DecorationNode" xmi:id="_an0013" type="OpaqueAction_NameLabel"/>
+            <children xmi:type="notation:DecorationNode" xmi:id="_an0014" type="OpaqueAction_FloatingNameLabel">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_an0015" y="15"/>
+            </children>
+            <children xmi:type="notation:DecorationNode" xmi:id="_an0016" type="compartment_shape_display">
+              <styles xmi:type="notation:TitleStyle" xmi:id="_an0017"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_an0018"/>
+            </children>
+            <children xmi:type="notation:Shape" xmi:id="_an0019" type="OutputPin_OpaqueActionOutputShape">
+              <children xmi:type="notation:DecorationNode" xmi:id="_an0020" visible="false" type="OutputPin_OpaqueActionOutputNameLabel">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_an0021" y="15"/>
+              </children>
+              <children xmi:type="notation:DecorationNode" xmi:id="_an0022" type="OutputPin_OpaqueActionOutputStereotypeLabel">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_an0023" y="15"/>
+              </children>
+              <element xmi:type="uml:OutputPin" href="StudentSubsystemActivity.uml#_p_start_o"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_an0024" x="240" y="20" width="20" height="20"/>
+            </children>
+            <element xmi:type="uml:OpaqueAction" href="StudentSubsystemActivity.uml#_a_start"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_an0025" x="125" y="60" width="250" height="60"/>
+          </children>
+          <children xmi:type="notation:Shape" xmi:id="_an0026" type="DecisionNode_Shape">
+            <children xmi:type="notation:DecorationNode" xmi:id="_an0027" type="DecisionNode_FloatingNameLabel">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_an0028" y="15"/>
+            </children>
+            <children xmi:type="notation:DecorationNode" xmi:id="_an0029" type="DecisionNode_DecisionInputLabel">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_an0030" y="15"/>
+            </children>
+            <children xmi:type="notation:DecorationNode" xmi:id="_an0031" type="DecisionNode_StereotypeLabel">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_an0032" y="15"/>
+            </children>
+            <element xmi:type="uml:DecisionNode" href="StudentSubsystemActivity.uml#_d_quit"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_an0033" x="230" y="200" width="40" height="40"/>
+          </children>
+          <children xmi:type="notation:Shape" xmi:id="_an0034" type="ActivityFinalNode_Shape">
+            <children xmi:type="notation:DecorationNode" xmi:id="_an0035" type="ActivityFinalNode_FloatingNameLabel">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_an0036" y="15"/>
+            </children>
+            <children xmi:type="notation:DecorationNode" xmi:id="_an0037" type="ActivityFinalNode_StereotypeLabel">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_an0038" y="15"/>
+            </children>
+            <element xmi:type="uml:ActivityFinalNode" href="StudentSubsystemActivity.uml#_f_quit"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_an0039" x="40" y="205" width="30" height="30"/>
+          </children>
+          <children xmi:type="notation:Shape" xmi:id="_an0040" type="MergeNode_Shape">
+            <children xmi:type="notation:DecorationNode" xmi:id="_an0041" type="MergeNode_FloatingNameLabel">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_an0042" y="15"/>
+            </children>
+            <children xmi:type="notation:DecorationNode" xmi:id="_an0043" type="MergeNode_StereotypeLabel">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_an0044" y="15"/>
+            </children>
+            <element xmi:type="uml:MergeNode" href="StudentSubsystemActivity.uml#_m_sel"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_an0045" x="230" y="300" width="40" height="40"/>
+          </children>
+          <children xmi:type="notation:Shape" xmi:id="_an0046" type="OpaqueAction_Shape">
+            <children xmi:type="notation:DecorationNode" xmi:id="_an0047" type="OpaqueAction_NameLabel"/>
+            <children xmi:type="notation:DecorationNode" xmi:id="_an0048" type="OpaqueAction_FloatingNameLabel">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_an0049" y="15"/>
+            </children>
+            <children xmi:type="notation:DecorationNode" xmi:id="_an0050" type="compartment_shape_display">
+              <styles xmi:type="notation:TitleStyle" xmi:id="_an0051"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_an0052"/>
+            </children>
+            <children xmi:type="notation:Shape" xmi:id="_an0053" type="OutputPin_OpaqueActionOutputShape">
+              <children xmi:type="notation:DecorationNode" xmi:id="_an0054" visible="false" type="OutputPin_OpaqueActionOutputNameLabel">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_an0055" y="15"/>
+              </children>
+              <children xmi:type="notation:DecorationNode" xmi:id="_an0056" type="OutputPin_OpaqueActionOutputStereotypeLabel">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_an0057" y="15"/>
+              </children>
+              <element xmi:type="uml:OutputPin" href="StudentSubsystemActivity.uml#_p_sel_o"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_an0058" x="240" y="20" width="20" height="20"/>
+            </children>
+            <element xmi:type="uml:OpaqueAction" href="StudentSubsystemActivity.uml#_a_sel"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_an0059" x="125" y="380" width="250" height="60"/>
+          </children>
+          <children xmi:type="notation:Shape" xmi:id="_an0060" type="MergeNode_Shape">
+            <children xmi:type="notation:DecorationNode" xmi:id="_an0061" type="MergeNode_FloatingNameLabel">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_an0062" y="15"/>
+            </children>
+            <children xmi:type="notation:DecorationNode" xmi:id="_an0063" type="MergeNode_StereotypeLabel">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_an0064" y="15"/>
+            </children>
+            <element xmi:type="uml:MergeNode" href="StudentSubsystemActivity.uml#_m_pay"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_an0065" x="230" y="700" width="40" height="40"/>
+          </children>
+          <children xmi:type="notation:Shape" xmi:id="_an0066" type="OpaqueAction_Shape">
+            <children xmi:type="notation:DecorationNode" xmi:id="_an0067" type="OpaqueAction_NameLabel"/>
+            <children xmi:type="notation:DecorationNode" xmi:id="_an0068" type="OpaqueAction_FloatingNameLabel">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_an0069" y="15"/>
+            </children>
+            <children xmi:type="notation:DecorationNode" xmi:id="_an0070" type="compartment_shape_display">
+              <styles xmi:type="notation:TitleStyle" xmi:id="_an0071"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_an0072"/>
+            </children>
+            <children xmi:type="notation:Shape" xmi:id="_an0073" type="OutputPin_OpaqueActionOutputShape">
+              <children xmi:type="notation:DecorationNode" xmi:id="_an0074" visible="false" type="OutputPin_OpaqueActionOutputNameLabel">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_an0075" y="15"/>
+              </children>
+              <children xmi:type="notation:DecorationNode" xmi:id="_an0076" type="OutputPin_OpaqueActionOutputStereotypeLabel">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_an0077" y="15"/>
+              </children>
+              <element xmi:type="uml:OutputPin" href="StudentSubsystemActivity.uml#_p_sign_o"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_an0078" x="240" y="20" width="20" height="20"/>
+            </children>
+            <element xmi:type="uml:OpaqueAction" href="StudentSubsystemActivity.uml#_a_sign"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_an0079" x="125" y="830" width="250" height="60"/>
+          </children>
+          <children xmi:type="notation:Shape" xmi:id="_an0080" type="OpaqueAction_Shape">
+            <children xmi:type="notation:DecorationNode" xmi:id="_an0081" type="OpaqueAction_NameLabel"/>
+            <children xmi:type="notation:DecorationNode" xmi:id="_an0082" type="OpaqueAction_FloatingNameLabel">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_an0083" y="15"/>
+            </children>
+            <children xmi:type="notation:DecorationNode" xmi:id="_an0084" type="compartment_shape_display">
+              <styles xmi:type="notation:TitleStyle" xmi:id="_an0085"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_an0086"/>
+            </children>
+            <children xmi:type="notation:Shape" xmi:id="_an0087" type="InputPin_OpaqueActionInputShape">
+              <children xmi:type="notation:DecorationNode" xmi:id="_an0088" visible="false" type="InputPin_OpaqueActionInputNameLabel">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_an0089" y="15"/>
+              </children>
+              <children xmi:type="notation:DecorationNode" xmi:id="_an0090" type="InputPin_OpaqueActionInputStereotypeLabel">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_an0091" y="15"/>
+              </children>
+              <element xmi:type="uml:InputPin" href="StudentSubsystemActivity.uml#_p_view_i"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_an0092" x="240" y="20" width="20" height="20"/>
+            </children>
+            <element xmi:type="uml:OpaqueAction" href="StudentSubsystemActivity.uml#_a_view"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_an0093" x="125" y="1150" width="250" height="60"/>
+          </children>
+          <children xmi:type="notation:Shape" xmi:id="_an0094" type="ActivityFinalNode_Shape">
+            <children xmi:type="notation:DecorationNode" xmi:id="_an0095" type="ActivityFinalNode_FloatingNameLabel">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_an0096" y="15"/>
+            </children>
+            <children xmi:type="notation:DecorationNode" xmi:id="_an0097" type="ActivityFinalNode_StereotypeLabel">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_an0098" y="15"/>
+            </children>
+            <element xmi:type="uml:ActivityFinalNode" href="StudentSubsystemActivity.uml#_f_end"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_an0099" x="235" y="1250" width="30" height="30"/>
+          </children>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_an0100"/>
+        </children>
+        <element xmi:type="uml:ActivityPartition" href="StudentSubsystemActivity.uml#_part_Student"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_an0101" x="25" y="15" width="500" height="1380"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_an0102" type="ActivityPartition_Shape">
+        <children xmi:type="notation:DecorationNode" xmi:id="_an0103" type="ActivityPartition_NameLabel"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_an0104" type="ActivityPartition_FloatingNameLabel">
+          <layoutConstraint xmi:type="notation:Location" xmi:id="_an0105" y="15"/>
+        </children>
+        <children xmi:type="notation:BasicCompartment" xmi:id="_an0106" type="ActivityPartition_ActivityNodeCompartment">
+          <children xmi:type="notation:Shape" xmi:id="_an0107" type="OpaqueAction_Shape">
+            <children xmi:type="notation:DecorationNode" xmi:id="_an0108" type="OpaqueAction_NameLabel"/>
+            <children xmi:type="notation:DecorationNode" xmi:id="_an0109" type="OpaqueAction_FloatingNameLabel">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_an0110" y="15"/>
+            </children>
+            <children xmi:type="notation:DecorationNode" xmi:id="_an0111" type="compartment_shape_display">
+              <styles xmi:type="notation:TitleStyle" xmi:id="_an0112"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_an0113"/>
+            </children>
+            <children xmi:type="notation:Shape" xmi:id="_an0114" type="InputPin_OpaqueActionInputShape">
+              <children xmi:type="notation:DecorationNode" xmi:id="_an0115" visible="false" type="InputPin_OpaqueActionInputNameLabel">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_an0116" y="15"/>
+              </children>
+              <children xmi:type="notation:DecorationNode" xmi:id="_an0117" type="InputPin_OpaqueActionInputStereotypeLabel">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_an0118" y="15"/>
+              </children>
+              <element xmi:type="uml:InputPin" href="StudentSubsystemActivity.uml#_p_fetch_i"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_an0119" x="-10" y="20" width="20" height="20"/>
+            </children>
+            <children xmi:type="notation:Shape" xmi:id="_an0120" type="OutputPin_OpaqueActionOutputShape">
+              <children xmi:type="notation:DecorationNode" xmi:id="_an0121" visible="false" type="OutputPin_OpaqueActionOutputNameLabel">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_an0122" y="15"/>
+              </children>
+              <children xmi:type="notation:DecorationNode" xmi:id="_an0123" type="OutputPin_OpaqueActionOutputStereotypeLabel">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_an0124" y="15"/>
+              </children>
+              <element xmi:type="uml:OutputPin" href="StudentSubsystemActivity.uml#_p_fetch_o"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_an0125" x="115" y="50" width="20" height="20"/>
+            </children>
+            <element xmi:type="uml:OpaqueAction" href="StudentSubsystemActivity.uml#_a_fetch"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_an0126" x="125" y="60" width="250" height="60"/>
+          </children>
+          <children xmi:type="notation:Shape" xmi:id="_an0127" type="OpaqueAction_Shape">
+            <children xmi:type="notation:DecorationNode" xmi:id="_an0128" type="OpaqueAction_NameLabel"/>
+            <children xmi:type="notation:DecorationNode" xmi:id="_an0129" type="OpaqueAction_FloatingNameLabel">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_an0130" y="15"/>
+            </children>
+            <children xmi:type="notation:DecorationNode" xmi:id="_an0131" type="compartment_shape_display">
+              <styles xmi:type="notation:TitleStyle" xmi:id="_an0132"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_an0133"/>
+            </children>
+            <children xmi:type="notation:Shape" xmi:id="_an0134" type="InputPin_OpaqueActionInputShape">
+              <children xmi:type="notation:DecorationNode" xmi:id="_an0135" visible="false" type="InputPin_OpaqueActionInputNameLabel">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_an0136" y="15"/>
+              </children>
+              <children xmi:type="notation:DecorationNode" xmi:id="_an0137" type="InputPin_OpaqueActionInputStereotypeLabel">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_an0138" y="15"/>
+              </children>
+              <element xmi:type="uml:InputPin" href="StudentSubsystemActivity.uml#_p_check_i"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_an0139" x="-10" y="20" width="20" height="20"/>
+            </children>
+            <element xmi:type="uml:OpaqueAction" href="StudentSubsystemActivity.uml#_a_check"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_an0140" x="125" y="380" width="250" height="60"/>
+          </children>
+          <children xmi:type="notation:Shape" xmi:id="_an0141" type="DecisionNode_Shape">
+            <children xmi:type="notation:DecorationNode" xmi:id="_an0142" type="DecisionNode_FloatingNameLabel">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_an0143" y="15"/>
+            </children>
+            <children xmi:type="notation:DecorationNode" xmi:id="_an0144" type="DecisionNode_DecisionInputLabel">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_an0145" y="15"/>
+            </children>
+            <children xmi:type="notation:DecorationNode" xmi:id="_an0146" type="DecisionNode_StereotypeLabel">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_an0147" y="15"/>
+            </children>
+            <element xmi:type="uml:DecisionNode" href="StudentSubsystemActivity.uml#_d_avail"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_an0148" x="230" y="500" width="40" height="40"/>
+          </children>
+          <children xmi:type="notation:Shape" xmi:id="_an0149" type="OpaqueAction_Shape">
+            <children xmi:type="notation:DecorationNode" xmi:id="_an0150" type="OpaqueAction_NameLabel"/>
+            <children xmi:type="notation:DecorationNode" xmi:id="_an0151" type="OpaqueAction_FloatingNameLabel">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_an0152" y="15"/>
+            </children>
+            <children xmi:type="notation:DecorationNode" xmi:id="_an0153" type="compartment_shape_display">
+              <styles xmi:type="notation:TitleStyle" xmi:id="_an0154"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_an0155"/>
+            </children>
+            <children xmi:type="notation:Shape" xmi:id="_an0156" type="OutputPin_OpaqueActionOutputShape">
+              <children xmi:type="notation:DecorationNode" xmi:id="_an0157" visible="false" type="OutputPin_OpaqueActionOutputNameLabel">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_an0158" y="15"/>
+              </children>
+              <children xmi:type="notation:DecorationNode" xmi:id="_an0159" type="OutputPin_OpaqueActionOutputStereotypeLabel">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_an0160" y="15"/>
+              </children>
+              <element xmi:type="uml:OutputPin" href="StudentSubsystemActivity.uml#_p_errR_o"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_an0161" x="-10" y="20" width="20" height="20"/>
+            </children>
+            <element xmi:type="uml:OpaqueAction" href="StudentSubsystemActivity.uml#_a_errR"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_an0162" x="10" y="590" width="215" height="60"/>
+          </children>
+          <children xmi:type="notation:Shape" xmi:id="_an0163" type="OpaqueAction_Shape">
+            <children xmi:type="notation:DecorationNode" xmi:id="_an0164" type="OpaqueAction_NameLabel"/>
+            <children xmi:type="notation:DecorationNode" xmi:id="_an0165" type="OpaqueAction_FloatingNameLabel">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_an0166" y="15"/>
+            </children>
+            <children xmi:type="notation:DecorationNode" xmi:id="_an0167" type="compartment_shape_display">
+              <styles xmi:type="notation:TitleStyle" xmi:id="_an0168"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_an0169"/>
+            </children>
+            <children xmi:type="notation:Shape" xmi:id="_an0170" type="OutputPin_OpaqueActionOutputShape">
+              <children xmi:type="notation:DecorationNode" xmi:id="_an0171" visible="false" type="OutputPin_OpaqueActionOutputNameLabel">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_an0172" y="15"/>
+              </children>
+              <children xmi:type="notation:DecorationNode" xmi:id="_an0173" type="OutputPin_OpaqueActionOutputStereotypeLabel">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_an0174" y="15"/>
+              </children>
+              <element xmi:type="uml:OutputPin" href="StudentSubsystemActivity.uml#_p_gen_o"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_an0175" x="-10" y="20" width="20" height="20"/>
+            </children>
+            <element xmi:type="uml:OpaqueAction" href="StudentSubsystemActivity.uml#_a_gen"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_an0176" x="125" y="700" width="250" height="60"/>
+          </children>
+          <children xmi:type="notation:Shape" xmi:id="_an0177" type="OpaqueAction_Shape">
+            <children xmi:type="notation:DecorationNode" xmi:id="_an0178" type="OpaqueAction_NameLabel"/>
+            <children xmi:type="notation:DecorationNode" xmi:id="_an0179" type="OpaqueAction_FloatingNameLabel">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_an0180" y="15"/>
+            </children>
+            <children xmi:type="notation:DecorationNode" xmi:id="_an0181" type="compartment_shape_display">
+              <styles xmi:type="notation:TitleStyle" xmi:id="_an0182"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_an0183"/>
+            </children>
+            <children xmi:type="notation:Shape" xmi:id="_an0184" type="InputPin_OpaqueActionInputShape">
+              <children xmi:type="notation:DecorationNode" xmi:id="_an0185" visible="false" type="InputPin_OpaqueActionInputNameLabel">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_an0186" y="15"/>
+              </children>
+              <children xmi:type="notation:DecorationNode" xmi:id="_an0187" type="InputPin_OpaqueActionInputStereotypeLabel">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_an0188" y="15"/>
+              </children>
+              <element xmi:type="uml:InputPin" href="StudentSubsystemActivity.uml#_p_pay_i"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_an0189" x="-10" y="20" width="20" height="20"/>
+            </children>
+            <element xmi:type="uml:OpaqueAction" href="StudentSubsystemActivity.uml#_a_pay"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_an0190" x="125" y="830" width="250" height="60"/>
+          </children>
+          <children xmi:type="notation:Shape" xmi:id="_an0191" type="DecisionNode_Shape">
+            <children xmi:type="notation:DecorationNode" xmi:id="_an0192" type="DecisionNode_FloatingNameLabel">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_an0193" y="15"/>
+            </children>
+            <children xmi:type="notation:DecorationNode" xmi:id="_an0194" type="DecisionNode_DecisionInputLabel">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_an0195" y="15"/>
+            </children>
+            <children xmi:type="notation:DecorationNode" xmi:id="_an0196" type="DecisionNode_StereotypeLabel">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_an0197" y="15"/>
+            </children>
+            <element xmi:type="uml:DecisionNode" href="StudentSubsystemActivity.uml#_d_pay"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_an0198" x="230" y="950" width="40" height="40"/>
+          </children>
+          <children xmi:type="notation:Shape" xmi:id="_an0199" type="OpaqueAction_Shape">
+            <children xmi:type="notation:DecorationNode" xmi:id="_an0200" type="OpaqueAction_NameLabel"/>
+            <children xmi:type="notation:DecorationNode" xmi:id="_an0201" type="OpaqueAction_FloatingNameLabel">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_an0202" y="15"/>
+            </children>
+            <children xmi:type="notation:DecorationNode" xmi:id="_an0203" type="compartment_shape_display">
+              <styles xmi:type="notation:TitleStyle" xmi:id="_an0204"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_an0205"/>
+            </children>
+            <children xmi:type="notation:Shape" xmi:id="_an0206" type="OutputPin_OpaqueActionOutputShape">
+              <children xmi:type="notation:DecorationNode" xmi:id="_an0207" visible="false" type="OutputPin_OpaqueActionOutputNameLabel">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_an0208" y="15"/>
+              </children>
+              <children xmi:type="notation:DecorationNode" xmi:id="_an0209" type="OutputPin_OpaqueActionOutputStereotypeLabel">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_an0210" y="15"/>
+              </children>
+              <element xmi:type="uml:OutputPin" href="StudentSubsystemActivity.uml#_p_errP_o"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_an0211" x="-10" y="20" width="20" height="20"/>
+            </children>
+            <element xmi:type="uml:OpaqueAction" href="StudentSubsystemActivity.uml#_a_errP"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_an0212" x="10" y="1040" width="215" height="60"/>
+          </children>
+          <children xmi:type="notation:Shape" xmi:id="_an0213" type="OpaqueAction_Shape">
+            <children xmi:type="notation:DecorationNode" xmi:id="_an0214" type="OpaqueAction_NameLabel"/>
+            <children xmi:type="notation:DecorationNode" xmi:id="_an0215" type="OpaqueAction_FloatingNameLabel">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_an0216" y="15"/>
+            </children>
+            <children xmi:type="notation:DecorationNode" xmi:id="_an0217" type="compartment_shape_display">
+              <styles xmi:type="notation:TitleStyle" xmi:id="_an0218"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_an0219"/>
+            </children>
+            <children xmi:type="notation:Shape" xmi:id="_an0220" type="OutputPin_OpaqueActionOutputShape">
+              <children xmi:type="notation:DecorationNode" xmi:id="_an0221" visible="false" type="OutputPin_OpaqueActionOutputNameLabel">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_an0222" y="15"/>
+              </children>
+              <children xmi:type="notation:DecorationNode" xmi:id="_an0223" type="OutputPin_OpaqueActionOutputStereotypeLabel">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_an0224" y="15"/>
+              </children>
+              <element xmi:type="uml:OutputPin" href="StudentSubsystemActivity.uml#_p_conf_o"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_an0225" x="-10" y="20" width="20" height="20"/>
+            </children>
+            <element xmi:type="uml:OpaqueAction" href="StudentSubsystemActivity.uml#_a_conf"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_an0226" x="125" y="1150" width="250" height="60"/>
+          </children>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_an0227"/>
+        </children>
+        <element xmi:type="uml:ActivityPartition" href="StudentSubsystemActivity.uml#_part_Subsystem"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_an0228" x="780" y="15" width="500" height="1380"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_an0229" type="CentralBufferNode_Shape">
+        <children xmi:type="notation:DecorationNode" xmi:id="_an0230" type="CentralBufferNode_NameLabel"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_an0231" type="CentralBufferNode_SelectionLabel">
+          <layoutConstraint xmi:type="notation:Location" xmi:id="_an0232" y="15"/>
+        </children>
+        <children xmi:type="notation:DecorationNode" xmi:id="_an0233" type="CentralBufferNode_FloatingNameLabel">
+          <layoutConstraint xmi:type="notation:Location" xmi:id="_an0234" y="15"/>
+        </children>
+        <element xmi:type="uml:CentralBufferNode" href="StudentSubsystemActivity.uml#_b_req"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_an0235" x="555" y="110" width="200" height="50"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_an0236" type="CentralBufferNode_Shape">
+        <children xmi:type="notation:DecorationNode" xmi:id="_an0237" type="CentralBufferNode_NameLabel"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_an0238" type="CentralBufferNode_SelectionLabel">
+          <layoutConstraint xmi:type="notation:Location" xmi:id="_an0239" y="15"/>
+        </children>
+        <children xmi:type="notation:DecorationNode" xmi:id="_an0240" type="CentralBufferNode_FloatingNameLabel">
+          <layoutConstraint xmi:type="notation:Location" xmi:id="_an0241" y="15"/>
+        </children>
+        <element xmi:type="uml:CentralBufferNode" href="StudentSubsystemActivity.uml#_b_form"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_an0242" x="555" y="200" width="200" height="50"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_an0243" type="CentralBufferNode_Shape">
+        <children xmi:type="notation:DecorationNode" xmi:id="_an0244" type="CentralBufferNode_NameLabel"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_an0245" type="CentralBufferNode_SelectionLabel">
+          <layoutConstraint xmi:type="notation:Location" xmi:id="_an0246" y="15"/>
+        </children>
+        <children xmi:type="notation:DecorationNode" xmi:id="_an0247" type="CentralBufferNode_FloatingNameLabel">
+          <layoutConstraint xmi:type="notation:Location" xmi:id="_an0248" y="15"/>
+        </children>
+        <element xmi:type="uml:CentralBufferNode" href="StudentSubsystemActivity.uml#_b_data"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_an0249" x="555" y="430" width="200" height="50"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_an0250" type="CentralBufferNode_Shape">
+        <children xmi:type="notation:DecorationNode" xmi:id="_an0251" type="CentralBufferNode_NameLabel"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_an0252" type="CentralBufferNode_SelectionLabel">
+          <layoutConstraint xmi:type="notation:Location" xmi:id="_an0253" y="15"/>
+        </children>
+        <children xmi:type="notation:DecorationNode" xmi:id="_an0254" type="CentralBufferNode_FloatingNameLabel">
+          <layoutConstraint xmi:type="notation:Location" xmi:id="_an0255" y="15"/>
+        </children>
+        <element xmi:type="uml:CentralBufferNode" href="StudentSubsystemActivity.uml#_b_errR"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_an0256" x="555" y="640" width="200" height="50"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_an0257" type="CentralBufferNode_Shape">
+        <children xmi:type="notation:DecorationNode" xmi:id="_an0258" type="CentralBufferNode_NameLabel"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_an0259" type="CentralBufferNode_SelectionLabel">
+          <layoutConstraint xmi:type="notation:Location" xmi:id="_an0260" y="15"/>
+        </children>
+        <children xmi:type="notation:DecorationNode" xmi:id="_an0261" type="CentralBufferNode_FloatingNameLabel">
+          <layoutConstraint xmi:type="notation:Location" xmi:id="_an0262" y="15"/>
+        </children>
+        <element xmi:type="uml:CentralBufferNode" href="StudentSubsystemActivity.uml#_b_inv"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_an0263" x="555" y="750" width="200" height="50"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_an0264" type="CentralBufferNode_Shape">
+        <children xmi:type="notation:DecorationNode" xmi:id="_an0265" type="CentralBufferNode_NameLabel"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_an0266" type="CentralBufferNode_SelectionLabel">
+          <layoutConstraint xmi:type="notation:Location" xmi:id="_an0267" y="15"/>
+        </children>
+        <children xmi:type="notation:DecorationNode" xmi:id="_an0268" type="CentralBufferNode_FloatingNameLabel">
+          <layoutConstraint xmi:type="notation:Location" xmi:id="_an0269" y="15"/>
+        </children>
+        <element xmi:type="uml:CentralBufferNode" href="StudentSubsystemActivity.uml#_b_sign"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_an0270" x="555" y="880" width="200" height="50"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_an0271" type="CentralBufferNode_Shape">
+        <children xmi:type="notation:DecorationNode" xmi:id="_an0272" type="CentralBufferNode_NameLabel"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_an0273" type="CentralBufferNode_SelectionLabel">
+          <layoutConstraint xmi:type="notation:Location" xmi:id="_an0274" y="15"/>
+        </children>
+        <children xmi:type="notation:DecorationNode" xmi:id="_an0275" type="CentralBufferNode_FloatingNameLabel">
+          <layoutConstraint xmi:type="notation:Location" xmi:id="_an0276" y="15"/>
+        </children>
+        <element xmi:type="uml:CentralBufferNode" href="StudentSubsystemActivity.uml#_b_errP"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_an0277" x="555" y="1090" width="200" height="50"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_an0278" type="CentralBufferNode_Shape">
+        <children xmi:type="notation:DecorationNode" xmi:id="_an0279" type="CentralBufferNode_NameLabel"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_an0280" type="CentralBufferNode_SelectionLabel">
+          <layoutConstraint xmi:type="notation:Location" xmi:id="_an0281" y="15"/>
+        </children>
+        <children xmi:type="notation:DecorationNode" xmi:id="_an0282" type="CentralBufferNode_FloatingNameLabel">
+          <layoutConstraint xmi:type="notation:Location" xmi:id="_an0283" y="15"/>
+        </children>
+        <element xmi:type="uml:CentralBufferNode" href="StudentSubsystemActivity.uml#_b_book"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_an0284" x="555" y="1200" width="200" height="50"/>
+      </children>
+      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_an0713"/>
+    </children>
+    <element xmi:type="uml:Activity" href="StudentSubsystemActivity.uml#_act_ApplyForRoom"/>
+    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_an0714" y="20" width="1301" height="1460"/>
+  </children>
+  <styles xmi:type="notation:StringValueStyle" xmi:id="_an0715" name="diagram_compatibility_version" stringValue="1.4.0"/>
+  <styles xmi:type="notation:DiagramStyle" xmi:id="_an0716"/>
+  <styles xmi:type="style:PapyrusDiagramStyle" xmi:id="_an0717" diagramKindId="org.eclipse.papyrus.uml.diagram.activity"/>
+  <element xmi:type="uml:Activity" href="StudentSubsystemActivity.uml#_act_ApplyForRoom"/>
+  <edges xmi:type="notation:Connector" xmi:id="_an0289" type="ControlFlow_Edge" source="_an0006" target="_an0012">
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0285" type="ControlFlow_NameLabel"/>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0286" type="ControlFlow_WeightLabel"/>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0287" type="ControlFlow_GuardLabel"/>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0288" type="ControlFlow_StereotypeLabel"/>
+    <styles xmi:type="notation:FontStyle" xmi:id="_an0290"/>
+    <element xmi:type="uml:ControlFlow" href="StudentSubsystemActivity.uml#_e_init"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_an0291" points="[0, 0, -643984, -643984]$[0, 0, -643984, -643984]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_an0292" id="(0.5,1.0)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_an0293" id="(0.5,0.0)"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_an0308" type="ObjectFlow_Edge" source="_an0019" target="_an0229">
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0294" type="ObjectFlow_NameLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0295" y="20"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0296" type="ObjectFlow_WeightLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0297" y="20"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0298" type="ObjectFlow_SelectionLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0299" y="40"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0300" type="ObjectFlow_TransformationLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0301" y="-60"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0302" type="ObjectFlow_KeywordLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0303" y="-20"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0304" type="ObjectFlow_GuardLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0305" y="20"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0306" type="ObjectFlow_StereotypeLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0307" y="-20"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_an0309"/>
+    <element xmi:type="uml:ObjectFlow" href="StudentSubsystemActivity.uml#_e_req"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_an0310" points="[0, 0, -643984, -643984]$[0, 0, -643984, -643984]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_an0311" id="(1.0,0.5)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_an0312" id="(0.0,0.5)"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_an0327" type="ObjectFlow_Edge" source="_an0229" target="_an0114">
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0313" type="ObjectFlow_NameLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0314" y="20"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0315" type="ObjectFlow_WeightLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0316" y="20"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0317" type="ObjectFlow_SelectionLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0318" y="40"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0319" type="ObjectFlow_TransformationLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0320" y="-60"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0321" type="ObjectFlow_KeywordLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0322" y="-20"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0323" type="ObjectFlow_GuardLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0324" y="20"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0325" type="ObjectFlow_StereotypeLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0326" y="-20"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_an0328"/>
+    <element xmi:type="uml:ObjectFlow" href="StudentSubsystemActivity.uml#_e_req2"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_an0329" points="[0, 0, -643984, -643984]$[0, 0, -643984, -643984]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_an0330" id="(1.0,0.5)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_an0331" id="(0.0,0.5)"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_an0346" type="ObjectFlow_Edge" source="_an0120" target="_an0236">
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0332" type="ObjectFlow_NameLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0333" y="20"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0334" type="ObjectFlow_WeightLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0335" y="20"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0336" type="ObjectFlow_SelectionLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0337" y="40"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0338" type="ObjectFlow_TransformationLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0339" y="-60"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0340" type="ObjectFlow_KeywordLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0341" y="-20"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0342" type="ObjectFlow_GuardLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0343" y="20"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0344" type="ObjectFlow_StereotypeLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0345" y="-20"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_an0347"/>
+    <element xmi:type="uml:ObjectFlow" href="StudentSubsystemActivity.uml#_e_form"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_an0348" points="[0, 0, -643984, -643984]$[0, 0, -643984, -643984]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_an0349" id="(0.0,0.5)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_an0350" id="(1.0,0.5)"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_an0365" type="ObjectFlow_Edge" source="_an0236" target="_an0026">
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0351" type="ObjectFlow_NameLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0352" y="20"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0353" type="ObjectFlow_WeightLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0354" y="20"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0355" type="ObjectFlow_SelectionLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0356" y="40"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0357" type="ObjectFlow_TransformationLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0358" y="-60"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0359" type="ObjectFlow_KeywordLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0360" y="-20"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0361" type="ObjectFlow_GuardLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0362" y="20"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0363" type="ObjectFlow_StereotypeLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0364" y="-20"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_an0366"/>
+    <element xmi:type="uml:ObjectFlow" href="StudentSubsystemActivity.uml#_e_form2"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_an0367" points="[0, 0, -643984, -643984]$[0, 0, -643984, -643984]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_an0368" id="(0.0,0.5)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_an0369" id="(0.5,0.0)"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_an0374" type="ControlFlow_Edge" source="_an0026" target="_an0034">
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0370" type="ControlFlow_NameLabel"/>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0371" type="ControlFlow_WeightLabel"/>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0372" type="ControlFlow_GuardLabel"/>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0373" type="ControlFlow_StereotypeLabel"/>
+    <styles xmi:type="notation:FontStyle" xmi:id="_an0375"/>
+    <element xmi:type="uml:ControlFlow" href="StudentSubsystemActivity.uml#_e_q1"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_an0376" points="[0, 0, -643984, -643984]$[0, 0, -643984, -643984]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_an0377" id="(0.0,0.5)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_an0378" id="(1.0,0.5)"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_an0383" type="ControlFlow_Edge" source="_an0026" target="_an0040">
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0379" type="ControlFlow_NameLabel"/>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0380" type="ControlFlow_WeightLabel"/>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0381" type="ControlFlow_GuardLabel"/>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0382" type="ControlFlow_StereotypeLabel"/>
+    <styles xmi:type="notation:FontStyle" xmi:id="_an0384"/>
+    <element xmi:type="uml:ControlFlow" href="StudentSubsystemActivity.uml#_e_q2"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_an0385" points="[0, 0, -643984, -643984]$[0, 0, -643984, -643984]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_an0386" id="(0.5,1.0)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_an0387" id="(0.5,0.0)"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_an0392" type="ControlFlow_Edge" source="_an0040" target="_an0046">
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0388" type="ControlFlow_NameLabel"/>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0389" type="ControlFlow_WeightLabel"/>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0390" type="ControlFlow_GuardLabel"/>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0391" type="ControlFlow_StereotypeLabel"/>
+    <styles xmi:type="notation:FontStyle" xmi:id="_an0393"/>
+    <element xmi:type="uml:ControlFlow" href="StudentSubsystemActivity.uml#_e_ms"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_an0394" points="[0, 0, -643984, -643984]$[0, 0, -643984, -643984]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_an0395" id="(0.5,1.0)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_an0396" id="(0.5,0.0)"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_an0411" type="ObjectFlow_Edge" source="_an0053" target="_an0243">
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0397" type="ObjectFlow_NameLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0398" y="20"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0399" type="ObjectFlow_WeightLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0400" y="20"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0401" type="ObjectFlow_SelectionLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0402" y="40"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0403" type="ObjectFlow_TransformationLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0404" y="-60"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0405" type="ObjectFlow_KeywordLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0406" y="-20"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0407" type="ObjectFlow_GuardLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0408" y="20"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0409" type="ObjectFlow_StereotypeLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0410" y="-20"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_an0412"/>
+    <element xmi:type="uml:ObjectFlow" href="StudentSubsystemActivity.uml#_e_data"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_an0413" points="[0, 0, -643984, -643984]$[0, 0, -643984, -643984]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_an0414" id="(1.0,0.5)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_an0415" id="(0.0,0.5)"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_an0430" type="ObjectFlow_Edge" source="_an0243" target="_an0134">
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0416" type="ObjectFlow_NameLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0417" y="20"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0418" type="ObjectFlow_WeightLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0419" y="20"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0420" type="ObjectFlow_SelectionLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0421" y="40"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0422" type="ObjectFlow_TransformationLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0423" y="-60"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0424" type="ObjectFlow_KeywordLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0425" y="-20"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0426" type="ObjectFlow_GuardLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0427" y="20"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0428" type="ObjectFlow_StereotypeLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0429" y="-20"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_an0431"/>
+    <element xmi:type="uml:ObjectFlow" href="StudentSubsystemActivity.uml#_e_data2"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_an0432" points="[0, 0, -643984, -643984]$[0, 0, -643984, -643984]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_an0433" id="(1.0,0.5)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_an0434" id="(0.0,0.5)"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_an0439" type="ControlFlow_Edge" source="_an0127" target="_an0141">
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0435" type="ControlFlow_NameLabel"/>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0436" type="ControlFlow_WeightLabel"/>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0437" type="ControlFlow_GuardLabel"/>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0438" type="ControlFlow_StereotypeLabel"/>
+    <styles xmi:type="notation:FontStyle" xmi:id="_an0440"/>
+    <element xmi:type="uml:ControlFlow" href="StudentSubsystemActivity.uml#_e_chk"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_an0441" points="[0, 0, -643984, -643984]$[0, 0, -643984, -643984]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_an0442" id="(0.5,1.0)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_an0443" id="(0.5,0.0)"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_an0448" type="ControlFlow_Edge" source="_an0141" target="_an0149">
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0444" type="ControlFlow_NameLabel"/>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0445" type="ControlFlow_WeightLabel"/>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0446" type="ControlFlow_GuardLabel"/>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0447" type="ControlFlow_StereotypeLabel"/>
+    <styles xmi:type="notation:FontStyle" xmi:id="_an0449"/>
+    <element xmi:type="uml:ControlFlow" href="StudentSubsystemActivity.uml#_e_av1"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_an0450" points="[0, 0, -643984, -643984]$[0, 0, -643984, -643984]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_an0451" id="(0.0,0.5)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_an0452" id="(0.5,0.0)"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_an0457" type="ControlFlow_Edge" source="_an0141" target="_an0163">
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0453" type="ControlFlow_NameLabel"/>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0454" type="ControlFlow_WeightLabel"/>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0455" type="ControlFlow_GuardLabel"/>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0456" type="ControlFlow_StereotypeLabel"/>
+    <styles xmi:type="notation:FontStyle" xmi:id="_an0458"/>
+    <element xmi:type="uml:ControlFlow" href="StudentSubsystemActivity.uml#_e_av2"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_an0459" points="[0, 0, -643984, -643984]$[0, 0, -643984, -643984]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_an0460" id="(0.5,1.0)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_an0461" id="(0.5,0.0)"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_an0476" type="ObjectFlow_Edge" source="_an0156" target="_an0250">
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0462" type="ObjectFlow_NameLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0463" y="20"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0464" type="ObjectFlow_WeightLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0465" y="20"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0466" type="ObjectFlow_SelectionLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0467" y="40"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0468" type="ObjectFlow_TransformationLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0469" y="-60"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0470" type="ObjectFlow_KeywordLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0471" y="-20"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0472" type="ObjectFlow_GuardLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0473" y="20"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0474" type="ObjectFlow_StereotypeLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0475" y="-20"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_an0477"/>
+    <element xmi:type="uml:ObjectFlow" href="StudentSubsystemActivity.uml#_e_er"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_an0478" points="[0, 0, -643984, -643984]$[0, 0, -643984, -643984]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_an0479" id="(0.0,0.5)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_an0480" id="(1.0,0.5)"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_an0495" type="ObjectFlow_Edge" source="_an0250" target="_an0040">
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0481" type="ObjectFlow_NameLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0482" y="20"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0483" type="ObjectFlow_WeightLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0484" y="20"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0485" type="ObjectFlow_SelectionLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0486" y="40"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0487" type="ObjectFlow_TransformationLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0488" y="-60"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0489" type="ObjectFlow_KeywordLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0490" y="-20"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0491" type="ObjectFlow_GuardLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0492" y="20"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0493" type="ObjectFlow_StereotypeLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0494" y="-20"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_an0496"/>
+    <element xmi:type="uml:ObjectFlow" href="StudentSubsystemActivity.uml#_e_er2"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_an0497" points="[0, 0, -643984, -643984]$[0, 0, -643984, -643984]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_an0498" id="(0.0,0.5)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_an0499" id="(1.0,0.5)"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_an0514" type="ObjectFlow_Edge" source="_an0170" target="_an0257">
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0500" type="ObjectFlow_NameLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0501" y="20"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0502" type="ObjectFlow_WeightLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0503" y="20"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0504" type="ObjectFlow_SelectionLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0505" y="40"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0506" type="ObjectFlow_TransformationLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0507" y="-60"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0508" type="ObjectFlow_KeywordLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0509" y="-20"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0510" type="ObjectFlow_GuardLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0511" y="20"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0512" type="ObjectFlow_StereotypeLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0513" y="-20"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_an0515"/>
+    <element xmi:type="uml:ObjectFlow" href="StudentSubsystemActivity.uml#_e_inv"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_an0516" points="[0, 0, -643984, -643984]$[0, 0, -643984, -643984]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_an0517" id="(0.0,0.5)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_an0518" id="(1.0,0.5)"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_an0533" type="ObjectFlow_Edge" source="_an0257" target="_an0060">
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0519" type="ObjectFlow_NameLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0520" y="20"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0521" type="ObjectFlow_WeightLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0522" y="20"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0523" type="ObjectFlow_SelectionLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0524" y="40"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0525" type="ObjectFlow_TransformationLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0526" y="-60"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0527" type="ObjectFlow_KeywordLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0528" y="-20"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0529" type="ObjectFlow_GuardLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0530" y="20"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0531" type="ObjectFlow_StereotypeLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0532" y="-20"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_an0534"/>
+    <element xmi:type="uml:ObjectFlow" href="StudentSubsystemActivity.uml#_e_inv2"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_an0535" points="[0, 0, -643984, -643984]$[0, 0, -643984, -643984]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_an0536" id="(0.0,0.5)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_an0537" id="(1.0,0.5)"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_an0542" type="ControlFlow_Edge" source="_an0060" target="_an0066">
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0538" type="ControlFlow_NameLabel"/>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0539" type="ControlFlow_WeightLabel"/>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0540" type="ControlFlow_GuardLabel"/>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0541" type="ControlFlow_StereotypeLabel"/>
+    <styles xmi:type="notation:FontStyle" xmi:id="_an0543"/>
+    <element xmi:type="uml:ControlFlow" href="StudentSubsystemActivity.uml#_e_mp"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_an0544" points="[0, 0, -643984, -643984]$[0, 0, -643984, -643984]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_an0545" id="(0.5,1.0)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_an0546" id="(0.5,0.0)"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_an0561" type="ObjectFlow_Edge" source="_an0073" target="_an0264">
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0547" type="ObjectFlow_NameLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0548" y="20"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0549" type="ObjectFlow_WeightLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0550" y="20"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0551" type="ObjectFlow_SelectionLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0552" y="40"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0553" type="ObjectFlow_TransformationLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0554" y="-60"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0555" type="ObjectFlow_KeywordLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0556" y="-20"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0557" type="ObjectFlow_GuardLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0558" y="20"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0559" type="ObjectFlow_StereotypeLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0560" y="-20"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_an0562"/>
+    <element xmi:type="uml:ObjectFlow" href="StudentSubsystemActivity.uml#_e_sg"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_an0563" points="[0, 0, -643984, -643984]$[0, 0, -643984, -643984]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_an0564" id="(1.0,0.5)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_an0565" id="(0.0,0.5)"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_an0580" type="ObjectFlow_Edge" source="_an0264" target="_an0184">
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0566" type="ObjectFlow_NameLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0567" y="20"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0568" type="ObjectFlow_WeightLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0569" y="20"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0570" type="ObjectFlow_SelectionLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0571" y="40"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0572" type="ObjectFlow_TransformationLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0573" y="-60"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0574" type="ObjectFlow_KeywordLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0575" y="-20"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0576" type="ObjectFlow_GuardLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0577" y="20"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0578" type="ObjectFlow_StereotypeLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0579" y="-20"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_an0581"/>
+    <element xmi:type="uml:ObjectFlow" href="StudentSubsystemActivity.uml#_e_sg2"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_an0582" points="[0, 0, -643984, -643984]$[0, 0, -643984, -643984]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_an0583" id="(1.0,0.5)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_an0584" id="(0.0,0.5)"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_an0589" type="ControlFlow_Edge" source="_an0177" target="_an0191">
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0585" type="ControlFlow_NameLabel"/>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0586" type="ControlFlow_WeightLabel"/>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0587" type="ControlFlow_GuardLabel"/>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0588" type="ControlFlow_StereotypeLabel"/>
+    <styles xmi:type="notation:FontStyle" xmi:id="_an0590"/>
+    <element xmi:type="uml:ControlFlow" href="StudentSubsystemActivity.uml#_e_pp"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_an0591" points="[0, 0, -643984, -643984]$[0, 0, -643984, -643984]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_an0592" id="(0.5,1.0)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_an0593" id="(0.5,0.0)"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_an0598" type="ControlFlow_Edge" source="_an0191" target="_an0199">
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0594" type="ControlFlow_NameLabel"/>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0595" type="ControlFlow_WeightLabel"/>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0596" type="ControlFlow_GuardLabel"/>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0597" type="ControlFlow_StereotypeLabel"/>
+    <styles xmi:type="notation:FontStyle" xmi:id="_an0599"/>
+    <element xmi:type="uml:ControlFlow" href="StudentSubsystemActivity.uml#_e_pf"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_an0600" points="[0, 0, -643984, -643984]$[0, 0, -643984, -643984]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_an0601" id="(0.0,0.5)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_an0602" id="(0.5,0.0)"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_an0607" type="ControlFlow_Edge" source="_an0191" target="_an0213">
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0603" type="ControlFlow_NameLabel"/>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0604" type="ControlFlow_WeightLabel"/>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0605" type="ControlFlow_GuardLabel"/>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0606" type="ControlFlow_StereotypeLabel"/>
+    <styles xmi:type="notation:FontStyle" xmi:id="_an0608"/>
+    <element xmi:type="uml:ControlFlow" href="StudentSubsystemActivity.uml#_e_pv"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_an0609" points="[0, 0, -643984, -643984]$[0, 0, -643984, -643984]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_an0610" id="(0.5,1.0)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_an0611" id="(0.5,0.0)"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_an0626" type="ObjectFlow_Edge" source="_an0206" target="_an0271">
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0612" type="ObjectFlow_NameLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0613" y="20"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0614" type="ObjectFlow_WeightLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0615" y="20"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0616" type="ObjectFlow_SelectionLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0617" y="40"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0618" type="ObjectFlow_TransformationLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0619" y="-60"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0620" type="ObjectFlow_KeywordLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0621" y="-20"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0622" type="ObjectFlow_GuardLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0623" y="20"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0624" type="ObjectFlow_StereotypeLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0625" y="-20"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_an0627"/>
+    <element xmi:type="uml:ObjectFlow" href="StudentSubsystemActivity.uml#_e_ep"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_an0628" points="[0, 0, -643984, -643984]$[0, 0, -643984, -643984]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_an0629" id="(0.0,0.5)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_an0630" id="(1.0,0.34)"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_an0645" type="ObjectFlow_Edge" source="_an0271" target="_an0060">
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0631" type="ObjectFlow_NameLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0632" y="20"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0633" type="ObjectFlow_WeightLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0634" y="20"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0635" type="ObjectFlow_SelectionLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0636" y="40"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0637" type="ObjectFlow_TransformationLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0638" y="-60"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0639" type="ObjectFlow_KeywordLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0640" y="-20"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0641" type="ObjectFlow_GuardLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0642" y="20"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0643" type="ObjectFlow_StereotypeLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0644" y="-20"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_an0646"/>
+    <element xmi:type="uml:ObjectFlow" href="StudentSubsystemActivity.uml#_e_ep2"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_an0647" points="[0, 0, -643984, -643984]$[0, 0, -643984, -643984]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_an0648" id="(0.0,0.5)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_an0649" id="(1.0,0.5)"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_an0664" type="ObjectFlow_Edge" source="_an0220" target="_an0278">
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0650" type="ObjectFlow_NameLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0651" y="20"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0652" type="ObjectFlow_WeightLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0653" y="20"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0654" type="ObjectFlow_SelectionLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0655" y="40"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0656" type="ObjectFlow_TransformationLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0657" y="-60"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0658" type="ObjectFlow_KeywordLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0659" y="-20"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0660" type="ObjectFlow_GuardLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0661" y="20"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0662" type="ObjectFlow_StereotypeLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0663" y="-20"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_an0665"/>
+    <element xmi:type="uml:ObjectFlow" href="StudentSubsystemActivity.uml#_e_bk"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_an0666" points="[0, 0, -643984, -643984]$[0, 0, -643984, -643984]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_an0667" id="(0.0,0.5)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_an0668" id="(1.0,0.5)"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_an0683" type="ObjectFlow_Edge" source="_an0278" target="_an0087">
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0669" type="ObjectFlow_NameLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0670" y="20"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0671" type="ObjectFlow_WeightLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0672" y="20"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0673" type="ObjectFlow_SelectionLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0674" y="40"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0675" type="ObjectFlow_TransformationLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0676" y="-60"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0677" type="ObjectFlow_KeywordLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0678" y="-20"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0679" type="ObjectFlow_GuardLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0680" y="20"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0681" type="ObjectFlow_StereotypeLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_an0682" y="-20"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_an0684"/>
+    <element xmi:type="uml:ObjectFlow" href="StudentSubsystemActivity.uml#_e_bk2"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_an0685" points="[0, 0, -643984, -643984]$[0, 0, -643984, -643984]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_an0686" id="(0.0,0.5)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_an0687" id="(1.0,0.5)"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_an0692" type="ControlFlow_Edge" source="_an0080" target="_an0094">
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0688" type="ControlFlow_NameLabel"/>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0689" type="ControlFlow_WeightLabel"/>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0690" type="ControlFlow_GuardLabel"/>
+    <children xmi:type="notation:DecorationNode" xmi:id="_an0691" type="ControlFlow_StereotypeLabel"/>
+    <styles xmi:type="notation:FontStyle" xmi:id="_an0693"/>
+    <element xmi:type="uml:ControlFlow" href="StudentSubsystemActivity.uml#_e_vw"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_an0694" points="[0, 0, -643984, -643984]$[0, 0, -643984, -643984]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_an0695" id="(0.5,1.0)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_an0696" id="(0.5,0.0)"/>
+  </edges>
+</notation:Diagram>

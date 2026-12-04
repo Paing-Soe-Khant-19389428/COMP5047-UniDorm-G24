@@ -1,0 +1,572 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<notation:Diagram xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:notation="http://www.eclipse.org/gmf/runtime/1.0.3/notation" xmlns:style="http://www.eclipse.org/papyrus/infra/gmfdiag/style" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="_SeqDiagramRAM" type="PapyrusUMLSequenceDiagram" name="RoomApplicationManager Sequence Diagram" measurementUnit="Pixel">
+  <children xmi:type="notation:Shape" xmi:id="_s4n0484" type="Interaction_Shape">
+    <children xmi:type="notation:DecorationNode" xmi:id="_s4n0485" type="Interaction_NameLabel"/>
+    <children xmi:type="notation:BasicCompartment" xmi:id="_s4n0486" type="Interaction_SubfragmentCompartment">
+      <children xmi:type="notation:Shape" xmi:id="_s4n0478" type="CombinedFragment_Shape">
+        <children xmi:type="notation:BasicCompartment" xmi:id="_s4n0479" type="CombinedFragment_SubfragmentCompartment">
+          <children xmi:type="notation:Shape" xmi:id="_s4n0454" type="InteractionOperand_Shape">
+            <children xmi:type="notation:DecorationNode" xmi:id="_s4n0455" type="InteractionOperand_Guard">
+              <element xmi:type="uml:InteractionConstraint" href="StudentSubsystemBehavioural.uml#_guard__cf0001_fetchApplicationForm"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_s4n0456" x="5" y="5"/>
+            </children>
+            <element xmi:type="uml:InteractionOperand" href="StudentSubsystemBehavioural.uml#_op__cf0001_fetchApplicationForm"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_s4n0457" y="34" width="1740" height="246"/>
+          </children>
+          <children xmi:type="notation:Shape" xmi:id="_s4n0458" type="InteractionOperand_Shape">
+            <children xmi:type="notation:DecorationNode" xmi:id="_s4n0459" type="InteractionOperand_Guard">
+              <element xmi:type="uml:InteractionConstraint" href="StudentSubsystemBehavioural.uml#_guard__cf0001_submitOK"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_s4n0460" x="5" y="5"/>
+            </children>
+            <element xmi:type="uml:InteractionOperand" href="StudentSubsystemBehavioural.uml#_op__cf0001_submitOK"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_s4n0461" y="280" width="1740" height="598"/>
+          </children>
+          <children xmi:type="notation:Shape" xmi:id="_s4n0462" type="InteractionOperand_Shape">
+            <children xmi:type="notation:DecorationNode" xmi:id="_s4n0463" type="InteractionOperand_Guard">
+              <element xmi:type="uml:InteractionConstraint" href="StudentSubsystemBehavioural.uml#_guard__cf0001_submitUnavailable"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_s4n0464" x="5" y="5"/>
+            </children>
+            <element xmi:type="uml:InteractionOperand" href="StudentSubsystemBehavioural.uml#_op__cf0001_submitUnavailable"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_s4n0465" y="878" width="1740" height="334"/>
+          </children>
+          <children xmi:type="notation:Shape" xmi:id="_s4n0466" type="InteractionOperand_Shape">
+            <children xmi:type="notation:DecorationNode" xmi:id="_s4n0467" type="InteractionOperand_Guard">
+              <element xmi:type="uml:InteractionConstraint" href="StudentSubsystemBehavioural.uml#_guard__cf0001_submitDenied"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_s4n0468" x="5" y="5"/>
+            </children>
+            <element xmi:type="uml:InteractionOperand" href="StudentSubsystemBehavioural.uml#_op__cf0001_submitDenied"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_s4n0469" y="1212" width="1740" height="246"/>
+          </children>
+          <children xmi:type="notation:Shape" xmi:id="_s4n0470" type="InteractionOperand_Shape">
+            <children xmi:type="notation:DecorationNode" xmi:id="_s4n0471" type="InteractionOperand_Guard">
+              <element xmi:type="uml:InteractionConstraint" href="StudentSubsystemBehavioural.uml#_guard__cf0001_confirmPaid"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_s4n0472" x="5" y="5"/>
+            </children>
+            <element xmi:type="uml:InteractionOperand" href="StudentSubsystemBehavioural.uml#_op__cf0001_confirmPaid"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_s4n0473" y="1458" width="1740" height="334"/>
+          </children>
+          <children xmi:type="notation:Shape" xmi:id="_s4n0474" type="InteractionOperand_Shape">
+            <children xmi:type="notation:DecorationNode" xmi:id="_s4n0475" type="InteractionOperand_Guard">
+              <element xmi:type="uml:InteractionConstraint" href="StudentSubsystemBehavioural.uml#_guard__cf0001_confirmFailed"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_s4n0476" x="5" y="5"/>
+            </children>
+            <element xmi:type="uml:InteractionOperand" href="StudentSubsystemBehavioural.uml#_op__cf0001_confirmFailed"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_s4n0477" y="1792" width="1740" height="246"/>
+          </children>
+          <styles xmi:type="notation:SortingStyle" xmi:id="_s4n0480"/>
+          <styles xmi:type="notation:FilteringStyle" xmi:id="_s4n0481"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_s4n0482"/>
+        </children>
+        <element xmi:type="uml:CombinedFragment" href="StudentSubsystemBehavioural.uml#_cf__cf0001"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_s4n0483" x="-6" y="130" width="1740" height="2038"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_s4n0436" type="Lifeline_Shape">
+        <children xmi:type="notation:DecorationNode" xmi:id="_s4n0437" type="Lifeline_NameLabel"/>
+        <element xmi:type="uml:Lifeline" href="StudentSubsystemBehavioural.uml#_ll_iRoomApplication"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_s4n0438" y="10" width="250" height="2232"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_s4n0439" type="Lifeline_Shape">
+        <children xmi:type="notation:DecorationNode" xmi:id="_s4n0440" type="Lifeline_NameLabel"/>
+        <element xmi:type="uml:Lifeline" href="StudentSubsystemBehavioural.uml#_ll_roomAppManager"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_s4n0441" x="290" y="10" width="279" height="2232"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_s4n0442" type="Lifeline_Shape">
+        <children xmi:type="notation:DecorationNode" xmi:id="_s4n0443" type="Lifeline_NameLabel"/>
+        <element xmi:type="uml:Lifeline" href="StudentSubsystemBehavioural.uml#_ll_checkPermission"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_s4n0444" x="580" y="10" width="250" height="2232"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_s4n0445" type="Lifeline_Shape">
+        <children xmi:type="notation:DecorationNode" xmi:id="_s4n0446" type="Lifeline_NameLabel"/>
+        <element xmi:type="uml:Lifeline" href="StudentSubsystemBehavioural.uml#_ll_roomInventory"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_s4n0447" x="870" y="10" width="250" height="2232"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_s4n0448" type="Lifeline_Shape">
+        <children xmi:type="notation:DecorationNode" xmi:id="_s4n0449" type="Lifeline_NameLabel"/>
+        <element xmi:type="uml:Lifeline" href="StudentSubsystemBehavioural.uml#_ll_processPayment"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_s4n0450" x="1160" y="10" width="250" height="2232"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_s4n0451" type="Lifeline_Shape">
+        <children xmi:type="notation:DecorationNode" xmi:id="_s4n0452" type="Lifeline_NameLabel"/>
+        <element xmi:type="uml:Lifeline" href="StudentSubsystemBehavioural.uml#_ll_applicationDB"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_s4n0453" x="1450" y="10" width="250" height="2232"/>
+      </children>
+      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_s4n0487"/>
+    </children>
+    <element xmi:type="uml:Interaction" href="StudentSubsystemBehavioural.uml#_interaction_RAM"/>
+    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_s4n0488"/>
+  </children>
+  <styles xmi:type="notation:StringValueStyle" xmi:id="_s4n0489" name="diagram_compatibility_version" stringValue="1.4.0"/>
+  <styles xmi:type="notation:DiagramStyle" xmi:id="_s4n0490"/>
+  <styles xmi:type="style:PapyrusDiagramStyle" xmi:id="_s4n0491" diagramKindId="org.eclipse.papyrus.uml.diagram.sequence">
+    <owner xmi:type="uml:Model" href="StudentSubsystemBehavioural.uml#_model"/>
+  </styles>
+  <element xmi:type="uml:Interaction" href="StudentSubsystemBehavioural.uml#_interaction_RAM"/>
+  <edges xmi:type="notation:Connector" xmi:id="_s4n0492" type="Message_SynchEdge" source="_s4n0436" target="_s4n0439">
+    <children xmi:type="notation:DecorationNode" xmi:id="_s4n0493" type="Message_SynchNameLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_s4n0494" x="16" y="-13"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_s4n0495" type="Message_SynchStereotypeLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_s4n0496" x="1" y="-33"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_s4n0497"/>
+    <element xmi:type="uml:Message" href="StudentSubsystemBehavioural.uml#_msg__m0002"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_s4n0498" points="[0, 0, -290, 0]$[290, 0, 0, 0]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_s4n0499" id="(0.5,0.093190)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_s4n0500" id="(0.5,0.093190)"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_s4n0501" type="Message_SynchEdge" source="_s4n0439" target="_s4n0451">
+    <children xmi:type="notation:DecorationNode" xmi:id="_s4n0502" type="Message_SynchNameLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_s4n0503" x="16" y="-13"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_s4n0504" type="Message_SynchStereotypeLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_s4n0505" x="1" y="-33"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_s4n0506"/>
+    <element xmi:type="uml:Message" href="StudentSubsystemBehavioural.uml#_msg__m0003"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_s4n0507" points="[0, 0, -1160, 0]$[1160, 0, 0, 0]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_s4n0508" id="(0.5,0.112903)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_s4n0509" id="(0.5,0.112903)"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_s4n0510" type="Message_ReplyEdge" source="_s4n0451" target="_s4n0439">
+    <children xmi:type="notation:DecorationNode" xmi:id="_s4n0511" type="Message_ReplyNameLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_s4n0512" x="16" y="-13"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_s4n0513" type="Message_ReplyStereotypeLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_s4n0514" x="1" y="-33"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_s4n0515"/>
+    <element xmi:type="uml:Message" href="StudentSubsystemBehavioural.uml#_msg__m0004"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_s4n0516" points="[0, 0, 1160, 0]$[-1160, 0, 0, 0]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_s4n0517" id="(0.5,0.132616)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_s4n0518" id="(0.5,0.132616)"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_s4n0519" type="Message_ReplyEdge" source="_s4n0439" target="_s4n0436">
+    <children xmi:type="notation:DecorationNode" xmi:id="_s4n0520" type="Message_ReplyNameLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_s4n0521" x="16" y="-13"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_s4n0522" type="Message_ReplyStereotypeLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_s4n0523" x="1" y="-33"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_s4n0524"/>
+    <element xmi:type="uml:Message" href="StudentSubsystemBehavioural.uml#_msg__m0005"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_s4n0525" points="[0, 0, 290, 0]$[-290, 0, 0, 0]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_s4n0526" id="(0.5,0.152330)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_s4n0527" id="(0.5,0.152330)"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_s4n0528" type="Message_SynchEdge" source="_s4n0436" target="_s4n0439">
+    <children xmi:type="notation:DecorationNode" xmi:id="_s4n0529" type="Message_SynchNameLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_s4n0530" x="16" y="-13"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_s4n0531" type="Message_SynchStereotypeLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_s4n0532" x="1" y="-33"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_s4n0533"/>
+    <element xmi:type="uml:Message" href="StudentSubsystemBehavioural.uml#_msg__m0006"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_s4n0534" points="[0, 0, -290, 0]$[290, 0, 0, 0]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_s4n0535" id="(0.5,0.203405)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_s4n0536" id="(0.5,0.203405)"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_s4n0537" type="Message_SynchEdge" source="_s4n0439" target="_s4n0442">
+    <children xmi:type="notation:DecorationNode" xmi:id="_s4n0538" type="Message_SynchNameLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_s4n0539" x="16" y="-13"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_s4n0540" type="Message_SynchStereotypeLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_s4n0541" x="1" y="-33"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_s4n0542"/>
+    <element xmi:type="uml:Message" href="StudentSubsystemBehavioural.uml#_msg__m0007"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_s4n0543" points="[0, 0, -290, 0]$[290, 0, 0, 0]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_s4n0544" id="(0.5,0.223118)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_s4n0545" id="(0.5,0.223118)"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_s4n0546" type="Message_ReplyEdge" source="_s4n0442" target="_s4n0439">
+    <children xmi:type="notation:DecorationNode" xmi:id="_s4n0547" type="Message_ReplyNameLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_s4n0548" x="16" y="-13"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_s4n0549" type="Message_ReplyStereotypeLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_s4n0550" x="1" y="-33"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_s4n0551"/>
+    <element xmi:type="uml:Message" href="StudentSubsystemBehavioural.uml#_msg__m0008"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_s4n0552" points="[0, 0, 290, 0]$[-290, 0, 0, 0]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_s4n0553" id="(0.5,0.242832)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_s4n0554" id="(0.5,0.242832)"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_s4n0555" type="Message_SynchEdge" source="_s4n0439" target="_s4n0445">
+    <children xmi:type="notation:DecorationNode" xmi:id="_s4n0556" type="Message_SynchNameLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_s4n0557" x="16" y="-13"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_s4n0558" type="Message_SynchStereotypeLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_s4n0559" x="1" y="-33"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_s4n0560"/>
+    <element xmi:type="uml:Message" href="StudentSubsystemBehavioural.uml#_msg__m0009"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_s4n0561" points="[0, 0, -580, 0]$[580, 0, 0, 0]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_s4n0562" id="(0.5,0.262545)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_s4n0563" id="(0.5,0.262545)"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_s4n0564" type="Message_ReplyEdge" source="_s4n0445" target="_s4n0439">
+    <children xmi:type="notation:DecorationNode" xmi:id="_s4n0565" type="Message_ReplyNameLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_s4n0566" x="16" y="-13"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_s4n0567" type="Message_ReplyStereotypeLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_s4n0568" x="1" y="-33"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_s4n0569"/>
+    <element xmi:type="uml:Message" href="StudentSubsystemBehavioural.uml#_msg__m0010"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_s4n0570" points="[0, 0, 580, 0]$[-580, 0, 0, 0]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_s4n0571" id="(0.5,0.282258)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_s4n0572" id="(0.5,0.282258)"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_s4n0573" type="Message_SynchEdge" source="_s4n0439" target="_s4n0451">
+    <children xmi:type="notation:DecorationNode" xmi:id="_s4n0574" type="Message_SynchNameLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_s4n0575" x="16" y="-13"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_s4n0576" type="Message_SynchStereotypeLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_s4n0577" x="1" y="-33"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_s4n0578"/>
+    <element xmi:type="uml:Message" href="StudentSubsystemBehavioural.uml#_msg__m0011"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_s4n0579" points="[0, 0, -1160, 0]$[1160, 0, 0, 0]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_s4n0580" id="(0.5,0.301971)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_s4n0581" id="(0.5,0.301971)"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_s4n0582" type="Message_ReplyEdge" source="_s4n0451" target="_s4n0439">
+    <children xmi:type="notation:DecorationNode" xmi:id="_s4n0583" type="Message_ReplyNameLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_s4n0584" x="16" y="-13"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_s4n0585" type="Message_ReplyStereotypeLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_s4n0586" x="1" y="-33"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_s4n0587"/>
+    <element xmi:type="uml:Message" href="StudentSubsystemBehavioural.uml#_msg__m0012"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_s4n0588" points="[0, 0, 1160, 0]$[-1160, 0, 0, 0]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_s4n0589" id="(0.5,0.321685)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_s4n0590" id="(0.5,0.321685)"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_s4n0591" type="Message_SynchEdge" source="_s4n0439" target="_s4n0451">
+    <children xmi:type="notation:DecorationNode" xmi:id="_s4n0592" type="Message_SynchNameLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_s4n0593" x="16" y="-13"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_s4n0594" type="Message_SynchStereotypeLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_s4n0595" x="1" y="-33"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_s4n0596"/>
+    <element xmi:type="uml:Message" href="StudentSubsystemBehavioural.uml#_msg__m0013"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_s4n0597" points="[0, 0, -1160, 0]$[1160, 0, 0, 0]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_s4n0598" id="(0.5,0.341398)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_s4n0599" id="(0.5,0.341398)"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_s4n0600" type="Message_ReplyEdge" source="_s4n0451" target="_s4n0439">
+    <children xmi:type="notation:DecorationNode" xmi:id="_s4n0601" type="Message_ReplyNameLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_s4n0602" x="16" y="-13"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_s4n0603" type="Message_ReplyStereotypeLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_s4n0604" x="1" y="-33"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_s4n0605"/>
+    <element xmi:type="uml:Message" href="StudentSubsystemBehavioural.uml#_msg__m0014"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_s4n0606" points="[0, 0, 1160, 0]$[-1160, 0, 0, 0]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_s4n0607" id="(0.5,0.361111)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_s4n0608" id="(0.5,0.361111)"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_s4n0609" type="Message_SynchEdge" source="_s4n0439" target="_s4n0451">
+    <children xmi:type="notation:DecorationNode" xmi:id="_s4n0610" type="Message_SynchNameLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_s4n0611" x="16" y="-13"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_s4n0612" type="Message_SynchStereotypeLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_s4n0613" x="1" y="-33"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_s4n0614"/>
+    <element xmi:type="uml:Message" href="StudentSubsystemBehavioural.uml#_msg__m0015"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_s4n0615" points="[0, 0, -1160, 0]$[1160, 0, 0, 0]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_s4n0616" id="(0.5,0.380824)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_s4n0617" id="(0.5,0.380824)"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_s4n0618" type="Message_ReplyEdge" source="_s4n0451" target="_s4n0439">
+    <children xmi:type="notation:DecorationNode" xmi:id="_s4n0619" type="Message_ReplyNameLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_s4n0620" x="16" y="-13"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_s4n0621" type="Message_ReplyStereotypeLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_s4n0622" x="1" y="-33"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_s4n0623"/>
+    <element xmi:type="uml:Message" href="StudentSubsystemBehavioural.uml#_msg__m0016"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_s4n0624" points="[0, 0, 1160, 0]$[-1160, 0, 0, 0]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_s4n0625" id="(0.5,0.400538)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_s4n0626" id="(0.5,0.400538)"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_s4n0627" type="Message_ReplyEdge" source="_s4n0439" target="_s4n0436">
+    <children xmi:type="notation:DecorationNode" xmi:id="_s4n0628" type="Message_ReplyNameLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_s4n0629" x="16" y="-13"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_s4n0630" type="Message_ReplyStereotypeLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_s4n0631" x="1" y="-33"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_s4n0632"/>
+    <element xmi:type="uml:Message" href="StudentSubsystemBehavioural.uml#_msg__m0017"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_s4n0633" points="[0, 0, 290, 0]$[-290, 0, 0, 0]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_s4n0634" id="(0.5,0.420251)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_s4n0635" id="(0.5,0.420251)"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_s4n0636" type="Message_SynchEdge" source="_s4n0436" target="_s4n0439">
+    <children xmi:type="notation:DecorationNode" xmi:id="_s4n0637" type="Message_SynchNameLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_s4n0638" x="16" y="-13"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_s4n0639" type="Message_SynchStereotypeLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_s4n0640" x="1" y="-33"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_s4n0641"/>
+    <element xmi:type="uml:Message" href="StudentSubsystemBehavioural.uml#_msg__m0018"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_s4n0642" points="[0, 0, -290, 0]$[290, 0, 0, 0]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_s4n0643" id="(0.5,0.471326)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_s4n0644" id="(0.5,0.471326)"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_s4n0645" type="Message_SynchEdge" source="_s4n0439" target="_s4n0442">
+    <children xmi:type="notation:DecorationNode" xmi:id="_s4n0646" type="Message_SynchNameLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_s4n0647" x="16" y="-13"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_s4n0648" type="Message_SynchStereotypeLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_s4n0649" x="1" y="-33"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_s4n0650"/>
+    <element xmi:type="uml:Message" href="StudentSubsystemBehavioural.uml#_msg__m0019"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_s4n0651" points="[0, 0, -290, 0]$[290, 0, 0, 0]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_s4n0652" id="(0.5,0.491039)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_s4n0653" id="(0.5,0.491039)"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_s4n0654" type="Message_ReplyEdge" source="_s4n0442" target="_s4n0439">
+    <children xmi:type="notation:DecorationNode" xmi:id="_s4n0655" type="Message_ReplyNameLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_s4n0656" x="16" y="-13"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_s4n0657" type="Message_ReplyStereotypeLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_s4n0658" x="1" y="-33"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_s4n0659"/>
+    <element xmi:type="uml:Message" href="StudentSubsystemBehavioural.uml#_msg__m0020"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_s4n0660" points="[0, 0, 290, 0]$[-290, 0, 0, 0]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_s4n0661" id="(0.5,0.510753)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_s4n0662" id="(0.5,0.510753)"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_s4n0663" type="Message_SynchEdge" source="_s4n0439" target="_s4n0445">
+    <children xmi:type="notation:DecorationNode" xmi:id="_s4n0664" type="Message_SynchNameLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_s4n0665" x="16" y="-13"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_s4n0666" type="Message_SynchStereotypeLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_s4n0667" x="1" y="-33"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_s4n0668"/>
+    <element xmi:type="uml:Message" href="StudentSubsystemBehavioural.uml#_msg__m0021"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_s4n0669" points="[0, 0, -580, 0]$[580, 0, 0, 0]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_s4n0670" id="(0.5,0.530466)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_s4n0671" id="(0.5,0.530466)"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_s4n0672" type="Message_ReplyEdge" source="_s4n0445" target="_s4n0439">
+    <children xmi:type="notation:DecorationNode" xmi:id="_s4n0673" type="Message_ReplyNameLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_s4n0674" x="16" y="-13"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_s4n0675" type="Message_ReplyStereotypeLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_s4n0676" x="1" y="-33"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_s4n0677"/>
+    <element xmi:type="uml:Message" href="StudentSubsystemBehavioural.uml#_msg__m0022"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_s4n0678" points="[0, 0, 580, 0]$[-580, 0, 0, 0]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_s4n0679" id="(0.5,0.550179)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_s4n0680" id="(0.5,0.550179)"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_s4n0681" type="Message_ReplyEdge" source="_s4n0439" target="_s4n0436">
+    <children xmi:type="notation:DecorationNode" xmi:id="_s4n0682" type="Message_ReplyNameLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_s4n0683" x="16" y="-13"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_s4n0684" type="Message_ReplyStereotypeLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_s4n0685" x="1" y="-33"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_s4n0686"/>
+    <element xmi:type="uml:Message" href="StudentSubsystemBehavioural.uml#_msg__m0023"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_s4n0687" points="[0, 0, 290, 0]$[-290, 0, 0, 0]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_s4n0688" id="(0.5,0.569892)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_s4n0689" id="(0.5,0.569892)"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_s4n0690" type="Message_SynchEdge" source="_s4n0436" target="_s4n0439">
+    <children xmi:type="notation:DecorationNode" xmi:id="_s4n0691" type="Message_SynchNameLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_s4n0692" x="16" y="-13"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_s4n0693" type="Message_SynchStereotypeLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_s4n0694" x="1" y="-33"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_s4n0695"/>
+    <element xmi:type="uml:Message" href="StudentSubsystemBehavioural.uml#_msg__m0024"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_s4n0696" points="[0, 0, -290, 0]$[290, 0, 0, 0]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_s4n0697" id="(0.5,0.620968)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_s4n0698" id="(0.5,0.620968)"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_s4n0699" type="Message_SynchEdge" source="_s4n0439" target="_s4n0442">
+    <children xmi:type="notation:DecorationNode" xmi:id="_s4n0700" type="Message_SynchNameLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_s4n0701" x="16" y="-13"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_s4n0702" type="Message_SynchStereotypeLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_s4n0703" x="1" y="-33"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_s4n0704"/>
+    <element xmi:type="uml:Message" href="StudentSubsystemBehavioural.uml#_msg__m0025"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_s4n0705" points="[0, 0, -290, 0]$[290, 0, 0, 0]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_s4n0706" id="(0.5,0.640681)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_s4n0707" id="(0.5,0.640681)"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_s4n0708" type="Message_ReplyEdge" source="_s4n0442" target="_s4n0439">
+    <children xmi:type="notation:DecorationNode" xmi:id="_s4n0709" type="Message_ReplyNameLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_s4n0710" x="16" y="-13"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_s4n0711" type="Message_ReplyStereotypeLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_s4n0712" x="1" y="-33"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_s4n0713"/>
+    <element xmi:type="uml:Message" href="StudentSubsystemBehavioural.uml#_msg__m0026"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_s4n0714" points="[0, 0, 290, 0]$[-290, 0, 0, 0]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_s4n0715" id="(0.5,0.660394)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_s4n0716" id="(0.5,0.660394)"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_s4n0717" type="Message_ReplyEdge" source="_s4n0439" target="_s4n0436">
+    <children xmi:type="notation:DecorationNode" xmi:id="_s4n0718" type="Message_ReplyNameLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_s4n0719" x="16" y="-13"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_s4n0720" type="Message_ReplyStereotypeLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_s4n0721" x="1" y="-33"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_s4n0722"/>
+    <element xmi:type="uml:Message" href="StudentSubsystemBehavioural.uml#_msg__m0027"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_s4n0723" points="[0, 0, 290, 0]$[-290, 0, 0, 0]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_s4n0724" id="(0.5,0.680108)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_s4n0725" id="(0.5,0.680108)"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_s4n0726" type="Message_SynchEdge" source="_s4n0436" target="_s4n0439">
+    <children xmi:type="notation:DecorationNode" xmi:id="_s4n0727" type="Message_SynchNameLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_s4n0728" x="16" y="-13"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_s4n0729" type="Message_SynchStereotypeLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_s4n0730" x="1" y="-33"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_s4n0731"/>
+    <element xmi:type="uml:Message" href="StudentSubsystemBehavioural.uml#_msg__m0028"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_s4n0732" points="[0, 0, -290, 0]$[290, 0, 0, 0]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_s4n0733" id="(0.5,0.731183)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_s4n0734" id="(0.5,0.731183)"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_s4n0735" type="Message_SynchEdge" source="_s4n0439" target="_s4n0448">
+    <children xmi:type="notation:DecorationNode" xmi:id="_s4n0736" type="Message_SynchNameLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_s4n0737" x="16" y="-13"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_s4n0738" type="Message_SynchStereotypeLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_s4n0739" x="1" y="-33"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_s4n0740"/>
+    <element xmi:type="uml:Message" href="StudentSubsystemBehavioural.uml#_msg__m0029"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_s4n0741" points="[0, 0, -870, 0]$[870, 0, 0, 0]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_s4n0742" id="(0.5,0.750896)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_s4n0743" id="(0.5,0.750896)"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_s4n0744" type="Message_ReplyEdge" source="_s4n0448" target="_s4n0439">
+    <children xmi:type="notation:DecorationNode" xmi:id="_s4n0745" type="Message_ReplyNameLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_s4n0746" x="16" y="-13"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_s4n0747" type="Message_ReplyStereotypeLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_s4n0748" x="1" y="-33"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_s4n0749"/>
+    <element xmi:type="uml:Message" href="StudentSubsystemBehavioural.uml#_msg__m0030"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_s4n0750" points="[0, 0, 870, 0]$[-870, 0, 0, 0]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_s4n0751" id="(0.5,0.770609)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_s4n0752" id="(0.5,0.770609)"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_s4n0753" type="Message_SynchEdge" source="_s4n0439" target="_s4n0451">
+    <children xmi:type="notation:DecorationNode" xmi:id="_s4n0754" type="Message_SynchNameLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_s4n0755" x="16" y="-13"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_s4n0756" type="Message_SynchStereotypeLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_s4n0757" x="1" y="-33"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_s4n0758"/>
+    <element xmi:type="uml:Message" href="StudentSubsystemBehavioural.uml#_msg__m0031"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_s4n0759" points="[0, 0, -1160, 0]$[1160, 0, 0, 0]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_s4n0760" id="(0.5,0.790323)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_s4n0761" id="(0.5,0.790323)"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_s4n0762" type="Message_ReplyEdge" source="_s4n0451" target="_s4n0439">
+    <children xmi:type="notation:DecorationNode" xmi:id="_s4n0763" type="Message_ReplyNameLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_s4n0764" x="16" y="-13"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_s4n0765" type="Message_ReplyStereotypeLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_s4n0766" x="1" y="-33"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_s4n0767"/>
+    <element xmi:type="uml:Message" href="StudentSubsystemBehavioural.uml#_msg__m0032"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_s4n0768" points="[0, 0, 1160, 0]$[-1160, 0, 0, 0]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_s4n0769" id="(0.5,0.810036)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_s4n0770" id="(0.5,0.810036)"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_s4n0771" type="Message_ReplyEdge" source="_s4n0439" target="_s4n0436">
+    <children xmi:type="notation:DecorationNode" xmi:id="_s4n0772" type="Message_ReplyNameLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_s4n0773" x="16" y="-13"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_s4n0774" type="Message_ReplyStereotypeLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_s4n0775" x="1" y="-33"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_s4n0776"/>
+    <element xmi:type="uml:Message" href="StudentSubsystemBehavioural.uml#_msg__m0033"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_s4n0777" points="[0, 0, 290, 0]$[-290, 0, 0, 0]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_s4n0778" id="(0.5,0.829749)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_s4n0779" id="(0.5,0.829749)"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_s4n0780" type="Message_SynchEdge" source="_s4n0436" target="_s4n0439">
+    <children xmi:type="notation:DecorationNode" xmi:id="_s4n0781" type="Message_SynchNameLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_s4n0782" x="16" y="-13"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_s4n0783" type="Message_SynchStereotypeLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_s4n0784" x="1" y="-33"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_s4n0785"/>
+    <element xmi:type="uml:Message" href="StudentSubsystemBehavioural.uml#_msg__m0034"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_s4n0786" points="[0, 0, -290, 0]$[290, 0, 0, 0]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_s4n0787" id="(0.5,0.880824)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_s4n0788" id="(0.5,0.880824)"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_s4n0789" type="Message_SynchEdge" source="_s4n0439" target="_s4n0448">
+    <children xmi:type="notation:DecorationNode" xmi:id="_s4n0790" type="Message_SynchNameLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_s4n0791" x="16" y="-13"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_s4n0792" type="Message_SynchStereotypeLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_s4n0793" x="1" y="-33"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_s4n0794"/>
+    <element xmi:type="uml:Message" href="StudentSubsystemBehavioural.uml#_msg__m0035"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_s4n0795" points="[0, 0, -870, 0]$[870, 0, 0, 0]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_s4n0796" id="(0.5,0.900538)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_s4n0797" id="(0.5,0.900538)"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_s4n0798" type="Message_ReplyEdge" source="_s4n0448" target="_s4n0439">
+    <children xmi:type="notation:DecorationNode" xmi:id="_s4n0799" type="Message_ReplyNameLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_s4n0800" x="16" y="-13"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_s4n0801" type="Message_ReplyStereotypeLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_s4n0802" x="1" y="-33"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_s4n0803"/>
+    <element xmi:type="uml:Message" href="StudentSubsystemBehavioural.uml#_msg__m0036"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_s4n0804" points="[0, 0, 870, 0]$[-870, 0, 0, 0]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_s4n0805" id="(0.5,0.920251)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_s4n0806" id="(0.5,0.920251)"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_s4n0807" type="Message_ReplyEdge" source="_s4n0439" target="_s4n0436">
+    <children xmi:type="notation:DecorationNode" xmi:id="_s4n0808" type="Message_ReplyNameLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_s4n0809" x="16" y="-13"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_s4n0810" type="Message_ReplyStereotypeLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_s4n0811" x="1" y="-33"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_s4n0812"/>
+    <element xmi:type="uml:Message" href="StudentSubsystemBehavioural.uml#_msg__m0037"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_s4n0813" points="[0, 0, 290, 0]$[-290, 0, 0, 0]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_s4n0814" id="(0.5,0.939964)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_s4n0815" id="(0.5,0.939964)"/>
+  </edges>
+</notation:Diagram>
